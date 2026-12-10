@@ -1,0 +1,1970 @@
+2026-12-01 16:48:27,964 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-01 16:48:27,966 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-01 16:48:28,163 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-01 16:48:28,165 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-01 16:48:28,272 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-01 16:48:28,285 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-01 16:48:28,285 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-01 16:48:28,299 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-01 16:48:28,301 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000002BA0C3DCC80>
+2026-12-01 16:48:28,301 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-01 16:48:28,302 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-01 16:48:28,304 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-01 16:49:50,401 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-01 16:49:50,402 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-01 16:49:50,402 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-01 16:49:50,402 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-01 16:49:50,402 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-01 16:49:50,402 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-01 16:49:50,403 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-01 16:49:50,403 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-01 16:49:50,554 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-01 16:49:50,555 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-01 16:49:50,556 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-01 16:49:50,556 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-01 16:49:50,556 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-01 16:49:50,556 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-01 16:49:50,556 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-01 16:49:50,639 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-01 16:49:50,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-01 16:49:50,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-01 16:49:50,660 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-01 16:49:50,661 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000023EF9F0B890>
+2026-12-01 16:49:50,662 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-01 16:49:50,662 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-01 16:49:50,664 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-02 13:23:22,121 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-02 13:23:22,219 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-02 13:23:22,221 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-02 13:23:22,241 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-02 13:23:22,244 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-02 13:23:22,244 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-02 13:23:22,249 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-02 13:23:22,251 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000022074CB65D0>
+2026-12-02 13:23:22,251 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-02 13:23:22,251 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-02 13:23:22,253 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-02 13:23:28,609 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-02 13:23:28,611 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-02 13:23:28,707 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-02 13:23:28,708 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-02 13:23:28,719 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-02 13:23:28,721 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-02 13:23:28,721 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-02 13:23:28,725 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-02 13:23:28,725 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000026744994740>
+2026-12-02 13:23:28,725 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-02 13:23:28,725 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-02 13:23:28,727 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-02 13:40:40,402 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-02 13:40:40,403 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-02 13:40:40,495 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-02 13:40:40,495 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-02 13:40:40,506 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-02 13:40:40,510 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-02 13:40:40,510 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-02 13:40:40,514 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-02 13:40:40,515 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000026DFC844650>
+2026-12-02 13:40:40,515 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-02 13:40:40,515 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-02 13:40:40,517 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 09:07:48,644 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 09:07:48,645 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 09:07:48,795 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 09:07:48,796 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 09:07:48,797 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 09:07:48,797 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 09:07:48,797 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 09:07:48,797 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 09:07:48,797 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 09:07:48,883 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 09:07:48,887 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 09:07:48,888 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 09:07:48,890 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 09:07:48,891 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 09:07:48,894 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 09:07:48,895 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000021343791C70>
+2026-12-08 09:07:48,896 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 09:07:48,896 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 09:07:48,898 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 11:14:38,872 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 11:14:38,873 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 11:14:38,990 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 11:14:38,991 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 11:14:39,073 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 11:14:39,077 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 11:14:39,077 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 11:14:39,079 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 11:14:39,079 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 11:14:39,084 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 11:14:39,084 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000020EE83878C0>
+2026-12-08 11:14:39,085 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 11:14:39,085 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 11:14:39,087 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 11:45:03,630 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 11:45:03,631 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 11:45:03,632 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 11:45:03,827 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 11:45:03,828 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 11:45:03,828 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 11:45:03,829 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 11:45:03,829 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 11:45:03,829 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 11:45:03,829 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 11:45:03,934 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 11:45:03,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 11:45:03,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 11:45:03,954 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 11:45:03,954 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 11:45:03,961 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 11:45:03,962 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000016C70003830>
+2026-12-08 11:45:03,962 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 11:45:03,962 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 11:45:03,965 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 12:26:18,007 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 12:26:18,096 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 12:26:18,096 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 12:26:18,106 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 12:26:18,108 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 12:26:18,108 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 12:26:18,110 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 12:26:18,110 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 12:26:18,113 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 12:26:18,113 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000022735ED9880>
+2026-12-08 12:26:18,113 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 12:26:18,113 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 12:26:18,115 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 15:44:14,464 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 15:44:14,465 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 15:44:14,553 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 15:44:14,554 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 15:44:14,564 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 15:44:14,566 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 15:44:14,566 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 15:44:14,568 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 15:44:14,568 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 15:44:14,570 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 15:44:14,570 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000002B88B137830>
+2026-12-08 15:44:14,570 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 15:44:14,571 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 15:44:14,572 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 16:14:38,782 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 16:14:38,783 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 16:14:38,873 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 16:14:38,873 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 16:14:38,873 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 16:14:38,873 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 16:14:38,873 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 16:14:38,873 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 16:14:38,874 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 16:14:38,892 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 16:14:38,894 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 16:14:38,894 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 16:14:38,896 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 16:14:38,896 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 16:14:38,899 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 16:14:38,899 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x00000286F08165D0>
+2026-12-08 16:14:38,899 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 16:14:38,900 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 16:14:38,902 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 17:00:52,953 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 17:00:53,038 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 17:00:53,038 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 17:00:53,049 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 17:00:53,051 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 17:00:53,051 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 17:00:53,053 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 17:00:53,054 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 17:00:53,056 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 17:00:53,056 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000020637A23320>
+2026-12-08 17:00:53,056 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 17:00:53,056 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 17:00:53,058 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:22:14,556 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 19:22:14,557 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 19:22:14,647 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 19:22:14,648 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 19:22:14,710 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 19:22:14,713 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 19:22:14,713 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 19:22:14,717 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 19:22:14,718 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 19:22:14,720 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 19:22:14,720 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000002090FC47860>
+2026-12-08 19:22:14,721 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 19:22:14,721 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 19:22:14,722 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:36:48,844 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 19:36:48,845 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 19:36:48,943 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 19:36:48,943 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 19:36:48,952 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 19:36:48,955 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 19:36:48,955 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 19:36:48,957 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 19:36:48,957 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'io.modelcontextprotocol/ui': {'mimeTypes': ['text/html;profile=mcp-app', 'text/html+skybridge']}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 19:36:48,960 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 19:36:48,960 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000001A406B6C2C0>
+2026-12-08 19:36:48,961 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 19:36:48,961 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 19:36:48,962 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 19:36:51,166 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 19:36:51,247 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 19:36:51,247 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 19:36:51,247 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 19:36:51,247 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 19:36:51,247 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 19:36:51,247 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 19:36:51,248 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 19:36:51,256 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 19:36:51,258 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 19:36:51,259 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 19:36:51,260 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 19:36:51,260 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 19:36:51,262 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 19:36:51,263 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x00000276C34AFEF0>
+2026-12-08 19:36:51,263 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 19:36:51,263 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 19:36:51,265 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:37:15,902 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x00000276C3C07890>
+2026-12-08 19:37:15,903 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListResourcesRequest
+2026-12-08 19:37:15,903 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListResourcesRequest
+2026-12-08 19:37:15,903 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:91] - Listing resources
+2026-12-08 19:37:15,903 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:37:15,904 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x00000276C36379E0>
+2026-12-08 19:37:15,904 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListResourceTemplatesRequest
+2026-12-08 19:37:15,904 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListResourceTemplatesRequest
+2026-12-08 19:37:15,904 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:96] - Listing templates
+2026-12-08 19:37:15,905 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 19:37:16,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:552] - Unreal connection reset
+2026-12-08 19:37:16,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:596] - Unreal MCP Advanced server shut down
+2026-12-08 21:26:03,950 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 21:26:03,952 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 21:26:04,105 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 21:26:04,106 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 21:26:04,199 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 21:26:04,205 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 21:26:04,205 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 21:26:04,213 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 21:26:04,214 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 21:26:04,219 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 21:26:04,220 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000002EFAE8B6540>
+2026-12-08 21:26:04,221 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 21:26:04,221 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 21:26:04,224 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-08 22:06:04,423 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-08 22:06:04,424 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-08 22:06:04,515 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-08 22:06:04,515 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-08 22:06:04,577 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-08 22:06:04,580 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-08 22:06:04,580 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-08 22:06:04,584 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-08 22:06:04,584 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-08 22:06:04,587 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-08 22:06:04,587 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x00000202F24FBE90>
+2026-12-08 22:06:04,587 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-08 22:06:04,587 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-08 22:06:04,588 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-09 00:39:18,939 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-09 00:39:18,940 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-09 00:39:19,028 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-09 00:39:19,028 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-09 00:39:19,028 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-09 00:39:19,028 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-09 00:39:19,029 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-09 00:39:19,029 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-09 00:39:19,029 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-09 00:39:19,093 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-09 00:39:19,097 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-09 00:39:19,097 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-09 00:39:19,101 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-09 00:39:19,101 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-09 00:39:19,104 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-09 00:39:19,105 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000001967E5B4530>
+2026-12-09 00:39:19,105 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-09 00:39:19,105 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-09 00:39:19,107 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-09 17:37:01,743 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-09 17:37:01,744 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-09 17:37:01,839 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-09 17:37:01,840 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-09 17:37:01,849 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-09 17:37:01,852 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-09 17:37:01,852 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-09 17:37:01,854 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-09 17:37:01,854 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.174.0-alpha.17'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-09 17:37:01,857 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-09 17:37:01,857 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000024CFD01C890>
+2026-12-09 17:37:01,857 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-09 17:37:01,857 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-09 17:37:01,859 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-09 17:54:19,870 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-09 17:54:19,871 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-09 17:54:19,871 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-09 17:54:19,871 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-09 17:54:19,872 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-09 17:54:19,872 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-09 17:54:19,872 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-09 17:54:19,872 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-09 17:54:19,992 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-09 17:54:19,992 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-09 17:54:20,002 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-09 17:54:20,005 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-09 17:54:20,005 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-09 17:54:20,007 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-09 17:54:20,007 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.176.0-alpha.10'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-09 17:54:20,009 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-09 17:54:20,010 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000022EE4A0FFB0>
+2026-12-09 17:54:20,010 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-09 17:54:20,010 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-09 17:54:20,012 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-09 18:09:07,488 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-09 18:09:07,582 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-09 18:09:07,583 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-09 18:09:07,652 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-09 18:09:07,656 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-09 18:09:07,656 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-09 18:09:07,660 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-09 18:09:07,660 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.176.0-alpha.10'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-09 18:09:07,663 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-09 18:09:07,663 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000001EAFE1E7E30>
+2026-12-09 18:09:07,663 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-09 18:09:07,663 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-09 18:09:07,665 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-10 01:09:05,234 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-10 01:09:05,235 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-10 01:09:05,235 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-10 01:09:05,341 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-10 01:09:05,342 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-10 01:09:05,443 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-10 01:09:05,446 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-10 01:09:05,446 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-10 01:09:05,451 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-10 01:09:05,451 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.176.0-alpha.10'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-10 01:09:05,454 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-10 01:09:05,455 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000027013F84530>
+2026-12-10 01:09:05,455 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-10 01:09:05,455 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-10 01:09:05,457 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-10 01:09:06,229 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-10 01:09:06,230 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-10 01:09:06,315 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-10 01:09:06,316 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-10 01:09:06,325 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-10 01:09:06,328 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-10 01:09:06,328 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-10 01:09:06,330 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-10 01:09:06,331 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.176.0-alpha.10'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-10 01:09:06,333 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-10 01:09:06,333 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x0000013728E67860>
+2026-12-10 01:09:06,333 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-10 01:09:06,334 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-10 01:09:06,335 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
+2026-12-11 00:40:30,237 - mcp.server.lowlevel.server - DEBUG - [server.py:154] - Initializing server 'UnrealMCP_Advanced'
+2026-12-11 00:40:30,238 - mcp.server.lowlevel.server - DEBUG - [server.py:380] - Registering handler for ListToolsRequest
+2026-12-11 00:40:30,238 - mcp.server.lowlevel.server - DEBUG - [server.py:441] - Registering handler for CallToolRequest
+2026-12-11 00:40:30,239 - mcp.server.lowlevel.server - DEBUG - [server.py:257] - Registering handler for ListResourcesRequest
+2026-12-11 00:40:30,239 - mcp.server.lowlevel.server - DEBUG - [server.py:285] - Registering handler for ReadResourceRequest
+2026-12-11 00:40:30,239 - mcp.server.lowlevel.server - DEBUG - [server.py:229] - Registering handler for PromptListRequest
+2026-12-11 00:40:30,239 - mcp.server.lowlevel.server - DEBUG - [server.py:244] - Registering handler for GetPromptRequest
+2026-12-11 00:40:30,239 - mcp.server.lowlevel.server - DEBUG - [server.py:270] - Registering handler for ListResourceTemplatesRequest
+2026-12-11 00:40:30,451 - mcp.server.fastmcp.resources.resource_manager - DEBUG - [resource_manager.py:33] - Adding resource
+2026-12-11 00:40:30,452 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4100] - Starting Unreal MCP Advanced Server...
+2026-12-11 00:40:30,453 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4101] - Server includes:
+2026-12-11 00:40:30,453 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4102] -   - Blueprint Visual Scripting Tools
+2026-12-11 00:40:30,453 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4103] -   - World Building & Architecture Tools
+2026-12-11 00:40:30,453 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4104] -   - Code Execution (Sandboxed Python)
+2026-12-11 00:40:30,453 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:4105] -   - Actor Management Tools
+2026-12-11 00:40:30,530 - asyncio - DEBUG - [proactor_events.py:634] - Using proactor: IocpProactor
+2026-12-11 00:40:30,536 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:589] - UnrealMCP Advanced server starting up
+2026-12-11 00:40:30,537 - UnrealMCP_Advanced - INFO - [unreal_mcp_server_advanced.py:590] - Connection will be established lazily on first tool call
+2026-12-11 00:40:30,544 - root - WARNING - [session.py:363] - Failed to validate request: 24 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.method
+  Input should be 'initialize' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.capabilities
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'_meta': {'io.modelconte...form': {}, 'url': {}}}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='server/discover', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2026-12-11 00:40:30,736 - root - DEBUG - [session.py:364] - Message that failed validation: method='server/discover' params={'_meta': {'io.modelcontextprotocol/protocolVersion': '2026-07-28', 'io.modelcontextprotocol/clientInfo': {'name': 'codex-mcp-client', 'title': 'Codex', 'version': '0.176.0-alpha.10'}, 'io.modelcontextprotocol/clientCapabilities': {'experimental': {'codex/auth-change': {}}, 'extensions': {'codex/connection-lease': {}, 'openai/elicitation': {'form': {}}, 'openai/form': {}}, 'elicitation': {'form': {}, 'url': {}}}}} jsonrpc='2.0' id=0
+2026-12-11 00:40:30,745 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-12-11 00:40:30,746 - mcp.server.lowlevel.server - DEBUG - [server.py:582] - Received message: <mcp.shared.session.RequestResponder object at 0x000001D6D79079B0>
+2026-12-11 00:40:30,746 - mcp.server.lowlevel.server - INFO - [server.py:619] - Processing request of type ListToolsRequest
+2026-12-11 00:40:30,746 - mcp.server.lowlevel.server - DEBUG - [server.py:621] - Dispatching request of type ListToolsRequest
+2026-12-11 00:40:30,748 - mcp.server.lowlevel.server - DEBUG - [server.py:662] - Response sent
