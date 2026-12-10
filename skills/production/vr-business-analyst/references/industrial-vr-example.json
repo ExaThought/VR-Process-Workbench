@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "name": "Cooling cartridge receiving inspection pilot",
+    "revision": "0.1",
+    "baseline_status": "draft",
+    "baseline_approval_evidence": [],
+    "purpose": "Rehearse the approved label inspection procedure in XR.",
+    "operating_environment": "Client receiving training room with standalone headsets."
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "title": "Pilot brief",
+      "type": "signed scope",
+      "version_or_date": "Rev A",
+      "authority": "Training Lead",
+      "review_status": "reviewed",
+      "coverage_notes": null
+    },
+    {
+      "id": "SRC-002",
+      "title": "WI-07 Cartridge Receiving",
+      "type": "SOP",
+      "version_or_date": "Rev D",
+      "authority": "Quality Lead",
+      "review_status": "reviewed",
+      "coverage_notes": "Pilot scope covers sections 2–4."
+    },
+    {
+      "id": "SRC-003",
+      "title": "Pilot site note",
+      "type": "deployment documentation",
+      "version_or_date": null,
+      "authority": "Site IT lead",
+      "review_status": "reviewed",
+      "coverage_notes": "Captures the approved offline constraint. Headset model is pending."
+    }
+  ],
+  "business_problem": {
+    "statement": "New receiving associates need a way to rehearse cartridge label disposition before handling live stock.",
+    "confirmation_status": "confirmed",
+    "evidence": [
+      {
+        "source_id": "SRC-001",
+        "locator": "§1"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "OBJ-001",
+      "type": "business",
+      "statement": "Prepare receiving associates for label disposition before live stock handling.",
+      "metric": null,
+      "baseline": null,
+      "target": null,
+      "measurement_window": null,
+      "data_source": null,
+      "owner": "Training Lead",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        }
+      ],
+      "confirmation_status": "confirmed"
+    },
+    {
+      "id": "OBJ-002",
+      "type": "experience",
+      "statement": "Classify both approved cases correctly on the first assessed attempt.",
+      "metric": "Correct cases on the first assessed attempt (count out of 2)",
+      "baseline": null,
+      "target": "2 of 2 per associate",
+      "measurement_window": "First assessment after rehearsal",
+      "data_source": "Facilitator assessment sheet",
+      "owner": "Training Lead",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§2"
+        }
+      ],
+      "confirmation_status": "confirmed"
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "STK-001",
+      "role": "Training Lead",
+      "interest": "Pilot scope and assessment results",
+      "authority": "Signs off pilot scope and owns the assessment sheet.",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        },
+        {
+          "source_id": "SRC-001",
+          "locator": "§2"
+        }
+      ]
+    },
+    {
+      "id": "STK-002",
+      "role": "Quality Lead",
+      "interest": "Accuracy of the receiving procedure and test labels",
+      "authority": "Owns WI-07 and approves training label samples.",
+      "evidence": [
+        {
+          "source_id": "SRC-002",
+          "locator": "§2"
+        },
+        {
+          "source_id": "SRC-003",
+          "locator": "§2"
+        }
+      ]
+    },
+    {
+      "id": "STK-003",
+      "role": "Site IT lead",
+      "interest": "Headset readiness and offline operation",
+      "authority": "Confirms device inventory and site readiness.",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§1"
+        }
+      ]
+    }
+  ],
+  "target_audiences": [
+    {
+      "id": "AUD-001",
+      "group": "New receiving associates",
+      "tasks_and_setting": "Rehearse checking lot codes against receipts before handling live stock.",
+      "needs_and_accessibility": null,
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        },
+        {
+          "source_id": "SRC-002",
+          "locator": "§2"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "BR-001",
+      "category": "business",
+      "statement": "The pilot assessment shall require each associate to classify both approved cases correctly on the first assessed attempt.",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§2"
+        }
+      ],
+      "confirmation_status": "confirmed",
+      "confirmation_basis": "Signed pilot brief specifies the performance target.",
+      "priority": {
+        "value": "Must",
+        "status": "confirmed",
+        "rationale": "Required in the approved pilot materials."
+      },
+      "verification_method": "analysis",
+      "objective_ids": [
+        "OBJ-001",
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-001"
+      ]
+    },
+    {
+      "id": "FR-001",
+      "category": "functional",
+      "statement": "The simulation shall require the associate to compare the label lot code with the receipt lot code before recording a disposition.",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        },
+        {
+          "source_id": "SRC-002",
+          "locator": "§2"
+        }
+      ],
+      "confirmation_status": "confirmed",
+      "confirmation_basis": "The signed pilot brief explicitly requires the simulation to enforce the sequence in WI-07.",
+      "priority": {
+        "value": "Must",
+        "status": "confirmed",
+        "rationale": "Required in the approved pilot materials."
+      },
+      "verification_method": "test",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-002"
+      ]
+    },
+    {
+      "id": "FR-002",
+      "category": "functional",
+      "statement": "The simulation shall support recording Accept for a matching lot code after comparison.",
+      "evidence": [
+        {
+          "source_id": "SRC-002",
+          "locator": "§3"
+        }
+      ],
+      "confirmation_status": "confirmed",
+      "confirmation_basis": "WI-07 defines the matching case included in signed pilot scope.",
+      "priority": {
+        "value": "Must",
+        "status": "confirmed",
+        "rationale": "Required in the approved pilot materials."
+      },
+      "verification_method": "test",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-003"
+      ]
+    },
+    {
+      "id": "FR-003",
+      "category": "functional",
+      "statement": "The simulation shall support recording Hold for a mismatched lot code after comparison.",
+      "evidence": [
+        {
+          "source_id": "SRC-002",
+          "locator": "§4"
+        }
+      ],
+      "confirmation_status": "confirmed",
+      "confirmation_basis": "WI-07 defines the mismatch case included in signed pilot scope.",
+      "priority": {
+        "value": "Must",
+        "status": "confirmed",
+        "rationale": "Required in the approved pilot materials."
+      },
+      "verification_method": "test",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-004"
+      ]
+    },
+    {
+      "id": "HWD-001",
+      "category": "hardware",
+      "statement": "The pilot build shall run through the disposition task on the client-supplied standalone headsets with Wi-Fi disabled.",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§1"
+        }
+      ],
+      "confirmation_status": "confirmed",
+      "confirmation_basis": "The site note records the approved deployment condition.",
+      "priority": {
+        "value": "Must",
+        "status": "confirmed",
+        "rationale": "Required in the approved pilot materials."
+      },
+      "verification_method": "demonstration",
+      "objective_ids": [],
+      "acceptance_ids": [
+        "AC-005"
+      ]
+    }
+  ],
+  "scope": [
+    {
+      "id": "SCP-001",
+      "direction": "in",
+      "statement": "Receiving rehearsal and first assessment for WI-07 §§2–4.",
+      "confirmation_status": "confirmed",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        },
+        {
+          "source_id": "SRC-001",
+          "locator": "§2"
+        }
+      ],
+      "requirement_ids": [
+        "BR-001",
+        "FR-001",
+        "FR-002",
+        "FR-003"
+      ]
+    },
+    {
+      "id": "SCP-002",
+      "direction": "out",
+      "statement": "Inventory system integration for the pilot.",
+      "confirmation_status": "confirmed",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§3"
+        }
+      ],
+      "requirement_ids": []
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "statement": "The approved label samples may be available in a reusable digital format.",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§2"
+        }
+      ],
+      "status": "pending",
+      "owner": "Quality Lead",
+      "validation_and_impact": "Obtain the samples and confirm format. Plan label asset creation if reusable digital files are unavailable."
+    }
+  ],
+  "constraints": [
+    {
+      "id": "CON-001",
+      "statement": "Wi-Fi is disabled for training deployment.",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§1"
+        }
+      ],
+      "status": "validated",
+      "owner": "Site IT lead",
+      "impact": "Deployment verification requires a full run with Wi-Fi disabled.",
+      "affected_ids": [
+        "HWD-001",
+        "AC-005"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "DEP-001",
+      "dependent_requirement_ids": [
+        "FR-002",
+        "FR-003"
+      ],
+      "predecessor_ids": [
+        "FR-001"
+      ],
+      "external_prerequisite": null,
+      "relationship": "Disposition follows lot-code comparison.",
+      "owner": null,
+      "status": "open",
+      "impact": "Disposition tests require a working comparison flow."
+    },
+    {
+      "id": "DEP-002",
+      "dependent_requirement_ids": [
+        "BR-001",
+        "FR-002",
+        "FR-003"
+      ],
+      "predecessor_ids": [],
+      "external_prerequisite": "Quality-approved matching and mismatched label and receipt samples.",
+      "relationship": "Approved cases are required for assessment and acceptance.",
+      "owner": "Quality Lead",
+      "status": "open",
+      "impact": "QA cannot sign off the sample-based tests until approved fixtures are available."
+    },
+    {
+      "id": "DEP-003",
+      "dependent_requirement_ids": [
+        "HWD-001"
+      ],
+      "predecessor_ids": [],
+      "external_prerequisite": "Client-supplied headset model and access to a pilot device.",
+      "relationship": "Offline demonstration requires a device from the pilot fleet.",
+      "owner": "Site IT lead",
+      "status": "open",
+      "impact": "Device-specific deployment and acceptance await fleet confirmation."
+    }
+  ],
+  "traceability": [
+    {
+      "requirement_id": "BR-001",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§2"
+        }
+      ],
+      "objective_ids": [
+        "OBJ-001",
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-001"
+      ],
+      "decision_ids": [],
+      "coverage": "Source obligation mapped to acceptance. Sample approval remains open under DEP-002 where applicable."
+    },
+    {
+      "requirement_id": "FR-001",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        },
+        {
+          "source_id": "SRC-002",
+          "locator": "§2"
+        }
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-002"
+      ],
+      "decision_ids": [],
+      "coverage": "Covers the prerequisite that comparison must occur before disposition."
+    },
+    {
+      "requirement_id": "FR-002",
+      "evidence": [
+        {
+          "source_id": "SRC-002",
+          "locator": "§3"
+        }
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-003"
+      ],
+      "decision_ids": [],
+      "coverage": "Source obligation mapped to acceptance. Sample approval remains open under DEP-002 where applicable."
+    },
+    {
+      "requirement_id": "FR-003",
+      "evidence": [
+        {
+          "source_id": "SRC-002",
+          "locator": "§4"
+        }
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-004"
+      ],
+      "decision_ids": [],
+      "coverage": "Source obligation mapped to acceptance. Sample approval remains open under DEP-002 where applicable."
+    },
+    {
+      "requirement_id": "HWD-001",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§1"
+        }
+      ],
+      "objective_ids": [],
+      "acceptance_ids": [
+        "AC-005"
+      ],
+      "decision_ids": [
+        "DEC-001"
+      ],
+      "coverage": "Site deployment constraint. Pilot model is pending under QST-001."
+    }
+  ],
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "BR-001"
+      ],
+      "setup": "An associate sits their first assessment with both Quality-approved cases.",
+      "action": "Review both recorded classifications on the facilitator assessment sheet.",
+      "pass_condition": "The sheet records the correct disposition in both cases on the first attempt.",
+      "verification_method": "analysis",
+      "verification_evidence": "Completed facilitator assessment sheet.",
+      "status": "defined"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "setup": "A training case is open and the comparison is incomplete.",
+      "action": "Attempt to record a disposition before comparing the codes.",
+      "pass_condition": "No disposition is recorded while the comparison is incomplete.",
+      "verification_method": "test",
+      "verification_evidence": "Test record with comparison and disposition state.",
+      "status": "defined"
+    },
+    {
+      "id": "AC-003",
+      "requirement_ids": [
+        "FR-002"
+      ],
+      "setup": "An approved case has matching label and receipt lot codes.",
+      "action": "Compare both codes and record Accept.",
+      "pass_condition": "The case records Accept.",
+      "verification_method": "test",
+      "verification_evidence": "Recorded disposition for the matching fixture.",
+      "status": "defined"
+    },
+    {
+      "id": "AC-004",
+      "requirement_ids": [
+        "FR-003"
+      ],
+      "setup": "An approved case has mismatched label and receipt lot codes.",
+      "action": "Compare both codes and record Hold.",
+      "pass_condition": "The case records Hold.",
+      "verification_method": "test",
+      "verification_evidence": "Recorded disposition for the mismatch fixture.",
+      "status": "defined"
+    },
+    {
+      "id": "AC-005",
+      "requirement_ids": [
+        "HWD-001"
+      ],
+      "setup": "The pilot build is available on a client-supplied pilot headset with Wi-Fi disabled.",
+      "action": "Launch the build and complete the disposition task.",
+      "pass_condition": "The build launches and the disposition task completes with Wi-Fi disabled throughout.",
+      "verification_method": "demonstration",
+      "verification_evidence": "Device model, build version, Wi-Fi state, and observed completion.",
+      "status": "defined"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "QST-001",
+      "question": "Which headset model will Site IT allocate for the pilot, and when can QA access one?",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§1"
+        }
+      ],
+      "affected_ids": [
+        "HWD-001",
+        "AC-005",
+        "DEP-003"
+      ],
+      "owner": "Site IT lead",
+      "status": "open",
+      "impact": "Needed for device-specific design and deployment acceptance.",
+      "decision_ids": [
+        "DEC-001"
+      ]
+    },
+    {
+      "id": "QST-002",
+      "question": "Which approved label and receipt samples will Quality supply, and in what format?",
+      "evidence": [
+        {
+          "source_id": "SRC-003",
+          "locator": "§2"
+        }
+      ],
+      "affected_ids": [
+        "BR-001",
+        "AC-001",
+        "AC-003",
+        "AC-004",
+        "ASM-001",
+        "DEP-002"
+      ],
+      "owner": "Quality Lead",
+      "status": "open",
+      "impact": "Required to freeze test fixtures and validate visual references.",
+      "decision_ids": []
+    },
+    {
+      "id": "QST-003",
+      "question": "How will the Training Lead measure readiness before live stock handling, and what baseline will be used?",
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "§1"
+        }
+      ],
+      "affected_ids": [
+        "OBJ-001"
+      ],
+      "owner": "Training Lead",
+      "status": "open",
+      "impact": "Needed to assess the business outcome beyond the in-simulation assessment.",
+      "decision_ids": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "issue": "Confirm the device configuration for the offline pilot.",
+      "options": [],
+      "affected_ids": [
+        "HWD-001",
+        "AC-005",
+        "DEP-003"
+      ],
+      "owner": "Site IT lead",
+      "status": "open",
+      "due_date": null,
+      "impact": "The final deployment setup and headset-specific acceptance cannot be completed.",
+      "resolution": null,
+      "approval_evidence": []
+    }
+  ],
+  "changes": [],
+  "handoff": {
+    "can_proceed": [
+      "Research the WI-07 comparison and disposition flow. Creative development may explore interaction approaches using the approved terminology."
+    ],
+    "needs_validation": [
+      "Confirm label fixtures, pilot headset configuration, and business readiness measures."
+    ],
+    "blocked": [
+      "Headset-specific acceptance and formal QA sign-off for sample-based tests."
+    ]
+  }
+}

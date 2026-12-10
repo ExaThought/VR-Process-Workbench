@@ -1,0 +1,120 @@
+{
+  "skill": "vr-memory-optimization-specialist",
+  "stage": 11,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval": null,
+  "target": {
+    "candidate_id": "BUILD-FIXTURE-A",
+    "platform": "Standalone XR fixture",
+    "hardware": null,
+    "tool_versions": [],
+    "runtime_version": null
+  },
+  "inputs": [
+    {
+      "id": "SRC-001",
+      "title": "Synthetic approved-scope fixture",
+      "version": "1",
+      "locator": "Evaluation fixture, missing-capability case",
+      "status": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "memory_usage_report": {
+      "status": "blocked",
+      "artifact_path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "rationale": "Only package size is available"
+    },
+    "asset_memory_breakdown": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "resource_dependency_analysis": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "memory_leak_assessment": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "loading_and_unloading_recommendations": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "optimized_asset_and_resource_configurations": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "repeated_session_memory_results": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "before_and_after_measurements": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "candidate_id": "BUILD-FIXTURE-A",
+      "upstream_ids": [
+        {
+          "input_id": "SRC-001",
+          "id": "REQ-FIXTURE-1",
+          "kind": "requirement"
+        }
+      ],
+      "priority": "P0",
+      "classification": "unknown",
+      "outcome": "blocked",
+      "acceptance": {
+        "setup": "Only package size is available",
+        "action": "Obtain the missing capability and verify the success fixture.",
+        "expected": "Tune approved texture policy and compare visual and memory evidence",
+        "scope": "packaged_app",
+        "evidence_kind": "test"
+      },
+      "actual": null,
+      "role_details": {
+        "allocation_class": null,
+        "load_and_retention_boundary": null,
+        "peak_and_settled_memory": null
+      },
+      "evidence_ids": [],
+      "owner": "VR Memory Optimization Specialist"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "id": "QST-001",
+      "kind": "limitation",
+      "description": "Only package size is available",
+      "impact": "Report disk size separately and keep runtime memory unmeasured",
+      "owner": "VR Memory Optimization Specialist",
+      "next_check": "Large textures drive persistent memory",
+      "severity": "unknown"
+    }
+  ]
+}

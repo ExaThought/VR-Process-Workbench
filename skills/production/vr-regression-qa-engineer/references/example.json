@@ -1,0 +1,126 @@
+{
+  "skill": "vr-regression-qa-engineer",
+  "stage": 12,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval": null,
+  "target": {
+    "candidate_id": "BUILD-FIXTURE-A",
+    "platform": "Standalone XR fixture",
+    "hardware": null,
+    "tool_versions": [],
+    "runtime_version": null
+  },
+  "inputs": [
+    {
+      "id": "SRC-001",
+      "title": "Synthetic approved-scope fixture",
+      "version": "1",
+      "locator": "Evaluation fixture, missing-capability case",
+      "status": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "change_impact_assessment": {
+      "status": "blocked",
+      "artifact_path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "rationale": "Automated tests lack headset input"
+    },
+    "regression_test_suite": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "smoke_and_sanity_suite": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "defect_retest_report": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "automated_test_scripts_where_supported": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "regression_execution_results": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "build_to_build_comparison": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "regression_defect_register": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "release_regression_recommendation": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "candidate_id": "BUILD-FIXTURE-A",
+      "upstream_ids": [
+        {
+          "input_id": "SRC-001",
+          "id": "REQ-FIXTURE-1",
+          "kind": "requirement"
+        }
+      ],
+      "priority": "P0",
+      "classification": "unknown",
+      "outcome": "blocked",
+      "acceptance": {
+        "setup": "Automated tests lack headset input",
+        "action": "Obtain the missing capability and verify the success fixture.",
+        "expected": "Link evidence and results independently",
+        "scope": "packaged_app",
+        "evidence_kind": "test"
+      },
+      "actual": null,
+      "role_details": {
+        "changed_surface_and_dependency": null,
+        "retest_vs_regression": null,
+        "candidate_evidence": null
+      },
+      "evidence_ids": [],
+      "owner": "VR Regression QA Engineer"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "id": "QST-001",
+      "kind": "limitation",
+      "description": "Automated tests lack headset input",
+      "impact": "Mark physical tracking coverage pending",
+      "owner": "VR Regression QA Engineer",
+      "next_check": "Manager fix passes targeted test and shared reset tests",
+      "severity": "unknown"
+    }
+  ]
+}

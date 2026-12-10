@@ -1,0 +1,126 @@
+{
+  "skill": "vr-performance-qa-engineer",
+  "stage": 12,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval": null,
+  "target": {
+    "candidate_id": "BUILD-FIXTURE-A",
+    "platform": "Standalone XR fixture",
+    "hardware": null,
+    "tool_versions": [],
+    "runtime_version": null
+  },
+  "inputs": [
+    {
+      "id": "SRC-001",
+      "title": "Synthetic approved-scope fixture",
+      "version": "1",
+      "locator": "Evaluation fixture, missing-capability case",
+      "status": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "performance_test_plan": {
+      "status": "blocked",
+      "artifact_path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "rationale": "No profiler or exact candidate"
+    },
+    "benchmark_scenario_registry": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "device_performance_measurements": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "cpu_and_gpu_frame_time_report": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "memory_and_loading_report": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "thermal_stability_assessment": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "endurance_test_results": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "performance_defect_register": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "performance_acceptance_recommendation": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "candidate_id": "BUILD-FIXTURE-A",
+      "upstream_ids": [
+        {
+          "input_id": "SRC-001",
+          "id": "REQ-FIXTURE-1",
+          "kind": "requirement"
+        }
+      ],
+      "priority": "P0",
+      "classification": "unknown",
+      "outcome": "blocked",
+      "acceptance": {
+        "setup": "No profiler or exact candidate",
+        "action": "Obtain the missing capability and verify the success fixture.",
+        "expected": "Retain timings and workload conditions",
+        "scope": "packaged_app",
+        "evidence_kind": "test"
+      },
+      "actual": null,
+      "role_details": {
+        "test_workload_and_candidate": null,
+        "frame_distribution_and_resource_evidence": null,
+        "threshold_verdict": null
+      },
+      "evidence_ids": [],
+      "owner": "VR Performance QA Engineer"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "id": "QST-001",
+      "kind": "limitation",
+      "description": "No profiler or exact candidate",
+      "impact": "Keep performance acceptance blocked",
+      "owner": "VR Performance QA Engineer",
+      "next_check": "Heavy VFX scene and repeated visits meet agreed budgets",
+      "severity": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Deployment Specialist"
+  short_description: "VR Deployment Specialist for enterprise XR"
+  default_prompt: "Use $vr-deployment-specialist to deploy approved releases to authorized XR devices for my approved XR project."

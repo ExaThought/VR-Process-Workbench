@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-09",
+  "scope": "Codex session discovery and public documentation; refresh before production use.",
+  "tools": [
+    {
+      "name": "Unreal MCP",
+      "mode": "mcp",
+      "provider": "Epic Games",
+      "status": "DISCOVERY_VERIFIED",
+      "capabilities": [
+        "Discover live editor toolsets",
+        "Inspect available actor, asset, Blueprint, UMG, Niagara and Sequencer toolsets"
+      ],
+      "execution_requirements": "Verify the active project, engine compatibility, exact registered operation and edit authorization.",
+      "evidence": [
+        "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
+        "https://www.unrealengine.com/news/unreal-engine-5-8-is-now-available"
+      ],
+      "session": {
+        "namespace": "mcp__unreal_mcp",
+        "count": 3,
+        "probe": "list_toolsets returned a live toolset catalog. Project association, individual operations and write permissions were not tested."
+      }
+    },
+    {
+      "name": "Motul Unreal MCP",
+      "mode": "mcp",
+      "provider": "Session-configured Unreal bridge",
+      "status": "EXPOSED",
+      "capabilities": [
+        "Project/editor operations advertised in session catalog",
+        "Project-specific scene and asset tooling"
+      ],
+      "execution_requirements": "Confirm endpoint reaches the intended editor and project before use.",
+      "evidence": [],
+      "session": {
+        "namespace": "mcp__unreal_motul",
+        "count": 75,
+        "probe": null
+      }
+    },
+    {
+      "name": "Unity MCP",
+      "mode": "mcp",
+      "provider": "CoplayDev community distribution documented; session implementation unverified",
+      "status": "EXPOSED",
+      "capabilities": [
+        "Editor and asset operations advertised",
+        "Console and editor controls advertised"
+      ],
+      "execution_requirements": "Verify matching Editor, Unity package, server version and active project.",
+      "evidence": [
+        "https://github.com/CoplayDev/unity-mcp"
+      ],
+      "session": {
+        "namespace": "mcp__unityMCP",
+        "count": 48,
+        "probe": null
+      }
+    },
+    {
+      "name": "Unity CLI",
+      "mode": "cli",
+      "provider": "Unity",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Vendor-supported Unity command-line workflow"
+      ],
+      "execution_requirements": "Verify local installation and target compatibility. This is separate from the exposed Unity MCP bridge.",
+      "evidence": [
+        "https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli"
+      ],
+      "session": null
+    },
+    {
+      "name": "Blender MCP",
+      "mode": "mcp",
+      "provider": "ahujasid community project",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Blender scene bridge via local add-on/server",
+        "Tool-scoped scene inspection and modification"
+      ],
+      "execution_requirements": "Verify installed add-on/server and Blender version. No Blender MCP namespace appeared in the session catalog.",
+      "evidence": [
+        "https://github.com/ahujasid/mcp-for-blender"
+      ],
+      "session": null
+    },
+    {
+      "name": "Blender Python",
+      "mode": "cli",
+      "provider": "Blender Foundation",
+      "status": "LOCAL_DETECTED",
+      "capabilities": [
+        "Local Blender application and potential Python/background execution path"
+      ],
+      "execution_requirements": "Blender 5.0 executable inspected on disk. Select the approved version and verify invocation, imports and export on a copy.",
+      "evidence": [
+        "https://www.blender.org/download/"
+      ],
+      "session": null
+    },
+    {
+      "name": "Meta Horizon OS MCP",
+      "mode": "mcp",
+      "provider": "Meta",
+      "status": "EXPOSED",
+      "capabilities": [
+        "Device, screenshot, log and profiling operations advertised",
+        "Horizon OS development support"
+      ],
+      "execution_requirements": "Verify headset discovery, developer permission, build identity and exact device operation; connection to a headset not tested.",
+      "evidence": [
+        "https://developers.meta.com/vr/discover/ai-tools/",
+        "https://developers.meta.com/vr/essentials/metavr-overview/"
+      ],
+      "session": {
+        "namespace": "mcp__metavr",
+        "count": 77,
+        "probe": null
+      }
+    },
+    {
+      "name": "Figma MCP",
+      "mode": "mcp",
+      "provider": "Figma",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Design context and supported canvas tools",
+        "Remote or desktop setup depending on workflow"
+      ],
+      "execution_requirements": "Requires supported client, authenticated workspace and file access. Do not assume write scope from read access.",
+      "evidence": [
+        "https://developers.figma.com/docs/figma-mcp-server/",
+        "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/"
+      ],
+      "session": null
+    },
+    {
+      "name": "Pencil MCP",
+      "mode": "mcp",
+      "provider": "Pencil",
+      "status": "EXPOSED",
+      "capabilities": [
+        "Design editor inspection and editing operations advertised"
+      ],
+      "execution_requirements": "Confirm document is open and the exact operation is available.",
+      "evidence": [
+        "https://docs.pencil.dev/getting-started/ai-integration"
+      ],
+      "session": {
+        "namespace": "mcp__pencil",
+        "count": 13,
+        "probe": null
+      }
+    },
+    {
+      "name": "Autodesk Fusion MCP",
+      "mode": "mcp",
+      "provider": "Autodesk",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Fusion local MCP integrations",
+        "CAD operation discovery"
+      ],
+      "execution_requirements": "Confirm Fusion edition, integration and tool scope. Accept an existing authorized CAD export when appropriate.",
+      "evidence": [
+        "https://help.autodesk.com/cloudhelp/ENU/Fusion-MCP/files/FMCP-OVERVIEW.htm",
+        "https://github.com/Autodesk/ai-integrations/blob/main/fusion/local-mcp-server/README.md"
+      ],
+      "session": null
+    },
+    {
+      "name": "GitHub MCP",
+      "mode": "mcp",
+      "provider": "GitHub",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Remote repository, issues and PR workflows where authorized"
+      ],
+      "execution_requirements": "Requires authenticated repository scope and explicit authorization for external actions.",
+      "evidence": [
+        "https://github.com/github/github-mcp-server"
+      ],
+      "session": null
+    },
+    {
+      "name": "Git CLI",
+      "mode": "cli",
+      "provider": "Git",
+      "status": "LOCAL_VERIFIED",
+      "capabilities": [
+        "Repository status and source revision identity"
+      ],
+      "execution_requirements": "Local version 2.52.0.windows.1 returned. Remote access and repository-specific write permissions are separate.",
+      "evidence": [
+        "https://git-scm.com/docs"
+      ],
+      "session": null
+    },
+    {
+      "name": "Android Debug Bridge",
+      "mode": "cli",
+      "provider": "Android Developers",
+      "status": "LOCAL_VERIFIED",
+      "capabilities": [
+        "Android device management, app lifecycle and logs where authorized"
+      ],
+      "execution_requirements": "Local adb version 1.0.41/platform tools 37.0.1 returned. No connected device or install operation tested.",
+      "evidence": [
+        "https://developer.android.com/tools/adb"
+      ],
+      "session": null
+    },
+    {
+      "name": "Unreal build toolchain",
+      "mode": "toolchain",
+      "provider": "Epic Games and target SDK provider",
+      "status": "LOCAL_DETECTED",
+      "capabilities": [
+        "Unreal SDK, build, cook and packaging route"
+      ],
+      "execution_requirements": "UE 5.8.4 installation observed. Compiler, SDK/NDK, packaging and project-specific compatibility remain task checks.",
+      "evidence": [
+        "https://dev.epicgames.com/documentation/unreal-engine/android-development-requirements-for-unreal-engine"
+      ],
+      "session": null
+    },
+    {
+      "name": "FFmpeg",
+      "mode": "cli",
+      "provider": "FFmpeg project",
+      "status": "DOCUMENTED",
+      "capabilities": [
+        "Media conversion and inspection when installed"
+      ],
+      "execution_requirements": "Executable was not found on PATH; verify other installations and approved codec/rights before use.",
+      "evidence": [
+        "https://ffmpeg.org/documentation.html"
+      ],
+      "session": null
+    },
+    {
+      "name": "Image generation",
+      "mode": "platform_tool",
+      "provider": "Codex session",
+      "status": "EXPOSED",
+      "capabilities": [
+        "Generate or edit concept and storyboard imagery"
+      ],
+      "execution_requirements": "Confirm source usage rights and target operation. Label synthetic geometry and identities as illustrative.",
+      "evidence": [],
+      "session": {
+        "namespace": "image_gen",
+        "count": 1,
+        "probe": null
+      }
+    },
+    {
+      "name": "Web research",
+      "mode": "platform_tool",
+      "provider": "Codex session",
+      "status": "LOCAL_VERIFIED",
+      "capabilities": [
+        "Read public references and vendor documentation"
+      ],
+      "execution_requirements": "Verify source authority and access coverage; this was used to research documented integrations.",
+      "evidence": [],
+      "session": {
+        "namespace": "web",
+        "count": 1,
+        "probe": "Public vendor and upstream documentation retrieved."
+      }
+    },
+    {
+      "name": "Workspace files",
+      "mode": "platform_tool",
+      "provider": "Codex session",
+      "status": "LOCAL_VERIFIED",
+      "capabilities": [
+        "Read and write scoped project artifacts",
+        "Local structured output and validation"
+      ],
+      "execution_requirements": "Respect workspace permissions and actual access to source files.",
+      "evidence": [],
+      "session": {
+        "namespace": "exec_command",
+        "count": 1,
+        "probe": "Workspace filesystem and installed metadata inspected."
+      }
+    },
+    {
+      "name": "Physical XR headset",
+      "mode": "hardware",
+      "provider": "Project operations",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "Representative physical-device inspection and acceptance"
+      ],
+      "execution_requirements": "Verify actual model, firmware, connection, availability, permissions and candidate. No device validation performed.",
+      "evidence": [],
+      "session": null
+    },
+    {
+      "name": "Target profiler",
+      "mode": "toolchain",
+      "provider": "Target platform and engine",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "CPU/GPU traces and frame timing",
+        "Memory and thermal measurements"
+      ],
+      "execution_requirements": "Verify profiler support for the target device and renderer, and retain raw trace evidence.",
+      "evidence": [
+        "https://dev.epicgames.com/documentation/unreal-engine/unreal-insights-in-unreal-engine",
+        "https://developers.meta.com/vr/documentation/unreal/ts-ovr-best-practices/"
+      ],
+      "session": null
+    },
+    {
+      "name": "Audio editor and playback",
+      "mode": "toolchain",
+      "provider": "Project-approved audio stack",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "Edit or inspect cues, waveform and recorded audio"
+      ],
+      "execution_requirements": "Verify installed tool, rights, output encoding and audition context. Use FFmpeg only for supported conversion/inspection.",
+      "evidence": [],
+      "session": null
+    },
+    {
+      "name": "Authorized voice production",
+      "mode": "service",
+      "provider": "Project-approved provider or voice performer",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "Human voice recording or approved synthetic VO"
+      ],
+      "execution_requirements": "Verify scripts, rights and consent, locale and actual generation/recording capabilities.",
+      "evidence": [],
+      "session": null
+    },
+    {
+      "name": "Usability test session",
+      "mode": "service",
+      "provider": "Project UX research and operations",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "Representative participant testing"
+      ],
+      "execution_requirements": "Confirm recruitment, consent, target setup and applicable privacy/comfort controls.",
+      "evidence": [],
+      "session": null
+    },
+    {
+      "name": "Human release authority",
+      "mode": "service",
+      "provider": "Project release owner",
+      "status": "PROJECT_CHECK",
+      "capabilities": [
+        "Candidate-specific authorization"
+      ],
+      "execution_requirements": "Obtain recorded human decision for exact build and scope. A tool or QA result grants no approval.",
+      "evidence": [],
+      "session": null
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VR market and experience benchmark report",
+  "description": "Validate source observation boundaries, assessment comparability, and cross-record references separately.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "landscape",
+    "sources",
+    "evidence",
+    "shortlist",
+    "benchmarks",
+    "experience_findings",
+    "visual_library",
+    "interaction_library",
+    "gameplay_library",
+    "audience_expectations",
+    "differentiation",
+    "recommendations",
+    "handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "research_date",
+        "business_objective",
+        "audience",
+        "product_and_industry",
+        "venue",
+        "target_platform",
+        "session_constraints",
+        "assumptions",
+        "search_scope"
+      ],
+      "properties": {
+        "title": {"type":"string","minLength":1},
+        "research_date": {"type":"string","format":"date"},
+        "business_objective": {"type":"string","minLength":1},
+        "audience": {"type":"string","minLength":1},
+        "product_and_industry": {"type":["string","null"],"minLength":1},
+        "venue": {"type":["string","null"],"minLength":1},
+        "target_platform": {"type":["string","null"],"minLength":1},
+        "session_constraints": {"type":["string","null"],"minLength":1},
+        "assumptions": {"type":"array","items":{"type":"string","minLength":1}},
+        "search_scope": {"type":"string","minLength":1}
+      }
+    },
+    "landscape": {"type":"array","items":{"$ref":"#/$defs/group"}},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}},
+    "shortlist": {"type":"array","items":{"$ref":"#/$defs/reference"}},
+    "benchmarks": {"type":"array","items":{"$ref":"#/$defs/benchmark"}},
+    "experience_findings": {"type":"array","items":{"$ref":"#/$defs/finding"}},
+    "visual_library": {"type":"array","items":{"$ref":"#/$defs/visual"}},
+    "interaction_library": {"type":"array","items":{"$ref":"#/$defs/pattern"}},
+    "gameplay_library": {"type":"array","items":{"$ref":"#/$defs/gameplay"}},
+    "audience_expectations": {"type":"array","items":{"$ref":"#/$defs/audience"}},
+    "differentiation": {"type":"array","items":{"$ref":"#/$defs/differentiation"}},
+    "recommendations": {"type":"array","items":{"$ref":"#/$defs/recommendation"}},
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["informs","coverage_gaps","requires_validation"],
+      "properties": {
+        "informs": {"type":"array","items":{"type":"string","minLength":1}},
+        "coverage_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+        "requires_validation": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    }
+  },
+  "$defs": {
+    "group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","name","question","inclusion_criteria","reference_ids","coverage_limit"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:GRP)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "question": {"type":"string","minLength":1},
+        "inclusion_criteria": {"type":"string","minLength":1},
+        "reference_ids": {"type":"array","items":{"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},"uniqueItems":true},
+        "coverage_limit": {"type":"string","minLength":1}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "url",
+        "artifact",
+        "source_type",
+        "capture_context",
+        "publication_or_revision_date",
+        "accessed_on",
+        "review_status",
+        "reviewed_material"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "publisher": {"type":["string","null"],"minLength":1},
+        "url": {"anyOf":[{"type":"string","format":"uri"},{"type":"null"}]},
+        "artifact": {"type":["string","null"],"minLength":1},
+        "source_type": {
+          "enum": [
+            "gameplay",
+            "product_demo",
+            "screenshot",
+            "case_study",
+            "documentation",
+            "experience_page",
+            "review",
+            "interview",
+            "firsthand_record",
+            "other"
+          ]
+        },
+        "capture_context": {"type":["string","null"],"minLength":1},
+        "publication_or_revision_date": {"type":["string","null"],"minLength":1},
+        "accessed_on": {"anyOf":[{"type":"string","format":"date"},{"type":"null"}]},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "reviewed_material": {"type":"string","minLength":1}
+      },
+      "anyOf": [
+        {
+          "properties": {"url":{"type":"string","format":"uri"}}
+        },
+        {
+          "properties": {"artifact":{"type":"string","minLength":1}}
+        }
+      ]
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","reference_id","claim","status","confidence","basis_and_limits","citations"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+        "reference_id": {"anyOf":[{"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},{"type":"null"}]},
+        "claim": {"type":"string","minLength":1},
+        "status": {"enum":["observed","documented","publisher_claim","inferred","unknown"]},
+        "confidence": {"enum":["high","medium","low","unassessed"]},
+        "basis_and_limits": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"enum":["observed","documented","publisher_claim","inferred"]}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "experience_name",
+        "developer_or_organization",
+        "platforms",
+        "platform_details",
+        "reviewed_build_or_medium",
+        "source_ids",
+        "evidence_ids",
+        "technique",
+        "rationale",
+        "applicability",
+        "limitations",
+        "evidence_confidence",
+        "confidence_basis"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "experience_name": {"type":"string","minLength":1},
+        "developer_or_organization": {"type":["string","null"],"minLength":1},
+        "platforms": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "standalone_vr",
+              "pcvr",
+              "console_vr",
+              "mobile_ar",
+              "flatscreen",
+              "cinematic",
+              "installation",
+              "other",
+              "unknown"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "platform_details": {"type":["string","null"],"minLength":1},
+        "reviewed_build_or_medium": {"type":"string","minLength":1},
+        "source_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "technique": {"type":["string","null"],"minLength":1},
+        "rationale": {"type":["string","null"],"minLength":1},
+        "applicability": {"type":"string","minLength":1},
+        "limitations": {"type":"string","minLength":1},
+        "evidence_confidence": {"enum":["high","medium","low","unassessed"]},
+        "confidence_basis": {"type":"string","minLength":1}
+      }
+    },
+    "benchmark": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reference_id","criterion","assessment","rationale","evidence_ids"],
+      "properties": {
+        "reference_id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "criterion": {"type":"string","minLength":1},
+        "assessment": {"enum":[1,2,3,"not_assessed","not_applicable"]},
+        "rationale": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"assessment":{"type":"integer"}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reference_id","kind","statement","evidence_ids"],
+      "properties": {
+        "reference_id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "kind": {"enum":["strength","weakness","gap"]},
+        "statement": {"type":"string","minLength":1},
+        "evidence_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "reference_id",
+        "technique",
+        "observed_detail",
+        "rationale",
+        "transfer_and_limits",
+        "media_locators",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:VIS)-[0-9]{3,}$"},
+        "reference_id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "technique": {"type":"string","minLength":1},
+        "observed_detail": {"type":["string","null"],"minLength":1},
+        "rationale": {"type":"string","minLength":1},
+        "transfer_and_limits": {"type":"string","minLength":1},
+        "media_locators": {"type":"array","items":{"$ref":"#/$defs/citation"},"minItems":1},
+        "evidence_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "pattern": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "reference_id",
+        "name",
+        "user_context_and_goal",
+        "cue",
+        "user_action",
+        "system_response",
+        "recovery_or_friction",
+        "rationale",
+        "transfer_and_limits",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PAT)-[0-9]{3,}$"},
+        "reference_id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "user_context_and_goal": {"type":"string","minLength":1},
+        "cue": {"type":["string","null"],"minLength":1},
+        "user_action": {"type":["string","null"],"minLength":1},
+        "system_response": {"type":["string","null"],"minLength":1},
+        "recovery_or_friction": {"type":["string","null"],"minLength":1},
+        "rationale": {"type":"string","minLength":1},
+        "transfer_and_limits": {"type":"string","minLength":1},
+        "evidence_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "gameplay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "reference_id",
+        "mechanic_or_loop",
+        "available_sequence",
+        "pacing_or_agency",
+        "transfer_and_limits",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:GME)-[0-9]{3,}$"},
+        "reference_id": {"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},
+        "mechanic_or_loop": {"type":"string","minLength":1},
+        "available_sequence": {"type":"string","minLength":1},
+        "pacing_or_agency": {"type":"string","minLength":1},
+        "transfer_and_limits": {"type":"string","minLength":1},
+        "evidence_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","audience","finding","status","evidence_ids","implication_and_gap"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AUD)-[0-9]{3,}$"},
+        "audience": {"type":"string","minLength":1},
+        "finding": {"type":"string","minLength":1},
+        "status": {"enum":["observed","documented","publisher_claim","inferred","unknown"]},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "implication_and_gap": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"status":{"enum":["observed","documented","publisher_claim"]}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "differentiation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","opportunity","goal_and_audience","reference_ids","evidence_ids","basis_and_validation"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DIF)-[0-9]{3,}$"},
+        "opportunity": {"type":"string","minLength":1},
+        "goal_and_audience": {"type":"string","minLength":1},
+        "reference_ids": {"type":"array","items":{"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"},"uniqueItems":true},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "basis_and_validation": {"type":"string","minLength":1}
+      }
+    },
+    "recommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "statement",
+        "rationale",
+        "business_or_audience_fit",
+        "transfer_and_validation",
+        "evidence_ids",
+        "hypothesis_basis"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:REC)-[0-9]{3,}$"},
+        "kind": {"enum":["design_principle","technique_to_avoid"]},
+        "statement": {"type":"string","minLength":1},
+        "rationale": {"type":"string","minLength":1},
+        "business_or_audience_fit": {"type":"string","minLength":1},
+        "transfer_and_validation": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "hypothesis_basis": {"type":["string","null"],"minLength":1}
+      },
+      "anyOf": [
+        {
+          "properties": {"evidence_ids":{"minItems":1}}
+        },
+        {
+          "properties": {"hypothesis_basis":{"type":"string","minLength":1}}
+        }
+      ]
+    }
+  }
+}

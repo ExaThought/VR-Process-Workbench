@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Technical Director"
+  short_description: "\u2014 VR Technical Director for enterprise XR"
+  default_prompt: "Use $vr-technical-director to review my approved XR inputs and produce the specialist handoff."

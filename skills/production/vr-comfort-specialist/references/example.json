@@ -1,0 +1,120 @@
+{
+  "skill": "vr-comfort-specialist",
+  "stage": 11,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval": null,
+  "target": {
+    "candidate_id": "BUILD-FIXTURE-A",
+    "platform": "Standalone XR fixture",
+    "hardware": null,
+    "tool_versions": [],
+    "runtime_version": null
+  },
+  "inputs": [
+    {
+      "id": "SRC-001",
+      "title": "Synthetic approved-scope fixture",
+      "version": "1",
+      "locator": "Evaluation fixture, missing-capability case",
+      "status": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "vr_comfort_assessment": {
+      "status": "blocked",
+      "artifact_path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "rationale": "No participants or target headset"
+    },
+    "spatial_ergonomics_report": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "motion_discomfort_risk_register": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "accessibility_recommendations": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "corrective_action_backlog": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "representative_user_test_protocol": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "observed_user_test_results_where_available": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "comfort_acceptance_checklist": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "candidate_id": "BUILD-FIXTURE-A",
+      "upstream_ids": [
+        {
+          "input_id": "SRC-001",
+          "id": "REQ-FIXTURE-1",
+          "kind": "requirement"
+        }
+      ],
+      "priority": "P0",
+      "classification": "unknown",
+      "outcome": "blocked",
+      "acceptance": {
+        "setup": "No participants or target headset",
+        "action": "Obtain the missing capability and verify the success fixture.",
+        "expected": "Verify stable horizon, reach and readable cues",
+        "scope": "packaged_app",
+        "evidence_kind": "test"
+      },
+      "actual": null,
+      "role_details": {
+        "exposure_and_posture": null,
+        "comfort_finding": null,
+        "mitigation_and_stop_criteria": null
+      },
+      "evidence_ids": [],
+      "owner": "VR Comfort Specialist"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "id": "QST-001",
+      "kind": "limitation",
+      "description": "No participants or target headset",
+      "impact": "Produce a desk assessment with no participant results",
+      "owner": "VR Comfort Specialist",
+      "next_check": "Stationary touch interaction on representative hardware",
+      "severity": "unknown"
+    }
+  ]
+}

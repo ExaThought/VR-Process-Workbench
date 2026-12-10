@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Visual QA Engineer"
+  short_description: "VR Visual QA Engineer for enterprise XR"
+  default_prompt: "Use $vr-visual-qa-engineer to verify VR rendering defects and approved visual criteria for my approved XR project."

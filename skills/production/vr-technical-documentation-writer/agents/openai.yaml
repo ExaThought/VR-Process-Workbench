@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Technical Documentation Writer"
+  short_description: "VR Technical Documentation Writer for enterprise XR"
+  default_prompt: "Use $vr-technical-documentation-writer to document actual XR implementation, setup and operation for my approved XR project."

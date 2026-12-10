@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Animation Director"
+  short_description: "\u2014 VR Animation Director for enterprise XR"
+  default_prompt: "Use $vr-animation-director to review my approved XR inputs and produce the specialist handoff."

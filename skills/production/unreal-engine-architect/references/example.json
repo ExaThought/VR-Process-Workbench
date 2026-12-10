@@ -1,0 +1,120 @@
+{
+  "skill": "unreal-engine-architect",
+  "stage": 10,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval": null,
+  "target": {
+    "candidate_id": "BUILD-FIXTURE-A",
+    "platform": "Standalone XR fixture",
+    "hardware": null,
+    "tool_versions": [],
+    "runtime_version": null
+  },
+  "inputs": [
+    {
+      "id": "SRC-001",
+      "title": "Synthetic approved-scope fixture",
+      "version": "1",
+      "locator": "Evaluation fixture, missing-capability case",
+      "status": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "implemented_architecture_foundation": {
+      "status": "blocked",
+      "artifact_path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "rationale": "No editor or compiler"
+    },
+    "system_ownership_matrix": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "updated_dependency_diagram": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "manager_integration_contracts": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "data_schemas": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "lifecycle_specification": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "architecture_validation_report": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    },
+    "changed_asset_and_source_file_manifest": {
+      "status": "planned",
+      "artifact_path": null,
+      "record_ids": [],
+      "rationale": "Outside this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "candidate_id": "BUILD-FIXTURE-A",
+      "upstream_ids": [
+        {
+          "input_id": "SRC-001",
+          "id": "REQ-FIXTURE-1",
+          "kind": "requirement"
+        }
+      ],
+      "priority": "P0",
+      "classification": "unknown",
+      "outcome": "blocked",
+      "acceptance": {
+        "setup": "No editor or compiler",
+        "action": "Obtain the missing capability and verify the success fixture.",
+        "expected": "Reuse it and prove one owner per session",
+        "scope": "packaged_app",
+        "evidence_kind": "test"
+      },
+      "actual": null,
+      "role_details": {
+        "system_owner": null,
+        "dependency_and_lifetime": null,
+        "reset_invariant": null
+      },
+      "evidence_ids": [],
+      "owner": "Unreal Engine Architect"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "id": "QST-001",
+      "kind": "limitation",
+      "description": "No editor or compiler",
+      "impact": "Deliver a source-level ownership and lifecycle review with integration checks pending",
+      "owner": "Unreal Engine Architect",
+      "next_check": "Existing session subsystem owns state across map travel",
+      "severity": "unknown"
+    }
+  ]
+}

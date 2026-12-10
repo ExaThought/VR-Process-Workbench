@@ -1,0 +1,100 @@
+{
+  "skill": "vr-animation-director",
+  "stage": 9,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "animation_production_direction": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "reveal timing unknown"
+    },
+    "animation_sequence_inventory": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "motion_quality_standards": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "animation_timing_matrix": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "key_pose_references": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "animation_dependency_matrix": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "animation_acceptance_criteria": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "animation_quality_review": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "reveal timing unknown",
+      "key_pose": null,
+      "cue_timing": null,
+      "motion_constraints": null,
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result.",
+      "owner": "— VR Animation Director"
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "reveal timing unknown",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— VR Animation Director",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

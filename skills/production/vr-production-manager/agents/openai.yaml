@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Production Manager"
+  short_description: "VR Production Manager for enterprise XR"
+  default_prompt: "Use $vr-production-manager to manage XR delivery readiness, ownership and production closure for my approved XR project."

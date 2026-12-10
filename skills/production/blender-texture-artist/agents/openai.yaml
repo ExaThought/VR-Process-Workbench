@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Blender Texture Artist"
+  short_description: "\u2014 Blender Texture Artist for enterprise XR"
+  default_prompt: "Use $blender-texture-artist to review my approved XR inputs and produce the specialist handoff."

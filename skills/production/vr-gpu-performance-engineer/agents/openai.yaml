@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR GPU Performance Engineer"
+  short_description: "VR GPU Performance Engineer for enterprise XR"
+  default_prompt: "Use $vr-gpu-performance-engineer to attribute and reduce GPU bottlenecks in XR for my approved XR project."

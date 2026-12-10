@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Release Engineer"
+  short_description: "VR Release Engineer for enterprise XR"
+  default_prompt: "Use $vr-release-engineer to prepare and record a controlled XR release for my approved XR project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Lighting Optimization Specialist"
+  short_description: "VR Lighting Optimization Specialist for enterprise XR"
+  default_prompt: "Use $vr-lighting-optimization-specialist to optimize Unreal lighting against quality and runtime budgets for my approved XR project."

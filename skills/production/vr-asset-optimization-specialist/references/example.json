@@ -1,0 +1,100 @@
+{
+  "skill": "vr-asset-optimization-specialist",
+  "stage": 7,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "optimized_runtime_meshes": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "CAD component IDs unknown"
+    },
+    "lod_assets": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "collision_assets": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "before_and_after_complexity_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "material_and_texture_optimization_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "visual_difference_comparison": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "asset_manifest": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "remaining_performance_risks": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "CAD component IDs unknown",
+      "complexity_delta": null,
+      "preserved_function": null,
+      "runtime_check": null,
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result.",
+      "owner": "— VR Asset Optimization Specialist"
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "CAD component IDs unknown",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— VR Asset Optimization Specialist",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

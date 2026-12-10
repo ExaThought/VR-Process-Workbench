@@ -1,0 +1,112 @@
+{
+  "skill": "vr-voiceover-specialist",
+  "stage": 9,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "voice_direction_guide": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "technical pronunciation unknown"
+    },
+    "approved_narration_audio_clips": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "pronunciation_guide": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "narration_asset_registry": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "actual_audio_duration_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "subtitle_timing_data": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "audio_file_naming_conventions": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "narration_event_mapping": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "voice_over_quality_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "voice_and_usage_rights_documentation_where_applicable": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "technical pronunciation unknown",
+      "cue_and_locale": null,
+      "rights_and_pronunciation": null,
+      "actual_duration": null,
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result.",
+      "owner": "— VR Voice-over Specialist"
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "technical pronunciation unknown",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— VR Voice-over Specialist",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Mechanical Animation Artist"
+  short_description: "\u2014 Mechanical Animation Artist for enterprise XR"
+  default_prompt: "Use $mechanical-animation-artist to review my approved XR inputs and produce the specialist handoff."

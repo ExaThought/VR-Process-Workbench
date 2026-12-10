@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR UX Researcher"
+  short_description: "VR UX Researcher for enterprise XR"
+  default_prompt: "Use $vr-ux-researcher to research real visitor usability in XR for my approved XR project."

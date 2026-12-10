@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal XR Developer"
+  short_description: "Unreal XR Developer for enterprise XR"
+  default_prompt: "Use $unreal-xr-developer to integrate Unreal XR settings, input and platform lifecycle for my approved XR project."

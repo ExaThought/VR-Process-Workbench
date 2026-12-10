@@ -1,0 +1,106 @@
+{
+  "skill": "unreal-vfx-artist",
+  "stage": 9,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "unreal_vfx_assets": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "hologram compute unavailable"
+    },
+    "niagara_systems_where_appropriate": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "supporting_materials_and_textures": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "vfx_parameter_documentation": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "effect_event_registry": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "effect_lifetime_specification": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "vfx_preview_evidence": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "complexity_and_overdraw_assessment": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "vfx_acceptance_criteria": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "hologram compute unavailable",
+      "layers": null,
+      "start_stop_reset": null,
+      "overdraw": null,
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result.",
+      "owner": "— Unreal VFX Artist"
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "hologram compute unavailable",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— Unreal VFX Artist",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

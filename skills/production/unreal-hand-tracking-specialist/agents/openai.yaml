@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Hand Tracking Specialist"
+  short_description: "Unreal Hand Tracking Specialist for enterprise XR"
+  default_prompt: "Use $unreal-hand-tracking-specialist to implement reliable Unreal hand interactions for my approved XR project."

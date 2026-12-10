@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Memory Optimization Specialist"
+  short_description: "VR Memory Optimization Specialist for enterprise XR"
+  default_prompt: "Use $vr-memory-optimization-specialist to reduce XR runtime memory while preserving dependencies for my approved XR project."

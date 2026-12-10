@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Visual Quality Reviewer"
+  short_description: "VR Visual Quality Reviewer for enterprise XR"
+  default_prompt: "Use $vr-visual-quality-reviewer to review immersive visual quality against approved targets for my approved XR project."

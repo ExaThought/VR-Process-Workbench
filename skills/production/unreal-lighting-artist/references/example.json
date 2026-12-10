@@ -1,0 +1,106 @@
+{
+  "skill": "unreal-lighting-artist",
+  "stage": 8,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "updated_unreal_lighting_setup": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "reflection feature unsupported"
+    },
+    "scene_lighting_configuration_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "exposure_settings": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "shadow_and_reflection_configuration": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "lighting_bake_results_where_applicable": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "reference_comparison_screenshots": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "before_and_after_visual_assessment": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "performance_measurement_report": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "lighting_defect_register": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "reflection feature unsupported",
+      "exposure_and_bake": null,
+      "shadow_and_reflection": null,
+      "device_comparison": null,
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result.",
+      "owner": "— Unreal Lighting Artist"
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "reflection feature unsupported",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— Unreal Lighting Artist",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

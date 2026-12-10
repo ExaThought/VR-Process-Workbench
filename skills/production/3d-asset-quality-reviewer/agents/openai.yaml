@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 3D Asset Quality Reviewer"
+  short_description: "\u2014 3D Asset Quality Reviewer for enterprise XR"
+  default_prompt: "Use $3d-asset-quality-reviewer to review my approved XR inputs and produce the specialist handoff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Regression QA Engineer"
+  short_description: "VR Regression QA Engineer for enterprise XR"
+  default_prompt: "Use $vr-regression-qa-engineer to select and run XR regression tests after changes for my approved XR project."

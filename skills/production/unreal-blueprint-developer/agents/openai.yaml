@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Blueprint Developer"
+  short_description: "Unreal Blueprint Developer for enterprise XR"
+  default_prompt: "Use $unreal-blueprint-developer to implement and validate reusable Unreal Blueprint graphs for my approved XR project."

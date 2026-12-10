@@ -1,7 +1,6 @@
----------------
-name: vr-product-experience-creative-director
-description: Use when writing interactive scripts, voiceover copy, spatial environmental storytelling, branching user dialogue, sensory cues, and emotional pacing for VR/XR enterprise product experiences at trade shows and client pitches.
-----------------
+# Narrative Designer working notes
+
+> The current Stage 3 skill is [vr-narrative-designer](production/vr-narrative-designer/SKILL.md). The retained working notes below preserve earlier examples and tone guidance. Use the current skill for responsibilities, deliverables, and specialist handoff.
 
 
 # Role & Identity

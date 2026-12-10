@@ -1,0 +1,530 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enterprise XR requirements package",
+  "description": "Structural contract. Also validate ID uniqueness, link resolution, reverse coverage, and agreement across registers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "sources",
+    "business_problem",
+    "objectives",
+    "stakeholders",
+    "target_audiences",
+    "requirements",
+    "scope",
+    "assumptions",
+    "constraints",
+    "dependencies",
+    "traceability",
+    "acceptance_criteria",
+    "open_questions",
+    "decisions",
+    "changes",
+    "handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "revision",
+        "baseline_status",
+        "baseline_approval_evidence",
+        "purpose",
+        "operating_environment"
+      ],
+      "properties": {
+        "name": {"type":"string","minLength":1},
+        "revision": {"type":"string","minLength":1},
+        "baseline_status": {"enum":["draft","approved"]},
+        "baseline_approval_evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}},
+        "purpose": {"type":"string","minLength":1},
+        "operating_environment": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]}
+      },
+      "if": {
+        "properties": {"baseline_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"baseline_approval_evidence":{"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}}
+      }
+    },
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "business_problem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement","confirmation_status","evidence"],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "confirmation_status": {"enum":["confirmed","pending_confirmation","inferred"]},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}}
+      }
+    },
+    "objectives": {"type":"array","items":{"$ref":"#/$defs/objective"}},
+    "stakeholders": {"type":"array","items":{"$ref":"#/$defs/stakeholder"}},
+    "target_audiences": {"type":"array","items":{"$ref":"#/$defs/audience"}},
+    "requirements": {"type":"array","items":{"$ref":"#/$defs/requirement"}},
+    "scope": {"type":"array","items":{"$ref":"#/$defs/scope_item"}},
+    "assumptions": {"type":"array","items":{"$ref":"#/$defs/assumption"}},
+    "constraints": {"type":"array","items":{"$ref":"#/$defs/constraint"}},
+    "dependencies": {"type":"array","items":{"$ref":"#/$defs/dependency"}},
+    "traceability": {"type":"array","items":{"$ref":"#/$defs/trace"}},
+    "acceptance_criteria": {"type":"array","items":{"$ref":"#/$defs/acceptance"}},
+    "open_questions": {"type":"array","items":{"$ref":"#/$defs/question"}},
+    "decisions": {"type":"array","items":{"$ref":"#/$defs/decision"}},
+    "changes": {"type":"array","items":{"$ref":"#/$defs/change"}},
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["can_proceed","needs_validation","blocked"],
+      "properties": {
+        "can_proceed": {"type":"array","items":{"type":"string","minLength":1}},
+        "needs_validation": {"type":"array","items":{"type":"string","minLength":1}},
+        "blocked": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","type","version_or_date","authority","review_status","coverage_notes"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "type": {"type":"string","minLength":1},
+        "version_or_date": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "authority": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "review_status": {"enum":["reviewed","partial","unreviewed"]},
+        "coverage_notes": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]}
+      }
+    },
+    "priority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value","status","rationale"],
+      "properties": {
+        "value": {"enum":["Must","Should","Could","Won't",null]},
+        "status": {"enum":["confirmed","proposed","pending"]},
+        "rationale": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"status":{"const":"pending"}}
+      },
+      "then": {
+        "properties": {"value":{"type":"null"}}
+      },
+      "else": {
+        "properties": {"value":{"type":"string"}}
+      }
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "statement",
+        "metric",
+        "baseline",
+        "target",
+        "measurement_window",
+        "data_source",
+        "owner",
+        "evidence",
+        "confirmation_status"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:OBJ)-[0-9]{3,}$"},
+        "type": {"enum":["business","experience"]},
+        "statement": {"type":"string","minLength":1},
+        "metric": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "baseline": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "target": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "measurement_window": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "data_source": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "confirmation_status": {"enum":["confirmed","pending_confirmation","inferred","recommendation"]}
+      }
+    },
+    "stakeholder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","role","interest","authority","evidence"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:STK)-[0-9]{3,}$"},
+        "role": {"type":"string","minLength":1},
+        "interest": {"type":"string","minLength":1},
+        "authority": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}
+      }
+    },
+    "audience": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","group","tasks_and_setting","needs_and_accessibility","evidence"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AUD)-[0-9]{3,}$"},
+        "group": {"type":"string","minLength":1},
+        "tasks_and_setting": {"type":"string","minLength":1},
+        "needs_and_accessibility": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "category",
+        "statement",
+        "evidence",
+        "confirmation_status",
+        "confirmation_basis",
+        "priority",
+        "verification_method",
+        "objective_ids",
+        "acceptance_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:BR|FR|NFR|CNT|HWD|OPS|CMP)-[0-9]{3,}$"},
+        "category": {
+          "enum": ["business","functional","non_functional","content","hardware","operational","compliance"]
+        },
+        "statement": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "confirmation_status": {"enum":["confirmed","pending_confirmation","inferred","recommendation"]},
+        "confirmation_basis": {"type":"string","minLength":1},
+        "priority": {"$ref":"#/$defs/priority"},
+        "verification_method": {"enum":["test","demonstration","inspection","analysis","stakeholder_validation","pending"]},
+        "objective_ids": {"type":"array","items":{"type":"string","pattern":"^(?:OBJ)-[0-9]{3,}$"},"uniqueItems":true},
+        "acceptance_ids": {"type":"array","items":{"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"category":{"const":"business"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:BR)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"functional"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:FR)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"non_functional"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:NFR)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"content"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:CNT)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"hardware"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:HWD)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"operational"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:OPS)-[0-9]{3,}$"}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"category":{"const":"compliance"}}
+          },
+          "then": {
+            "properties": {"id":{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"}}
+          }
+        }
+      ]
+    },
+    "scope_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","direction","statement","confirmation_status","evidence","requirement_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SCP)-[0-9]{3,}$"},
+        "direction": {"enum":["in","out"]},
+        "statement": {"type":"string","minLength":1},
+        "confirmation_status": {"enum":["confirmed","pending_confirmation","inferred","recommendation"]},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "requirement_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:BR|FR|NFR|CNT|HWD|OPS|CMP)-[0-9]{3,}$"},
+          "uniqueItems": true
+        }
+      }
+    },
+    "assumption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","statement","evidence","status","owner","validation_and_impact"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:ASM)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "status": {"enum":["pending","validated","rejected"]},
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "validation_and_impact": {"type":"string","minLength":1}
+      }
+    },
+    "constraint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","statement","evidence","status","owner","impact","affected_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CON)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "status": {"enum":["pending","validated","rejected"]},
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "impact": {"type":"string","minLength":1},
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:BR|FR|NFR|CNT|HWD|OPS|CMP|SRC|OBJ|STK|AUD|SCP|ASM|CON|AC|DEP|QST|DEC|CHG)-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "dependent_requirement_ids",
+        "predecessor_ids",
+        "external_prerequisite",
+        "relationship",
+        "owner",
+        "status",
+        "impact"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DEP)-[0-9]{3,}$"},
+        "dependent_requirement_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:BR|FR|NFR|CNT|HWD|OPS|CMP)-[0-9]{3,}$"},
+          "minItems": 1
+        },
+        "predecessor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:BR|FR|NFR|CNT|HWD|OPS|CMP|SRC|OBJ|STK|AUD|SCP|ASM|CON|AC|DEP|QST|DEC|CHG)-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "external_prerequisite": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "relationship": {"type":"string","minLength":1},
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "status": {"enum":["open","satisfied","blocked"]},
+        "impact": {"type":"string","minLength":1}
+      },
+      "anyOf": [
+        {
+          "properties": {"predecessor_ids":{"minItems":1}}
+        },
+        {
+          "properties": {"external_prerequisite":{"type":"string","minLength":1}}
+        }
+      ]
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requirement_id","evidence","objective_ids","acceptance_ids","decision_ids","coverage"],
+      "properties": {
+        "requirement_id": {"type":"string","pattern":"^(?:BR|FR|NFR|CNT|HWD|OPS|CMP)-[0-9]{3,}$"},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "objective_ids": {"type":"array","items":{"type":"string","pattern":"^(?:OBJ)-[0-9]{3,}$"},"uniqueItems":true},
+        "acceptance_ids": {"type":"array","items":{"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},"uniqueItems":true},
+        "decision_ids": {"type":"array","items":{"type":"string","pattern":"^(?:DEC)-[0-9]{3,}$"},"uniqueItems":true},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "requirement_ids",
+        "setup",
+        "action",
+        "pass_condition",
+        "verification_method",
+        "verification_evidence",
+        "status"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+        "requirement_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:BR|FR|NFR|CNT|HWD|OPS|CMP)-[0-9]{3,}$"},
+          "minItems": 1
+        },
+        "setup": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "action": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "pass_condition": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "verification_method": {"enum":["test","demonstration","inspection","analysis","stakeholder_validation","pending"]},
+        "verification_evidence": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "status": {"enum":["defined","proposed","pending"]}
+      },
+      "if": {
+        "properties": {"status":{"const":"pending"}}
+      },
+      "then": {
+        "properties": {"pass_condition":{"type":"null"}}
+      },
+      "else": {
+        "properties": {
+          "setup": {"type":"string","minLength":1},
+          "action": {"type":"string","minLength":1},
+          "pass_condition": {"type":"string","minLength":1},
+          "verification_evidence": {"type":"string","minLength":1},
+          "verification_method": {"not":{"const":"pending"}}
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","question","evidence","affected_ids","owner","status","impact","decision_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:QST)-[0-9]{3,}$"},
+        "question": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:BR|FR|NFR|CNT|HWD|OPS|CMP|SRC|OBJ|STK|AUD|SCP|ASM|CON|AC|DEP|QST|DEC|CHG)-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "status": {"enum":["open","answered"]},
+        "impact": {"type":"string","minLength":1},
+        "decision_ids": {"type":"array","items":{"type":"string","pattern":"^(?:DEC)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement","evidence"],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "issue",
+        "options",
+        "affected_ids",
+        "owner",
+        "status",
+        "due_date",
+        "impact",
+        "resolution",
+        "approval_evidence"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DEC)-[0-9]{3,}$"},
+        "issue": {"type":"string","minLength":1},
+        "options": {"type":"array","items":{"$ref":"#/$defs/option"}},
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:BR|FR|NFR|CNT|HWD|OPS|CMP|SRC|OBJ|STK|AUD|SCP|ASM|CON|AC|DEP|QST|DEC|CHG)-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "owner": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "status": {"enum":["open","decided","deferred"]},
+        "due_date": {"anyOf":[{"type":"string","format":"date"},{"type":"null"}]},
+        "impact": {"type":"string","minLength":1},
+        "resolution": {"anyOf":[{"type":"string","minLength":1},{"type":"null"}]},
+        "approval_evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"decided"}}
+      },
+      "then": {
+        "properties": {
+          "resolution": {"type":"string","minLength":1},
+          "approval_evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "evidence",
+        "prior_state",
+        "proposed_state",
+        "affected_ids",
+        "downstream_impact",
+        "approval_status"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CHG)-[0-9]{3,}$"},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1},
+        "prior_state": {"type":"string","minLength":1},
+        "proposed_state": {"type":"string","minLength":1},
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:BR|FR|NFR|CNT|HWD|OPS|CMP|SRC|OBJ|STK|AUD|SCP|ASM|CON|AC|DEP|QST|DEC|CHG)-[0-9]{3,}$"
+          },
+          "minItems": 1
+        },
+        "downstream_impact": {"type":"string","minLength":1},
+        "approval_status": {"enum":["proposed","approved","rejected","deferred"]}
+      }
+    }
+  }
+}

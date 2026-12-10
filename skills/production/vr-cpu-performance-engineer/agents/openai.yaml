@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR CPU Performance Engineer"
+  short_description: "VR CPU Performance Engineer for enterprise XR"
+  default_prompt: "Use $vr-cpu-performance-engineer to diagnose and reduce CPU costs in Unreal XR for my approved XR project."

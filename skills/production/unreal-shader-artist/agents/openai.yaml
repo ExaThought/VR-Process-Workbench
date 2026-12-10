@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Unreal Shader Artist"
+  short_description: "\u2014 Unreal Shader Artist for enterprise XR"
+  default_prompt: "Use $unreal-shader-artist to review my approved XR inputs and produce the specialist handoff."

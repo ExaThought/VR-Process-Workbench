@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Integration Developer"
+  short_description: "Unreal Integration Developer for enterprise XR"
+  default_prompt: "Use $unreal-integration-developer to integrate XR managers and production assets in Unreal for my approved XR project."

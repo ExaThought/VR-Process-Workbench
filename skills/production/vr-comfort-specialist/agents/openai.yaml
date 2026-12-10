@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Comfort Specialist"
+  short_description: "VR Comfort Specialist for enterprise XR"
+  default_prompt: "Use $vr-comfort-specialist to assess and improve comfort through representative XR review for my approved XR project."

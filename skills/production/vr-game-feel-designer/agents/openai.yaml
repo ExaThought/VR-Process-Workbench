@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Game Feel Designer"
+  short_description: "VR Game Feel Designer for enterprise XR"
+  default_prompt: "Use $vr-game-feel-designer to refine immersive interaction feedback and feel for my approved XR project."

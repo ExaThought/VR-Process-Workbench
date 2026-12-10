@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "revision": 1,
+  "project_id": null,
+  "review_status": "template",
+  "configuration": {
+    "title": null,
+    "client": null,
+    "targets": [],
+    "input_mode": null,
+    "offline_required": null,
+    "visitor_posture": null,
+    "delivery_window": null,
+    "constraints": [],
+    "evidence": []
+  },
+  "resources": {
+    "requirements": {
+      "mode": "inline",
+      "records": []
+    },
+    "decisions": {
+      "mode": "inline",
+      "records": []
+    },
+    "assets": {
+      "mode": "inline",
+      "records": []
+    },
+    "scenes": {
+      "mode": "inline",
+      "records": []
+    },
+    "events": {
+      "mode": "inline",
+      "records": []
+    },
+    "visual_references": {
+      "mode": "inline",
+      "records": []
+    },
+    "performance_budgets": {
+      "mode": "inline",
+      "records": []
+    },
+    "defects": {
+      "mode": "inline",
+      "records": []
+    },
+    "approvals": {
+      "mode": "inline",
+      "records": []
+    },
+    "tool_capabilities": {
+      "mode": "inline",
+      "records": []
+    }
+  }
+}

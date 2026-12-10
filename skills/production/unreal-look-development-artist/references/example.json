@@ -1,0 +1,105 @@
+{
+  "skill": "unreal-look-development-artist",
+  "stage": 8,
+  "project_id": "XR-FIXTURE",
+  "document_version": "0.1",
+  "review_status": "draft",
+  "approval_evidence_id": null,
+  "target": {
+    "platform": "Target pending",
+    "tool_versions": [],
+    "build_or_view": "Synthetic desk review"
+  },
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Missing-input evaluation fixture",
+      "version": "1",
+      "locator": "Missing case",
+      "access": "partial"
+    }
+  ],
+  "evidence": [],
+  "deliverables": {
+    "look_development_report": {
+      "status": "blocked",
+      "path": null,
+      "record_ids": [
+        "REC-001"
+      ],
+      "notes": "cockpit exposure reference missing"
+    },
+    "visual_discrepancy_matrix": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "prioritized_correction_plan": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "updated_look_development_scene": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "before_and_after_screenshots": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "reference_comparison_scorecard": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "final_material_and_lighting_assessment": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "remaining_visual_limitations": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    },
+    "recommended_approval_status": {
+      "status": "deferred",
+      "path": null,
+      "record_ids": [],
+      "notes": "Outside the scope of this partial example."
+    }
+  },
+  "records": [
+    {
+      "id": "REC-001",
+      "upstream_ids": [],
+      "priority": "P0",
+      "basis": "unknown",
+      "status": "blocked",
+      "detail": "cockpit exposure reference missing",
+      "paired_captures": null,
+      "root_cause": null,
+      "owner": "— Unreal Look Development Artist",
+      "evidence_ids": [],
+      "acceptance": "Verify the authoritative input and compare against the intended result."
+    }
+  ],
+  "issues": [
+    {
+      "id": "QST-001",
+      "detail": "cockpit exposure reference missing",
+      "impact": "Affected work cannot be verified.",
+      "owner": "— Unreal Look Development Artist",
+      "next_check": "Obtain the source and rerun the affected comparison."
+    }
+  ]
+}

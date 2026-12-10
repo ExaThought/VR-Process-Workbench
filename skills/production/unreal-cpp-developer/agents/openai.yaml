@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal C++ Developer"
+  short_description: "Unreal C++ Developer for enterprise XR"
+  default_prompt: "Use $unreal-cpp-developer to implement and compile native Unreal gameplay systems for my approved XR project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Blender Hard Surface Modelling Artist"
+  short_description: "\u2014 Blender Hard Surface Modelling Artist for enterprise XR"
+  default_prompt: "Use $blender-hard-surface-modeling-artist to review my approved XR inputs and produce the specialist handoff."

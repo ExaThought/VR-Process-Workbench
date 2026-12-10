@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Prototyping Developer"
+  short_description: "\u2014 VR Prototyping Developer for enterprise XR"
+  default_prompt: "Use $vr-prototyping-developer to review my approved XR inputs and produce the specialist handoff."

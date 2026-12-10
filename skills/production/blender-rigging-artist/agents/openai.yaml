@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Blender Rigging Artist"
+  short_description: "\u2014 Blender Rigging Artist for enterprise XR"
+  default_prompt: "Use $blender-rigging-artist to review my approved XR inputs and produce the specialist handoff."

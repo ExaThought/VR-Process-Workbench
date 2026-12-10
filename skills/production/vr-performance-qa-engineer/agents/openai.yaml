@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Performance QA Engineer"
+  short_description: "VR Performance QA Engineer for enterprise XR"
+  default_prompt: "Use $vr-performance-qa-engineer to independently qualify XR performance against device budgets for my approved XR project."

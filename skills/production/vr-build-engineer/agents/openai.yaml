@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Build Engineer"
+  short_description: "VR Build Engineer for enterprise XR"
+  default_prompt: "Use $vr-build-engineer to create reproducible and verifiable XR build artifacts for my approved XR project."

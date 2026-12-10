@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal UMG Developer"
+  short_description: "Unreal UMG Developer for enterprise XR"
+  default_prompt: "Use $unreal-umg-developer to implement world-space Unreal UI and widget lifecycle for my approved XR project."

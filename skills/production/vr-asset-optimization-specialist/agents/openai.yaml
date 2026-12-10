@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Asset Optimization Specialist"
+  short_description: "\u2014 VR Asset Optimization Specialist for enterprise XR"
+  default_prompt: "Use $vr-asset-optimization-specialist to review my approved XR inputs and produce the specialist handoff."

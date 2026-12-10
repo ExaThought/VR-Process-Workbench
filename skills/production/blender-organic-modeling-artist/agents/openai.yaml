@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Blender Organic Modelling Artist"
+  short_description: "\u2014 Blender Organic Modelling Artist for enterprise XR"
+  default_prompt: "Use $blender-organic-modeling-artist to review my approved XR inputs and produce the specialist handoff."

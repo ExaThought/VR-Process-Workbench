@@ -1,0 +1,4301 @@
+{
+  "schema_version": "1.0.0",
+  "registry_version": "1.0.0",
+  "as_of": "2026-12-09",
+  "stages": [
+    {
+      "stage": 1,
+      "title": "Discovery and Research",
+      "skill_count": 5
+    },
+    {
+      "stage": 2,
+      "title": "Concept Development",
+      "skill_count": 4
+    },
+    {
+      "stage": 3,
+      "title": "Narrative and Storyboarding",
+      "skill_count": 4
+    },
+    {
+      "stage": 4,
+      "title": "Visual Development",
+      "skill_count": 6
+    },
+    {
+      "stage": 5,
+      "title": "Technical Pre-production",
+      "skill_count": 6
+    },
+    {
+      "stage": 6,
+      "title": "Previsualization and Prototyping",
+      "skill_count": 4
+    },
+    {
+      "stage": 7,
+      "title": "3D Asset Production",
+      "skill_count": 8
+    },
+    {
+      "stage": 8,
+      "title": "Environment Production",
+      "skill_count": 6
+    },
+    {
+      "stage": 9,
+      "title": "Animation, VFX and Audio",
+      "skill_count": 9
+    },
+    {
+      "stage": 10,
+      "title": "Application Development",
+      "skill_count": 9
+    },
+    {
+      "stage": 11,
+      "title": "Polish and Optimization",
+      "skill_count": 7
+    },
+    {
+      "stage": 12,
+      "title": "QA and User Validation",
+      "skill_count": 6
+    },
+    {
+      "stage": 13,
+      "title": "Production and Release",
+      "skill_count": 5
+    }
+  ],
+  "skills": [
+    {
+      "skill_id": "SKL-001",
+      "name": "vr-business-analyst",
+      "stage": 1,
+      "roadmap_position": 1,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Client brief",
+        "Supporting documents",
+        "Stakeholder decisions"
+      ],
+      "outputs": [
+        "Requirements specification",
+        "Acceptance criteria",
+        "Traceability matrix"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [],
+      "responsibility": "Turn client briefs, SOPs, transcripts, feedback, and reference media into traceable requirements for enterprise XR, industrial training simulations, product visualization, automotive experiences, trade show activations, and interactive 3D applications. Use for discovery, scoping, acceptance criteria, and requirements change analysis before creative development or implementation.",
+      "skill_path": "skills/production/vr-business-analyst/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-business-analyst/references/requirements-package.schema.json"
+      ],
+      "content_sha256": "3a3c39d456855b865476a5b2de1ee666574ec17082cb715902b9bd561c499b72",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-002",
+      "name": "industrial-domain-researcher",
+      "stage": 1,
+      "roadmap_position": 2,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Web research"
+      ],
+      "inputs": [
+        "Requirements specification",
+        "Engineering references",
+        "Product documentation"
+      ],
+      "outputs": [
+        "Technical knowledge package",
+        "Component register",
+        "Product claims and evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Web research",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst"
+      ],
+      "responsibility": "Build evidence-traceable product and process knowledge for immersive production and technical training. Use to research industrial products, machinery, vehicles, systems, or maintenance from client engineering documents, SOPs, CAD references, and authoritative sources before creative design.",
+      "skill_path": "skills/production/industrial-domain-researcher/SKILL.md",
+      "output_schemas": [
+        "skills/production/industrial-domain-researcher/references/technical-knowledge-package.schema.json"
+      ],
+      "content_sha256": "ee0549a453fdb4468f1258aa1a5f52d026911ef90bacbd819e55465b05e297f4",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-003",
+      "name": "vr-technical-researcher",
+      "stage": 1,
+      "roadmap_position": 3,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Web research"
+      ],
+      "inputs": [
+        "Product requirements",
+        "Target device/toolchain",
+        "Domain findings"
+      ],
+      "outputs": [
+        "Technical research report",
+        "Compatibility evidence",
+        "PoC proposals"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Web research",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "industrial-domain-researcher"
+      ],
+      "responsibility": "Research and compare evidence-backed technical approaches for proposed VR, XR, and real-time 3D applications. Use for version-specific engine, device, SDK, plugin, rendering, simulation, and asset-pipeline questions, or to define proofs of concept before technical design.",
+      "skill_path": "skills/production/vr-technical-researcher/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-technical-researcher/references/technical-research-report.schema.json"
+      ],
+      "content_sha256": "6e0bdbb1aa5bc2a2ca53860e979f4209b30d4773505d3fd75f65d3a5b32a6aec",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-004",
+      "name": "vr-market-experience-researcher",
+      "stage": 1,
+      "roadmap_position": 4,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Web research"
+      ],
+      "inputs": [
+        "Audience and objectives",
+        "Platform constraints",
+        "Market references"
+      ],
+      "outputs": [
+        "Experience benchmark register",
+        "Transferable design principles",
+        "Reference evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Web research",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst"
+      ],
+      "responsibility": "Research and benchmark existing VR, XR, games, industrial simulations, product demos, and interactive installations. Use to compare audience experience, interaction, visual craft, or activation design and extract transferable principles for creative preproduction.",
+      "skill_path": "skills/production/vr-market-experience-researcher/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-market-experience-researcher/references/market-research-report.schema.json"
+      ],
+      "content_sha256": "b5ce085200f28ff9046f29468e5cc87cc2098bd4603f610cb3b61985392c5c12",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-005",
+      "name": "vr-feasibility-analyst",
+      "stage": 1,
+      "roadmap_position": 5,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Confirmed requirements",
+        "Research findings",
+        "Budget and delivery constraints"
+      ],
+      "outputs": [
+        "Feasibility decision support",
+        "Risk register",
+        "Validation plan"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "industrial-domain-researcher",
+        "vr-technical-researcher",
+        "vr-market-experience-researcher"
+      ],
+      "responsibility": "Assess discovery-stage feasibility of enterprise VR, XR, industrial simulation, and real-time visualization. Use to classify requirements, assess device and production constraints, prioritize validation, and recommend go, conditional go, or no-go before technical preproduction.",
+      "skill_path": "skills/production/vr-feasibility-analyst/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-feasibility-analyst/references/feasibility-assessment.schema.json"
+      ],
+      "content_sha256": "8f925ae634c4d2a1be8a0f0ac81298ce2c550041ab696ca562153977633d810d",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-006",
+      "name": "vr-creative-director",
+      "stage": 2,
+      "roadmap_position": 6,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Business objectives",
+        "Verified claims",
+        "Feasibility assessment"
+      ],
+      "outputs": [
+        "Creative alternatives",
+        "Creative vision",
+        "Concept choice request"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "industrial-domain-researcher",
+        "vr-market-experience-researcher",
+        "vr-feasibility-analyst"
+      ],
+      "responsibility": "Set Stage 2 creative direction for enterprise VR and XR. Use to turn discovery and feasibility evidence into concept alternatives, a reasoned selection, and a traceable creative vision for product experiences, activations, training, exhibits, or scientific visualization.",
+      "skill_path": "skills/production/vr-creative-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-creative-director/references/creative-direction.schema.json"
+      ],
+      "content_sha256": "7fb631c55da8d8c3e016e4de62aaba5c38bee7dc5b43fb3efd1124859b67230d",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-007",
+      "name": "vr-game-designer",
+      "stage": 2,
+      "roadmap_position": 7,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved concept",
+        "Experience objectives",
+        "Physical interaction constraints"
+      ],
+      "outputs": [
+        "Game design document",
+        "Gameplay mechanic registry",
+        "Progression rules"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "vr-feasibility-analyst",
+        "vr-creative-director"
+      ],
+      "responsibility": "Design Stage 2 gameplay rules, mechanics, onboarding, progression, feedback, and recovery for enterprise VR and XR. Use to turn an approved creative concept and discovery requirements into a traceable game design document for product demos, training, assessments, or observation.",
+      "skill_path": "skills/production/vr-game-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-game-designer/references/game-design.schema.json"
+      ],
+      "content_sha256": "b9adb13a95b671564e3824c1ccb0ddd2970b8f96d402388c01866bd71e440bcf",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-008",
+      "name": "vr-experience-designer",
+      "stage": 2,
+      "roadmap_position": 8,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved concept",
+        "Gameplay mechanics",
+        "User and operational constraints"
+      ],
+      "outputs": [
+        "Experience flow",
+        "State registry",
+        "Journey timing and recovery"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-creative-director",
+        "vr-game-designer"
+      ],
+      "responsibility": "Design Stage 2 end-to-end enterprise VR and XR journeys. Use to turn approved concepts and gameplay into phase maps, logical states, branching, pacing, accessibility, and session recovery specifications.",
+      "skill_path": "skills/production/vr-experience-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-experience-designer/references/experience-design.schema.json"
+      ],
+      "content_sha256": "3a07240d41427f1a2c3b780b08be8f7e0b4157bc20da3b182e79d9316db27947",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-009",
+      "name": "vr-interaction-designer",
+      "stage": 2,
+      "roadmap_position": 9,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved mechanics",
+        "Experience states",
+        "Input and accessibility constraints"
+      ],
+      "outputs": [
+        "Interaction contracts",
+        "Event registry",
+        "Interaction acceptance criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-game-designer",
+        "vr-experience-designer"
+      ],
+      "responsibility": "Specify Stage 2 physical and UI interactions for enterprise XR. Use to turn approved mechanics and experience states into testable gesture, object behavior, feedback, recovery, and asset interface contracts for hands, controllers, or spatial inputs.",
+      "skill_path": "skills/production/vr-interaction-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-interaction-designer/references/interaction-contract.schema.json"
+      ],
+      "content_sha256": "3a0c6397b273b68123658bade6ea0aaa93b948f0c63ef30dc0ed7df6ca7732c3",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-010",
+      "name": "vr-narrative-designer",
+      "stage": 3,
+      "roadmap_position": 10,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved concept and flow",
+        "Verified product facts",
+        "Interaction contracts"
+      ],
+      "outputs": [
+        "Narrative architecture",
+        "Narrative beat registry",
+        "Character and guidance intent"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-creative-director",
+        "vr-experience-designer",
+        "vr-interaction-designer"
+      ],
+      "responsibility": "Design Stage 3 narrative architecture for enterprise VR and XR. Use to turn approved concepts, gameplay, experience states, and verified facts into interactive story phases, contextual guidance, character roles, and traceable narrative beats.",
+      "skill_path": "skills/production/vr-narrative-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-narrative-designer/references/narrative-design.schema.json"
+      ],
+      "content_sha256": "72263b64e7a8d99f9417d788ce02e82b57a1405850324b20ccc39a65c92bf2af",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-011",
+      "name": "vr-screenplay-writer",
+      "stage": 3,
+      "roadmap_position": 11,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Narrative beats",
+        "State and event contracts",
+        "Approved brand and language"
+      ],
+      "outputs": [
+        "Production screenplay",
+        "VO and subtitles",
+        "Cue and playback rules"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-narrative-designer"
+      ],
+      "responsibility": "Write Stage 3 enterprise VR and XR production screenplays from approved narrative, experience states and interaction contracts. Use for final dialogue, voice-over, subtitles, scene beats, event-driven playback, recovery scripts, timing and production cue sheets.",
+      "skill_path": "skills/production/vr-screenplay-writer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-screenplay-writer/references/screenplay.schema.json"
+      ],
+      "content_sha256": "3141601806f0b180380026f800e8bec868ef299c8cd817c5d978729ad27511f8",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent fictional pump-exhibit forward test confirmed cue cancellation, tracking recovery, timing, and Markdown/JSON parity.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-012",
+      "name": "vr-storyboard-spatial-artist",
+      "stage": 3,
+      "roadmap_position": 12,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Screenplay and scenes",
+        "Spatial/interaction limits",
+        "Visual references"
+      ],
+      "outputs": [
+        "Storyboard panels",
+        "Spatial layouts",
+        "Visual production annotations"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-screenplay-writer"
+      ],
+      "responsibility": "Build Stage 3 visual and spatial production storyboards for VR and XR from approved screenplays, experience states and interaction contracts. Use for headset-perspective panels, spherical staging, gaze guidance, action keyframes, spatial layouts, transitions and spectator framing.",
+      "skill_path": "skills/production/vr-storyboard-spatial-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-storyboard-spatial-artist/references/storyboard.schema.json"
+      ],
+      "content_sha256": "9238a77fb638972bcbb006b7b57e7f3efb509f92fa4337d84a43f3301b71f536",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent fictional pump-exhibit forward test exercised portal, branch and schematic compatibility.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-013",
+      "name": "vr-cinematic-director",
+      "stage": 3,
+      "roadmap_position": 13,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Screenplay and cues",
+        "Experience and interaction contracts",
+        "Storyboard when available"
+      ],
+      "outputs": [
+        "Cinematic direction",
+        "Sensory timeline",
+        "Sequence recovery and risks"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-screenplay-writer"
+      ],
+      "responsibility": "Direct Stage 3 cinematic and sensory sequences for VR and XR. Use approved screenplays, states and storyboards to choreograph product reveals, performance, animation, lighting, VFX, sound, transitions and interactive recovery.",
+      "skill_path": "skills/production/vr-cinematic-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-cinematic-director/references/cinematic-direction.schema.json"
+      ],
+      "content_sha256": "cd8dad3b6d44473b8ffd617f2a83e8bc987ec191187e41362db74333ed2b0ad7",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent fictional hands-only exhibit forward test exercised event-relative cues and recovery; later Stage 3 compatibility fixtures passed.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-014",
+      "name": "vr-art-director",
+      "stage": 4,
+      "roadmap_position": 14,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Creative vision",
+        "Approved storyboards and screenplay",
+        "Cinematic direction"
+      ],
+      "outputs": [
+        "Visual production bible",
+        "Visual benchmarks",
+        "Hero and scene quality gates"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-creative-director",
+        "vr-screenplay-writer",
+        "vr-storyboard-spatial-artist",
+        "vr-cinematic-director"
+      ],
+      "responsibility": "Convert approved creative direction, narrative, screenplay, storyboard and cinematic specifications into a unified visual production bible that establishes the visual quality expected from all downstream production artists. Use for focal hierarchy, depth, benchmark gates in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-art-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-art-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "6b6963f07a042473cb16002912ddd917dc5a7df24d84404cc668ce61aa3ad4a7",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-015",
+      "name": "vr-concept-artist",
+      "stage": 4,
+      "roadmap_position": 15,
+      "version": "1.0.0",
+      "required_tools": [
+        "Image generation"
+      ],
+      "inputs": [
+        "Storyboards",
+        "Art direction",
+        "Verified geometry and brand references"
+      ],
+      "outputs": [
+        "Concept artwork or prompts",
+        "Comparison views",
+        "Production annotations"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Image generation",
+            "alternatives": [],
+            "when": "Actual concept imagery requested"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-storyboard-spatial-artist",
+        "vr-art-director"
+      ],
+      "responsibility": "Transform approved storyboards and art direction into consistent, high-quality concept artwork that can serve as direct visual targets for Blender and Unreal production teams. Use for viewpoint, continuity, geometry provenance in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-concept-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-concept-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "2bfc81f7ef458ab83303c0bb7f1ea616a17703530efde4947b3e62ec979b34df",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-016",
+      "name": "vr-visual-development-artist",
+      "stage": 4,
+      "roadmap_position": 16,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved art direction",
+        "Concept art",
+        "Experience stages"
+      ],
+      "outputs": [
+        "Visual style guide",
+        "Colour script",
+        "Visual continuity matrix"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "vr-concept-artist"
+      ],
+      "responsibility": "Establish a consistent visual language across every environment, product, interface and cinematic sequence. Use for palette role, shape language, transition in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-visual-development-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-visual-development-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "91b018127def61131e59075a2e63dd0a1d58265667436faa63f5c5d9f3c9db4d",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-017",
+      "name": "vr-material-art-director",
+      "stage": 4,
+      "roadmap_position": 17,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Visual direction",
+        "Engineering material references",
+        "Asset constraints"
+      ],
+      "outputs": [
+        "Material appearance guide",
+        "Material ID library",
+        "Appearance acceptance criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "vr-concept-artist"
+      ],
+      "responsibility": "Define the intended physical and visual appearance of every important material before texture and shader production begins. Use for surface family, roughness response, wear in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-material-art-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-material-art-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "6c2046688adb218bdd373e4d39a30eaabf6ebde5341ecea553321d0f9c6af553",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-018",
+      "name": "vr-lighting-art-director",
+      "stage": 4,
+      "roadmap_position": 18,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Spatial layouts",
+        "Visual and cinematic direction",
+        "Platform constraints"
+      ],
+      "outputs": [
+        "Lighting art direction",
+        "Scene lighting and transition targets",
+        "Lighting evaluation checklist"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-storyboard-spatial-artist",
+        "vr-cinematic-director",
+        "vr-art-director"
+      ],
+      "responsibility": "Define the lighting aesthetic, visual mood, depth, product emphasis and scene-specific illumination targets before technical lighting implementation. Use for focal subject, key and fill, contrast in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-lighting-art-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-lighting-art-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "6c25c9fa4355490ff3281970bb75054be822f3e90a78e9a25e485ab6202bf4d9",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-019",
+      "name": "vr-brand-designer",
+      "stage": 4,
+      "roadmap_position": 19,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved brand masters",
+        "Claims and disclaimers",
+        "Scene compositions"
+      ],
+      "outputs": [
+        "Immersive brand style guide",
+        "Brand asset registry",
+        "Brand compliance checklist"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "vr-art-director"
+      ],
+      "responsibility": "Translate approved client brand guidelines into a consistent immersive visual identity without compromising usability, product accuracy or premium visual quality. Use for approved artwork, placement, legibility in Stage 4 enterprise XR production.",
+      "skill_path": "skills/production/vr-brand-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-brand-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "07110deaf2e9b1d87a8e6dbb40ed03d8fe1442411289bca70b74d6264c8024ca",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-020",
+      "name": "vr-technical-director",
+      "stage": 5,
+      "roadmap_position": 20,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Web research"
+      ],
+      "inputs": [
+        "Feasibility evidence",
+        "Approved interaction and cinematic scope",
+        "Visual targets"
+      ],
+      "outputs": [
+        "Technical production strategy",
+        "Technology decisions",
+        "Technical gates and PoCs"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Web research",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-feasibility-analyst",
+        "vr-interaction-designer",
+        "vr-cinematic-director",
+        "vr-art-director"
+      ],
+      "responsibility": "Translate approved Stage 1–4 outputs into a complete technical production strategy that balances visual quality, functionality, performance, team capacity and delivery constraints. Use for target tuple, tradeoff, quality gate in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-technical-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-technical-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "2053f907e6b76dda9dcc580960c7918a01ab44f183da893533e27ac2cbe9e4dc",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-021",
+      "name": "vr-technical-architect",
+      "stage": 5,
+      "roadmap_position": 21,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved experience and events",
+        "Screenplay",
+        "Technical direction"
+      ],
+      "outputs": [
+        "Software architecture",
+        "Event contracts",
+        "Lifecycle and dependency graphs"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-screenplay-writer",
+        "vr-technical-director"
+      ],
+      "responsibility": "Design a modular, maintainable and reusable VR application architecture from approved experience states, interaction contracts, production screenplay and technical direction. Use for state owner, event precedence, cleanup in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-technical-architect/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-technical-architect/references/handoff.schema.json"
+      ],
+      "content_sha256": "400038e249552294da659e5e92ca2f9d38b2684e996817c46b0decfc69184062",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-022",
+      "name": "vr-technical-artist",
+      "stage": 5,
+      "roadmap_position": 22,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Visual and materials targets",
+        "Approved tooling",
+        "Asset and engine constraints"
+      ],
+      "outputs": [
+        "Art pipeline standards",
+        "Asset manifest schema",
+        "Export and import conventions"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "vr-material-art-director",
+        "vr-technical-director"
+      ],
+      "responsibility": "Establish a reliable art production and integration pipeline that preserves visual quality, technical accuracy and runtime performance. Use for units and axes, export mapping, import check in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-technical-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-technical-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "c17e4f3dc854b49f00bf83d0f531a057bca6c72ac89fe1186bbbc3b4dc6187d1",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-023",
+      "name": "vr-rendering-specialist",
+      "stage": 5,
+      "roadmap_position": 23,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Web research"
+      ],
+      "inputs": [
+        "Visual and lighting intent",
+        "Target renderer/device",
+        "Approved technical direction"
+      ],
+      "outputs": [
+        "Rendering strategy",
+        "Feature compatibility matrix",
+        "Graphics benchmark plan"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Web research",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "vr-lighting-art-director",
+        "vr-technical-director"
+      ],
+      "responsibility": "Determine the rendering strategy capable of achieving approved visual targets on the confirmed hardware. Use for render path, feature check, fallback in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-rendering-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-rendering-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "b4de1f290a64b6e2f3caadb973a0b2441c55f0928b9b29619ef391804a03a368",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-024",
+      "name": "vr-performance-specialist",
+      "stage": 5,
+      "roadmap_position": 24,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved hardware and runtime",
+        "Renderer strategy",
+        "Representative workload plan"
+      ],
+      "outputs": [
+        "Performance budgets",
+        "Target device benchmark protocol",
+        "Acceptance criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-feasibility-analyst",
+        "vr-technical-director",
+        "vr-rendering-specialist"
+      ],
+      "responsibility": "Establish evidence-based performance budgets and a measurement strategy before production begins. Use for profile conditions, budget, measured counter in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-performance-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-performance-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "076a9979fcb595900f3d79396511ee9e87d8ee3a8a1de54c5e0665cbc4be459b",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-025",
+      "name": "vr-production-designer",
+      "stage": 5,
+      "roadmap_position": 25,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Scene and art scope",
+        "Technical and asset standards",
+        "Capacity and deadlines"
+      ],
+      "outputs": [
+        "Production breakdown",
+        "Asset reuse and work backlog",
+        "Dependency and milestone plan"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-art-director",
+        "vr-technical-director",
+        "vr-technical-artist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Convert the approved creative, visual and technical specifications into a practical production breakdown that the existing project team can execute. Use for owner capacity, predecessors, definition of done in Stage 5 enterprise XR production.",
+      "skill_path": "skills/production/vr-production-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-production-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "ddf4eee3cd1bb997bf114dec309b1dc5fa0f0563d6e805c0124eae27db2c88f3",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-026",
+      "name": "vr-previsualization-artist",
+      "stage": 6,
+      "roadmap_position": 26,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Approved spatial boards",
+        "Cinematic direction and scale",
+        "Art and asset standards"
+      ],
+      "outputs": [
+        "Lightweight previs",
+        "Visitor-view captures",
+        "Spatial issue register"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-storyboard-spatial-artist",
+        "vr-cinematic-director",
+        "vr-art-director",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Convert approved storyboards, spatial layouts and concept artwork into lightweight 3D scenes that validate composition, scale and experience flow. Use for visitor anchor, scale, comparison viewpoint in Stage 6 enterprise XR production.",
+      "skill_path": "skills/production/vr-previsualization-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-previsualization-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "6badf6e2971bd131484e124cb6dbd258982fc91eb94bb1d943cf89307390bdda",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-027",
+      "name": "vr-level-designer",
+      "stage": 6,
+      "roadmap_position": 27,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved spatial intent",
+        "Interaction and state contracts",
+        "Venue/comfort constraints"
+      ],
+      "outputs": [
+        "Functional level layout",
+        "Spatial blockout",
+        "Navigation and reach checks"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unity CLI",
+              "Blender Python"
+            ],
+            "when": "Native editor work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-storyboard-spatial-artist"
+      ],
+      "responsibility": "Design the functional spatial arrangement of every environment to support user progression, visibility, interaction and comfort. Use for spawn, reach, collision path in Stage 6 enterprise XR production.",
+      "skill_path": "skills/production/vr-level-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-level-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "1e3e36d095ecadfb1ff2308fc6dd5033ae22179eab343b3d7ba383db0c4f44a6",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-041",
+      "name": "vr-prototyping-developer",
+      "stage": 6,
+      "roadmap_position": 28,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "PoC questions",
+        "Architecture and input contracts",
+        "Renderer and budgets"
+      ],
+      "outputs": [
+        "Isolated proof of concept",
+        "Test build and results",
+        "Production recommendation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unity CLI",
+              "Blender Python"
+            ],
+            "when": "Native editor work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-interaction-designer",
+        "vr-technical-director",
+        "vr-technical-architect",
+        "vr-rendering-specialist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Resolve major technical uncertainties through small working prototypes before full application development. Use for hypothesis, test build, pass observation in Stage 6 enterprise XR production.",
+      "skill_path": "skills/production/vr-prototyping-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-prototyping-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "84672d9ae65d88beb49f6f9f809c73bc399eb5bc627d2c2f45ce0e339bffbd4d",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-029",
+      "name": "vr-ux-designer",
+      "stage": 6,
+      "roadmap_position": 29,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved experience and interaction contracts",
+        "Prototype",
+        "Audience and venue conditions"
+      ],
+      "outputs": [
+        "Usability assessment",
+        "Spatial UI wireframes",
+        "Human factors and evaluation criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-level-designer",
+        "vr-prototyping-developer"
+      ],
+      "responsibility": "Validate and refine the approved experience and interaction designs through practical spatial prototypes. Use for test conditions, observed action, comfort in Stage 6 enterprise XR production.",
+      "skill_path": "skills/production/vr-ux-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-ux-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "0ba93fc2ca345ba0df6c900a3c6337146ef2f01a165bd0fd9a22226abfaa35a5",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-030",
+      "name": "blender-hard-surface-modeling-artist",
+      "stage": 7,
+      "roadmap_position": 30,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Approved design views",
+        "Engineering references",
+        "Runtime asset standards"
+      ],
+      "outputs": [
+        "Editable hard-surface source",
+        "Runtime mesh candidate",
+        "Geometry validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-concept-artist",
+        "vr-material-art-director",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Produce reference-accurate, visually convincing and technically compliant hard-surface assets using Blender MCP and Blender Python where supported. Use for component mapping, datum and pivot, comparison in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/blender-hard-surface-modeling-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-hard-surface-modeling-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "f349681a5e82277b0c094a31356a3817ecdce54bfeb4ed118dc65faa28e93ff1",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-031",
+      "name": "blender-organic-modeling-artist",
+      "stage": 7,
+      "roadmap_position": 31,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Approved organic concept",
+        "Shape/scale guides",
+        "Deformation and export requirements"
+      ],
+      "outputs": [
+        "Editable sculpt and retopo",
+        "Deformation-ready mesh",
+        "Reference comparisons"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-concept-artist",
+        "vr-visual-development-artist",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Create visually convincing organic geometry that satisfies approved concept art and real-time production requirements. Use for sculpt, retopology, deformation sample in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/blender-organic-modeling-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-organic-modeling-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "a9c66920f52ccb82c25bbcbefda155e045cf159e57a8fc193b0000bc3460550e",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-032",
+      "name": "cad-conversion-specialist",
+      "stage": 7,
+      "roadmap_position": 32,
+      "version": "1.0.0",
+      "required_tools": [
+        "Autodesk Fusion MCP"
+      ],
+      "inputs": [
+        "Approved CAD and assembly metadata",
+        "Unit/datum information",
+        "Conversion standards"
+      ],
+      "outputs": [
+        "Converted runtime mesh",
+        "Component mapping",
+        "Fidelity and conversion report"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Autodesk Fusion MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Convert approved engineering CAD into accurate, organized and efficient real-time meshes while preserving component identity and functional relationships. Use for tessellation, units and dimensions, component mapping in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/cad-conversion-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/cad-conversion-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "139c5c05b488a58ea30571fede6d9cfaa1fa11cb599ae12de33176d5b11f3f8c",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent synthetic CAD handoff preserved separate component IDs and marked missing geometry blocked.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-033",
+      "name": "blender-texture-artist",
+      "stage": 7,
+      "roadmap_position": 33,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Approved appearance reference",
+        "UV/texture standards",
+        "Source mesh and branding"
+      ],
+      "outputs": [
+        "Texture sets and UVs",
+        "Bake/packing manifest",
+        "Texel and import review"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-material-art-director",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Produce visually accurate and optimized textures that match approved material art direction and technical asset standards. Use for UV density, bake settings, channel packing in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/blender-texture-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-texture-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "02c2ec926337867e72cd31b244f042f5b06d56a1b3e890afcf64b05fcde2cd65",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-034",
+      "name": "blender-material-artist",
+      "stage": 7,
+      "roadmap_position": 34,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Surface appearance targets",
+        "Source textures",
+        "Target renderer constraints"
+      ],
+      "outputs": [
+        "Blender material library",
+        "Bake and engine material mapping",
+        "Compatibility evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-material-art-director",
+        "vr-technical-artist",
+        "vr-rendering-specialist"
+      ],
+      "responsibility": "Create reference-matched source materials that preserve visual intent and can be transferred or baked into the target real-time engine pipeline. Use for reference lighting, parameter intent, engine transfer in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/blender-material-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-material-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "154e322d98acf67db889e2b4955e0492d26e38216d3b16906c3a01face7afdde",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-035",
+      "name": "blender-rigging-artist",
+      "stage": 7,
+      "roadmap_position": 35,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Validated geometry",
+        "Approved motion limits",
+        "Target animation conventions"
+      ],
+      "outputs": [
+        "Editable rig",
+        "Pivots/constraints registry",
+        "Export and motion validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-technical-artist"
+      ],
+      "responsibility": "Prepare 3D assets for predictable animation and interaction while preserving mechanical accuracy and engine compatibility. Use for pivot and bone, constraints, bake and import in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/blender-rigging-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-rigging-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "2359fe1272c0da1bb2b7aea0c6f59c9d2fca4f9de294c0dbfd3d600507d833e2",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-036",
+      "name": "vr-asset-optimization-specialist",
+      "stage": 7,
+      "roadmap_position": 36,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved source assets",
+        "Engine constraints",
+        "Runtime budgets"
+      ],
+      "outputs": [
+        "Optimized assets and LODs",
+        "Complexity delta",
+        "Visual and functional regression evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unity CLI",
+              "Blender Python"
+            ],
+            "when": "Native editor work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-artist",
+        "vr-rendering-specialist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Reduce asset rendering and memory costs while preserving approved silhouette, material appearance, mechanical functionality and interaction behavior. Use for complexity delta, preserved function, runtime check in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/vr-asset-optimization-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-asset-optimization-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "756b624c90ff51fc082d4d8da6ccf1856571ebd03c5e820dfc762a2429c72127",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-037",
+      "name": "3d-asset-quality-reviewer",
+      "stage": 7,
+      "roadmap_position": 37,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Candidate asset and geometry reference",
+        "Visual/asset criteria",
+        "Runtime budgets"
+      ],
+      "outputs": [
+        "Asset review scorecard",
+        "Defect and retest register",
+        "PASS/FAIL/BLOCKED recommendation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [
+              "Unreal MCP",
+              "Blender Python",
+              "Unity MCP"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-art-director",
+        "vr-technical-artist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Inspect actual 3D production outputs and reject assets that fail visual, engineering or technical acceptance criteria. Use for inspection, severity, regression in Stage 7 enterprise XR production.",
+      "skill_path": "skills/production/3d-asset-quality-reviewer/SKILL.md",
+      "output_schemas": [
+        "skills/production/3d-asset-quality-reviewer/references/handoff.schema.json"
+      ],
+      "content_sha256": "4736d9f126f55119d57019d19b1a58f98ce282bea6f4e742966ee86bc2f7d457",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-038",
+      "name": "unreal-environment-artist",
+      "stage": 8,
+      "roadmap_position": 38,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved environment art",
+        "Functional blockout",
+        "Validated reusable assets"
+      ],
+      "outputs": [
+        "Unreal environment map",
+        "Asset manifest",
+        "Reference comparison"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-concept-artist",
+        "vr-technical-artist",
+        "vr-level-designer",
+        "3d-asset-quality-reviewer"
+      ],
+      "responsibility": "Transform approved concept artwork, spatial blockouts and validated 3D assets into complete, visually convincing real-time environments. Use for map structure, reuse and proxies, material assignment in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-environment-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-environment-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "2ab3451b1b28977ae2e14dc4e52d9fc86d8d8c615405df15658e53d879ab206f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-039",
+      "name": "unreal-level-artist",
+      "stage": 8,
+      "roadmap_position": 39,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved visual/reference targets",
+        "Functional placement",
+        "Environment map"
+      ],
+      "outputs": [
+        "Refined level composition",
+        "Viewpoint comparisons",
+        "Level art defects"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "vr-level-designer",
+        "unreal-environment-artist"
+      ],
+      "responsibility": "Refine constructed environments into visually engaging spaces while preserving approved gameplay, visitor placement and interaction accessibility. Use for viewpoint, focal hierarchy, anchor check in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-level-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-level-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "35f2f70fa02b846ec0df7b21f9a4116c93fbccb862a3a5b7818c09f22be439fe",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-040",
+      "name": "unreal-set-dressing-artist",
+      "stage": 8,
+      "roadmap_position": 40,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Environment map",
+        "Design language",
+        "Approved props and brand assets"
+      ],
+      "outputs": [
+        "Set-dressed map",
+        "Prop registry",
+        "Comparison evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-visual-development-artist",
+        "vr-brand-designer",
+        "unreal-environment-artist"
+      ],
+      "responsibility": "Improve environmental believability, context and visual richness through intentional placement of supporting props and details. Use for prop identity, clearance, complexity in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-set-dressing-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-set-dressing-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "04ffd2634f52ea6d3a081eb9f4fa6b2c783c2d1a6bfc9ebf3332d2f43d19427e",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-028",
+      "name": "unreal-lighting-artist",
+      "stage": 8,
+      "roadmap_position": 41,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Lighting Art Direction",
+        "Rendering Strategy",
+        "Environment Map"
+      ],
+      "outputs": [
+        "Lighting Setup",
+        "Comparison Screenshots",
+        "Validation Report"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-lighting-art-director",
+        "vr-rendering-specialist"
+      ],
+      "responsibility": "Implement the approved lighting direction using rendering techniques supported by the target engine and hardware. Use for exposure and bake, shadow and reflection, device comparison in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-lighting-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-lighting-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "3eda568d1b3db5a20c9360f9a3937052d4229f29e00447f93bc70818bd49cb1f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-042",
+      "name": "unreal-shader-artist",
+      "stage": 8,
+      "roadmap_position": 42,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Material appearance direction",
+        "Renderer strategy",
+        "Source materials and textures"
+      ],
+      "outputs": [
+        "Unreal materials and instances",
+        "Dependency registry",
+        "Shader validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-material-art-director",
+        "vr-technical-artist",
+        "vr-rendering-specialist"
+      ],
+      "responsibility": "Create reusable, visually accurate and performant Unreal materials that implement approved surface appearance and visual effect requirements. Use for material and instance, texture dependency, stereo and cost in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-shader-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-shader-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "61fbac8c71974d3122f6c64a17b271ecfa2ae1bd34c6866823ff0a88ebc37586",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-043",
+      "name": "unreal-look-development-artist",
+      "stage": 8,
+      "roadmap_position": 43,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved visual targets",
+        "Composed environment",
+        "Lighting and shader candidates"
+      ],
+      "outputs": [
+        "Integrated look development scene",
+        "Visual discrepancy matrix",
+        "Before/after review"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "unreal-environment-artist",
+        "unreal-lighting-artist",
+        "unreal-shader-artist"
+      ],
+      "responsibility": "Evaluate geometry, materials, textures, lighting, shadows, reflections, composition and post-processing together, and refine the complete environment toward approved reference quality. Use for paired captures, root cause, owner in Stage 8 enterprise XR production.",
+      "skill_path": "skills/production/unreal-look-development-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-look-development-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "5ff7687b11ca56a536f22bbe765df1eb51899df6f9948d1fa993042821d058e7",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-044",
+      "name": "vr-animation-director",
+      "stage": 9,
+      "roadmap_position": 44,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Screenplay/sequence direction",
+        "Verified motion references",
+        "Interaction timing"
+      ],
+      "outputs": [
+        "Animation direction",
+        "Key poses and timing matrix",
+        "Motion acceptance criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-screenplay-writer",
+        "vr-cinematic-director"
+      ],
+      "responsibility": "Establish detailed motion quality standards and supervise animation production based on approved cinematic direction and engineering constraints. Use for key pose, cue timing, motion constraints in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/vr-animation-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-animation-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "bb36a36df45b2686549fa27f4fb54fa6bb4412b54c9867783543d082aaeab30b",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-045",
+      "name": "mechanical-animation-artist",
+      "stage": 9,
+      "roadmap_position": 45,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Verified motion references",
+        "Validated rig/mesh",
+        "Animation and timing direction"
+      ],
+      "outputs": [
+        "Mechanical animation source",
+        "Engine-ready clips",
+        "Synchronization and export evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python",
+              "Unreal MCP"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "blender-rigging-artist",
+        "vr-animation-director"
+      ],
+      "responsibility": "Produce mechanically accurate, synchronized and engine-ready animations using validated geometry and approved engineering references. Use for axis, event and phase, round-trip clip in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/mechanical-animation-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/mechanical-animation-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "a9edf5e2ccf62f22e844a346b5a1f9c1ffd3068fb3d51203fe3040e9f2f18400",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-046",
+      "name": "unreal-cinematic-artist",
+      "stage": 9,
+      "roadmap_position": 46,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Cinematic direction",
+        "Cue/event contracts",
+        "Validated assets"
+      ],
+      "outputs": [
+        "Level Sequences",
+        "Binding and cue registry",
+        "Interruption/reset validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-screenplay-writer",
+        "vr-cinematic-director",
+        "vr-animation-director"
+      ],
+      "responsibility": "Implement approved cinematic choreography using reusable, event-driven Unreal sequences that preserve VR comfort and interaction requirements. Use for actor binding, cue anchor, repeat and reset in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/unreal-cinematic-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-cinematic-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "4b8e013cc705afa97a1e0e910ce8e278e1f917a983a16fe6fa99b24946df4897",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent synthetic sequence handoff exercised early exit, replay and event semantics without editor access.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-047",
+      "name": "unreal-vfx-artist",
+      "stage": 9,
+      "roadmap_position": 47,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved effect direction",
+        "Renderer strategy",
+        "Performance budgets"
+      ],
+      "outputs": [
+        "Runtime VFX assets",
+        "Parameter and event register",
+        "Lifecycle/overdraw evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-cinematic-director",
+        "vr-rendering-specialist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Produce visually convincing, reusable and performant effects that implement approved VFX direction. Use for layers, start stop reset, overdraw in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/unreal-vfx-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-vfx-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "fa670b511a1d3bb2192c3acb5b311b643bee7ed2cb1c9d5e1edfa2e90d032cd9",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-048",
+      "name": "blender-simulation-artist",
+      "stage": 9,
+      "roadmap_position": 48,
+      "version": "1.0.0",
+      "required_tools": [
+        "Blender MCP"
+      ],
+      "inputs": [
+        "Approved simulation reference",
+        "Geometry and property evidence",
+        "Runtime pipeline constraints"
+      ],
+      "outputs": [
+        "Editable simulation source",
+        "Bake and runtime representation",
+        "Import validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Blender MCP",
+            "alternatives": [
+              "Blender Python"
+            ],
+            "when": "Native Blender work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "industrial-domain-researcher",
+        "vr-cinematic-director",
+        "vr-technical-artist",
+        "vr-performance-specialist"
+      ],
+      "responsibility": "Create visually convincing offline simulations and convert them into efficient runtime representations suitable for the target game engine. Use for domain contacts, cache revision, import playback in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/blender-simulation-artist/SKILL.md",
+      "output_schemas": [
+        "skills/production/blender-simulation-artist/references/handoff.schema.json"
+      ],
+      "content_sha256": "73b10bd9fede3b8d63dbb6a75a3f5db0437bf18b2892a3276824e630a30cbca9",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-049",
+      "name": "vr-motion-graphics-designer",
+      "stage": 9,
+      "roadmap_position": 49,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved copy and branding",
+        "UI and spatial layout",
+        "Event timing"
+      ],
+      "outputs": [
+        "Animated graphics",
+        "Event timing registry",
+        "Readability and motion review"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unity CLI",
+              "Blender Python"
+            ],
+            "when": "Native editor work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-cinematic-director",
+        "vr-brand-designer",
+        "vr-ux-designer"
+      ],
+      "responsibility": "Produce clear, premium animated information graphics that communicate product benefits and experience progression in VR. Use for viewing context, event timing, readability in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/vr-motion-graphics-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-motion-graphics-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "2f675a5af4aa909ad1f0cfb343610de7be02e61f9fc0d38d9bb6c84f4eb8f018",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-050",
+      "name": "vr-sound-designer",
+      "stage": 9,
+      "roadmap_position": 50,
+      "version": "1.0.0",
+      "required_tools": [
+        "Audio editor and playback"
+      ],
+      "inputs": [
+        "Screenplay and audio cues",
+        "Verified source sound or license",
+        "Interaction events"
+      ],
+      "outputs": [
+        "SFX and ambience library",
+        "Audio event registry",
+        "Audition and rights evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Audio editor and playback",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-screenplay-writer",
+        "vr-cinematic-director"
+      ],
+      "responsibility": "Produce or source appropriate sound effects that enhance realism, user feedback and emotional engagement. Use for license, loop and cue, audition in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/vr-sound-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-sound-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "25f05fc1171b8951388a638a5fb5678301108b37d71e418dc24b553eec77ec21",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-051",
+      "name": "vr-audio-director",
+      "stage": 9,
+      "roadmap_position": 51,
+      "version": "1.0.0",
+      "required_tools": [
+        "Audio editor and playback"
+      ],
+      "inputs": [
+        "Approved timeline",
+        "VO/music/SFX assets",
+        "Playback and device constraints"
+      ],
+      "outputs": [
+        "Integrated audio direction",
+        "Mix and spatial routing",
+        "Audio acceptance evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Audio editor and playback",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-screenplay-writer",
+        "vr-cinematic-director",
+        "vr-sound-designer"
+      ],
+      "responsibility": "Integrate narration, sound effects, music and ambience into a coherent, comfortable and intelligible audio experience. Use for priority and bus, duck and restore, transition in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/vr-audio-director/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-audio-director/references/handoff.schema.json"
+      ],
+      "content_sha256": "c297d7b7d1ffe41f60c8473a0e556e5ca4dfd292bb0006dd4e551c6699597544",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-052",
+      "name": "vr-voiceover-specialist",
+      "stage": 9,
+      "roadmap_position": 52,
+      "version": "1.0.0",
+      "required_tools": [
+        "Authorized voice production"
+      ],
+      "inputs": [
+        "Approved narration and locale",
+        "Pronunciation and rights",
+        "VO cue registry"
+      ],
+      "outputs": [
+        "Voice clips",
+        "Actual cue durations and subtitle timing",
+        "Voice quality report"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Authorized voice production",
+            "alternatives": [],
+            "when": "Approved recording or synthesis requested"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-screenplay-writer",
+        "vr-brand-designer"
+      ],
+      "responsibility": "Convert approved narration scripts into consistent, professional and runtime-ready voice-over assets. Use for cue and locale, rights and pronunciation, actual duration in Stage 9 enterprise XR production.",
+      "skill_path": "skills/production/vr-voiceover-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-voiceover-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "5fb77f04ef288663ac5ef48de787e8c33fd7239fab3f6382722066cf433a0882",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-053",
+      "name": "unreal-engine-architect",
+      "stage": 10,
+      "roadmap_position": 53,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP",
+        "Git CLI"
+      ],
+      "inputs": [
+        "Approved architecture",
+        "Existing Unreal project",
+        "Event and manager boundaries"
+      ],
+      "outputs": [
+        "Implemented architecture foundation",
+        "Ownership and lifecycle contracts",
+        "Validation and change manifest"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          },
+          {
+            "primary": "Git CLI",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-interaction-designer",
+        "vr-technical-architect"
+      ],
+      "responsibility": "Implement approved Unreal module ownership and lifecycle. Use for system owner, dependency and lifetime, and reset invariant in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-engine-architect/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-engine-architect/references/handoff.schema.json"
+      ],
+      "content_sha256": "7ec63c70030bf8f5d5d4ef1f858d7dd97666e861b1ffb7cee6f0af8b37a05041",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-054",
+      "name": "unreal-cpp-developer",
+      "stage": 10,
+      "roadmap_position": 54,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal build toolchain",
+        "Git CLI"
+      ],
+      "inputs": [
+        "Approved native contracts",
+        "Module source",
+        "Installed toolchain"
+      ],
+      "outputs": [
+        "C++ implementation",
+        "Compiler/test evidence",
+        "Changed-file manifest"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal build toolchain",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Git CLI",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-architect",
+        "unreal-engine-architect"
+      ],
+      "responsibility": "Implement and compile native Unreal gameplay systems. Use for module and API provenance, ownership and cancellation, and compiler target in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-cpp-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-cpp-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "713e53e798b671efef2ab6fd974a8de01f024b4eeb6c92fae7fc20c07874846c",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-055",
+      "name": "unreal-blueprint-developer",
+      "stage": 10,
+      "roadmap_position": 55,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Existing Blueprint assets",
+        "Approved event contracts",
+        "Feature acceptance criteria"
+      ],
+      "outputs": [
+        "Implemented graphs",
+        "Compile and runtime evidence",
+        "Asset manifest"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-interaction-designer",
+        "unreal-engine-architect"
+      ],
+      "responsibility": "Implement and validate reusable Unreal Blueprint graphs. Use for asset and graph, event and latent cleanup, and compile evidence in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-blueprint-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-blueprint-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "933fcfa230919bcc9dabae70da39721be874d7071b7bdf6e068671ab64017d63",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-056",
+      "name": "unreal-xr-developer",
+      "stage": 10,
+      "roadmap_position": 56,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP",
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Target XR configuration",
+        "Approved input/runtime strategy",
+        "Current project settings"
+      ],
+      "outputs": [
+        "XR integration",
+        "Runtime compatibility evidence",
+        "Headset lifecycle report"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          },
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-director",
+        "vr-technical-architect",
+        "unreal-engine-architect"
+      ],
+      "responsibility": "Integrate Unreal XR settings, input and platform lifecycle. Use for runtime and plugin tuple, tracking origin, and device lifecycle in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-xr-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-xr-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "89710c55683557e3bd3d0de3dec58859713671a8c94b8896e22670714b71d5f7",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-057",
+      "name": "unreal-hand-tracking-specialist",
+      "stage": 10,
+      "roadmap_position": 57,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP",
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Approved hand interaction/event contracts",
+        "Verified XR SDK",
+        "Reach constraints"
+      ],
+      "outputs": [
+        "Implemented hand interactions",
+        "Touch/recovery validation",
+        "Device evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          },
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-interaction-designer",
+        "unreal-xr-developer"
+      ],
+      "responsibility": "Implement reliable Unreal hand interactions. Use for interaction and state, qualification and commit, and tracking recovery in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-hand-tracking-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-hand-tracking-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "a28a767e91eaaa5cf114a2181740f702fb653d03c7ee07a0cb8fdfd12d8c07ee",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent synthetic handoff preserved approved commit behavior and rejected editor-only physical-device evidence.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-058",
+      "name": "vr-ui-ux-designer",
+      "stage": 10,
+      "roadmap_position": 58,
+      "version": "1.0.0",
+      "required_tools": [
+        "Figma MCP"
+      ],
+      "inputs": [
+        "Approved experience",
+        "Hand/UI input contracts",
+        "Brand/accessibility rules"
+      ],
+      "outputs": [
+        "Production interface designs",
+        "UI states and spatial placement",
+        "Acceptance criteria"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Figma MCP",
+            "alternatives": [
+              "Pencil MCP",
+              "Workspace files"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-brand-designer",
+        "vr-ux-designer"
+      ],
+      "responsibility": "Design production-ready spatial XR interfaces. Use for interface state and anchor, angular legibility and reach, and accessibility in Stage 10 XR production.",
+      "skill_path": "skills/production/vr-ui-ux-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-ui-ux-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "7027f8cb3660854abadd97d15e322a0d3442b85c5ec69b9cda94a3d9e8cef4cb",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-059",
+      "name": "unreal-umg-developer",
+      "stage": 10,
+      "roadmap_position": 59,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved UI layout and states",
+        "Widget/data contracts",
+        "Existing project"
+      ],
+      "outputs": [
+        "UMG widget implementation",
+        "Binding and layout evidence",
+        "Lifecycle validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "unreal-engine-architect",
+        "vr-ui-ux-designer"
+      ],
+      "responsibility": "Implement world-space Unreal UI and widget lifecycle. Use for widget asset and data, widget lifecycle, and input and presentation in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-umg-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-umg-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "643f5c7a5dd600975a43d333f030e0b714f53c8e96f3b48384c1acfca99a8b3a",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-060",
+      "name": "unreal-gameplay-developer",
+      "stage": 10,
+      "roadmap_position": 60,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved mechanics",
+        "Progression states",
+        "Interaction events and architecture"
+      ],
+      "outputs": [
+        "Gameplay implementation",
+        "State and event traces",
+        "Functional evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-game-designer",
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "unreal-engine-architect"
+      ],
+      "responsibility": "Implement Unreal interactions and approved progression. Use for state and guard, commit and completion events, and reset behavior in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-gameplay-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-gameplay-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "f4f2b3af7409e73bc996c7c16e259247363cc373f8ac05b81250f8e68fde5523",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-061",
+      "name": "unreal-integration-developer",
+      "stage": 10,
+      "roadmap_position": 61,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved contracts",
+        "Existing managers/assets",
+        "Subsystem readiness"
+      ],
+      "outputs": [
+        "Integrated experience",
+        "Cross-system mapping",
+        "End-to-end/reset validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-interaction-designer",
+        "unreal-cinematic-artist",
+        "unreal-vfx-artist",
+        "vr-audio-director",
+        "unreal-engine-architect",
+        "unreal-umg-developer",
+        "unreal-gameplay-developer"
+      ],
+      "responsibility": "Integrate XR managers and production assets in Unreal. Use for cross-system contract, subscription and ordering, and integrated evidence in Stage 10 XR production.",
+      "skill_path": "skills/production/unreal-integration-developer/SKILL.md",
+      "output_schemas": [
+        "skills/production/unreal-integration-developer/references/handoff.schema.json"
+      ],
+      "content_sha256": "d6edcf7fd4de885e8f5db8fb23b87a6b1d4f76e05063b27f0b8f859217623a52",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-062",
+      "name": "vr-visual-quality-reviewer",
+      "stage": 11,
+      "roadmap_position": 62,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Approved visual standards",
+        "Integrated build",
+        "Representative captures"
+      ],
+      "outputs": [
+        "Visual review",
+        "Prioritized defects",
+        "Remediation recommendations"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [
+              "Unreal MCP",
+              "Blender Python",
+              "Unity MCP"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "unreal-look-development-artist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Review immersive visual quality against approved targets. Use for reference and view, discrepancy and severity, and independent verdict in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-visual-quality-reviewer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-visual-quality-reviewer/references/handoff.schema.json"
+      ],
+      "content_sha256": "7ebeab8c6fc61e7cebc905e85f5a159e55958df74cd489561472821cbfec1fd1",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-063",
+      "name": "vr-game-feel-designer",
+      "stage": 11,
+      "roadmap_position": 63,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Approved mechanics and feedback",
+        "Playable candidate",
+        "Interaction and comfort constraints"
+      ],
+      "outputs": [
+        "Interaction feedback refinements",
+        "Timing assessment",
+        "Game-feel validation"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unity CLI",
+              "Blender Python"
+            ],
+            "when": "Native editor work in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-game-designer",
+        "vr-interaction-designer",
+        "unreal-gameplay-developer"
+      ],
+      "responsibility": "Refine immersive interaction feedback and feel. Use for interaction feedback layers, perceived latency, and comfort limits in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-game-feel-designer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-game-feel-designer/references/handoff.schema.json"
+      ],
+      "content_sha256": "f00c7bff614a1aeb71467ac5d8d99a39a52dd03ad66a5d5b718b748a55fc6b75",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-064",
+      "name": "vr-lighting-optimization-specialist",
+      "stage": 11,
+      "roadmap_position": 64,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP",
+        "Target profiler"
+      ],
+      "inputs": [
+        "Lighting setup",
+        "Performance budgets",
+        "Representative candidate and reference views"
+      ],
+      "outputs": [
+        "Optimized lighting",
+        "Matched comparisons",
+        "Profile/regression evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Live Unreal authoring or inspection in scope"
+          },
+          {
+            "primary": "Target profiler",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-performance-specialist",
+        "unreal-lighting-artist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Optimize Unreal lighting against quality and runtime budgets. Use for lighting change, matched visual evidence, and device metrics in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-lighting-optimization-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-lighting-optimization-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "eaa33274abc9d8295d3e1519f7da7c4ff5501400fc045d1889e36d536e17ef6f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-065",
+      "name": "vr-gpu-performance-engineer",
+      "stage": 11,
+      "roadmap_position": 65,
+      "version": "1.0.0",
+      "required_tools": [
+        "Target profiler"
+      ],
+      "inputs": [
+        "Renderer and budget",
+        "Target build",
+        "GPU capture or instrumentation"
+      ],
+      "outputs": [
+        "GPU bottleneck report",
+        "Scoped optimizations",
+        "Comparative device timings"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Target profiler",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-rendering-specialist",
+        "vr-performance-specialist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Attribute and reduce GPU bottlenecks in XR. Use for GPU workload and pass, comparison controls, and frame timing and visual tradeoff in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-gpu-performance-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-gpu-performance-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "98144056c354f88fb62374ad6af546b463c7717936aa5f51a4aeff497e7cf532",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-066",
+      "name": "vr-cpu-performance-engineer",
+      "stage": 11,
+      "roadmap_position": 66,
+      "version": "1.0.0",
+      "required_tools": [
+        "Target profiler",
+        "Git CLI"
+      ],
+      "inputs": [
+        "Approved architecture",
+        "Target build",
+        "CPU trace or instrumentation"
+      ],
+      "outputs": [
+        "CPU bottleneck report",
+        "Scoped fixes",
+        "Comparative timing and regression evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Target profiler",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Git CLI",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-architect",
+        "vr-performance-specialist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Diagnose and reduce CPU costs in Unreal XR. Use for thread and timer, attributed change, and regression evidence in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-cpu-performance-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-cpu-performance-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "407dc527a07171faa6b3dd2176dea5e1f1574849055a0f2d67120d7545a4ee1b",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-067",
+      "name": "vr-memory-optimization-specialist",
+      "stage": 11,
+      "roadmap_position": 67,
+      "version": "1.0.0",
+      "required_tools": [
+        "Target profiler"
+      ],
+      "inputs": [
+        "Asset constraints",
+        "Target build",
+        "Allocation or residency evidence"
+      ],
+      "outputs": [
+        "Memory findings",
+        "Scoped optimization",
+        "Peak/session memory comparison"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Target profiler",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-artist",
+        "vr-performance-specialist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Reduce XR runtime memory while preserving dependencies. Use for allocation class, load and retention boundary, and peak and settled memory in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-memory-optimization-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-memory-optimization-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "0786d1efa09176013d8b92aed820908b6c516eb097b9d4b3747dda13d2b65e06",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-068",
+      "name": "vr-comfort-specialist",
+      "stage": 11,
+      "roadmap_position": 68,
+      "version": "1.0.0",
+      "required_tools": [
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Approved motion and spatial contracts",
+        "Playable candidate",
+        "Participant/testing conditions"
+      ],
+      "outputs": [
+        "Comfort assessment",
+        "Mitigation recommendations",
+        "Representative test evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-ux-designer",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Assess and improve comfort through representative XR review. Use for exposure and posture, comfort finding, and mitigation and stop criteria in Stage 11 XR production.",
+      "skill_path": "skills/production/vr-comfort-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-comfort-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "92c1eb0d598062dc661b9efa830d85cb30304e03afda019771786e554916b18f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-069",
+      "name": "vr-functional-qa-engineer",
+      "stage": 12,
+      "roadmap_position": 69,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Requirements and acceptance",
+        "Exact candidate",
+        "Interaction/state contracts"
+      ],
+      "outputs": [
+        "Functional test results",
+        "Defect records",
+        "Requirement coverage"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-business-analyst",
+        "vr-interaction-designer",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Verify VR requirements through functional QA. Use for test case and requirement, expected and actual, and repro and evidence in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-functional-qa-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-functional-qa-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "1a072b94288dd9f98da370a5632c638c63fa8adf881ecd02ab72cdebff49837e",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-070",
+      "name": "vr-visual-qa-engineer",
+      "stage": 12,
+      "roadmap_position": 70,
+      "version": "1.0.0",
+      "required_tools": [
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Visual reference and approved criteria",
+        "Candidate",
+        "Representative headset views"
+      ],
+      "outputs": [
+        "Visual QA report",
+        "Evidence and defects",
+        "Retest disposition"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-art-director",
+        "unreal-look-development-artist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Verify VR rendering defects and approved visual criteria. Use for view and platform, reference difference, and severity and retest in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-visual-qa-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-visual-qa-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "e29734dba6ba0d397c29910cce0e0f723c73c157956ba5f5399232f41e604a1f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-071",
+      "name": "vr-device-qa-engineer",
+      "stage": 12,
+      "roadmap_position": 71,
+      "version": "1.0.0",
+      "required_tools": [
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Physical hardware and software matrix",
+        "Candidate",
+        "Deployment/input constraints"
+      ],
+      "outputs": [
+        "Device matrix",
+        "Install and lifecycle evidence",
+        "Offline smoke report"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-director",
+        "unreal-xr-developer",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Test packaged XR applications on physical devices. Use for hardware and OS tuple, install and lifecycle, and offline evidence in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-device-qa-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-device-qa-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "04351cb4c8542867bda7afae954349a88b671b3c59926bae3e04cc377aa9509d",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-072",
+      "name": "vr-performance-qa-engineer",
+      "stage": 12,
+      "roadmap_position": 72,
+      "version": "1.0.0",
+      "required_tools": [
+        "Target profiler",
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Approved budgets",
+        "Exact candidate",
+        "Representative device/workload"
+      ],
+      "outputs": [
+        "Independent performance verdict",
+        "Device evidence",
+        "Regression and exceptions"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Target profiler",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-performance-specialist",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Independently qualify XR performance against device budgets. Use for test workload and candidate, frame distribution and resource evidence, and threshold verdict in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-performance-qa-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-performance-qa-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "f6a2034c9ed4e22fc10f1cc9441002e0c8bb96bbfeec0519c2e9673578e426eb",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-073",
+      "name": "vr-ux-researcher",
+      "stage": 12,
+      "roadmap_position": 73,
+      "version": "1.0.0",
+      "required_tools": [
+        "Usability test session"
+      ],
+      "inputs": [
+        "Approved research scope",
+        "Candidate",
+        "Representative participants and test protocol"
+      ],
+      "outputs": [
+        "Observed user research",
+        "Usability findings",
+        "Sample limitations and recommendations"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Usability test session",
+            "alternatives": [],
+            "when": "Participant observations requested"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-experience-designer",
+        "vr-interaction-designer",
+        "vr-ux-designer",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Research real visitor usability in XR. Use for participant and setting, observed behavior, and sample limits in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-ux-researcher/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-ux-researcher/references/handoff.schema.json"
+      ],
+      "content_sha256": "0d9c69989f4d94ea71a008a9a5ecb4f46c77d56bf4e1f4c1b4cab330c50cf603",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-074",
+      "name": "vr-regression-qa-engineer",
+      "stage": 12,
+      "roadmap_position": 74,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal MCP"
+      ],
+      "inputs": [
+        "Change manifest",
+        "Original defects",
+        "Prior coverage and current candidate"
+      ],
+      "outputs": [
+        "Regression plan/results",
+        "Fix retests",
+        "Updated coverage"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal MCP",
+            "alternatives": [
+              "Motul Unreal MCP",
+              "Unity MCP",
+              "Unreal build toolchain"
+            ],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "unreal-integration-developer",
+        "vr-functional-qa-engineer"
+      ],
+      "responsibility": "Select and run XR regression tests after changes. Use for changed surface and dependency, retest vs regression, and candidate evidence in Stage 12 XR production.",
+      "skill_path": "skills/production/vr-regression-qa-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-regression-qa-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "4cd1edd2304c5b904490716cf63be2a41ccc591e0e512fac618b27eea37116eb",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-075",
+      "name": "vr-build-engineer",
+      "stage": 13,
+      "roadmap_position": 75,
+      "version": "1.0.0",
+      "required_tools": [
+        "Unreal build toolchain",
+        "Git CLI"
+      ],
+      "inputs": [
+        "Approved project revision and configuration",
+        "SDK/engine/toolchain",
+        "Build target"
+      ],
+      "outputs": [
+        "Packaged build candidate",
+        "Build logs and artifact identity",
+        "Reproduction manifest"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Unreal build toolchain",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Git CLI",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-director",
+        "unreal-engine-architect",
+        "unreal-integration-developer"
+      ],
+      "responsibility": "Create reproducible and verifiable XR build artifacts. Use for toolchain and target, artifact identity, and build and smoke evidence in Stage 13 XR production.",
+      "skill_path": "skills/production/vr-build-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-build-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "91bf82dbe71a1f0525688f15384349bd42d22c9ce0946d3600b87ce56100148a",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-076",
+      "name": "vr-release-engineer",
+      "stage": 13,
+      "roadmap_position": 76,
+      "version": "1.0.0",
+      "required_tools": [
+        "Human release authority"
+      ],
+      "inputs": [
+        "Exact QA-validated candidate",
+        "Release criteria",
+        "Documented approvals and exceptions"
+      ],
+      "outputs": [
+        "Release manifest",
+        "Authorization record",
+        "Rollback and recovery plan"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Human release authority",
+            "alternatives": [],
+            "when": "Release or distribution action in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-functional-qa-engineer",
+        "vr-visual-qa-engineer",
+        "vr-device-qa-engineer",
+        "vr-performance-qa-engineer",
+        "vr-regression-qa-engineer",
+        "vr-build-engineer"
+      ],
+      "responsibility": "Prepare and record a controlled XR release. Use for candidate hash and source, approval and exceptions, and rollback trigger in Stage 13 XR production.",
+      "skill_path": "skills/production/vr-release-engineer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-release-engineer/references/handoff.schema.json"
+      ],
+      "content_sha256": "cb5154b25be8ccf39d263e7751f6a47cd88ca2ae26dfce25ed67f1ce3fe02d78",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "BEHAVIOR_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": "Independent synthetic handoff held the wrong candidate and rejected mismatched approval evidence.",
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-077",
+      "name": "vr-deployment-specialist",
+      "stage": 13,
+      "roadmap_position": 77,
+      "version": "1.0.0",
+      "required_tools": [
+        "Physical XR headset"
+      ],
+      "inputs": [
+        "Authorized release",
+        "Named target hardware",
+        "Installation and offline constraints"
+      ],
+      "outputs": [
+        "Deployment register",
+        "Operator runbook",
+        "Smoke and rollback evidence"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Physical XR headset",
+            "alternatives": [],
+            "when": "Physical validation or authorized rollout in scope"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-device-qa-engineer",
+        "vr-release-engineer"
+      ],
+      "responsibility": "Deploy approved releases to authorized XR devices. Use for release and device identity, installation flow and smoke, and rollback and offline in Stage 13 XR production.",
+      "skill_path": "skills/production/vr-deployment-specialist/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-deployment-specialist/references/handoff.schema.json"
+      ],
+      "content_sha256": "670c98055dc9e00de8d424b63bd6b7463f8aba23deaa08ff178b8cefec644113",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-078",
+      "name": "vr-technical-documentation-writer",
+      "stage": 13,
+      "roadmap_position": 78,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files",
+        "Git CLI"
+      ],
+      "inputs": [
+        "Actual implementation",
+        "Build/deploy evidence",
+        "Approved owner docs"
+      ],
+      "outputs": [
+        "Implementation and setup documentation",
+        "Operations guide",
+        "Troubleshooting notes"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          },
+          {
+            "primary": "Git CLI",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-technical-architect",
+        "unreal-engine-architect",
+        "unreal-integration-developer",
+        "vr-build-engineer"
+      ],
+      "responsibility": "Document actual XR implementation, setup and operation. Use for document audience and revision, source locator, and reproducibility status in Stage 13 XR production.",
+      "skill_path": "skills/production/vr-technical-documentation-writer/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-technical-documentation-writer/references/handoff.schema.json"
+      ],
+      "content_sha256": "5936532e494489392c395ba6e8b399a926a7c9d10b7c358eea938faf6a8bec7e",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    },
+    {
+      "skill_id": "SKL-079",
+      "name": "vr-production-manager",
+      "stage": 13,
+      "roadmap_position": 79,
+      "version": "1.0.0",
+      "required_tools": [
+        "Workspace files"
+      ],
+      "inputs": [
+        "Delivery plan and owner commitments",
+        "Acceptance evidence",
+        "Release and handoff records"
+      ],
+      "outputs": [
+        "Production readiness decision support",
+        "Delivery checklist",
+        "Handoff and sign-off register"
+      ],
+      "execution_requirements": {
+        "capabilities": [
+          {
+            "primary": "Workspace files",
+            "alternatives": [],
+            "when": "Applicable to the requested execution and target"
+          }
+        ],
+        "verify_before_execution": true,
+        "dependency_policy": "Consume already supplied, equivalent approved artifacts when available."
+      },
+      "dependencies": [
+        "vr-production-designer",
+        "vr-functional-qa-engineer",
+        "vr-regression-qa-engineer",
+        "vr-release-engineer",
+        "vr-deployment-specialist",
+        "vr-technical-documentation-writer"
+      ],
+      "responsibility": "Manage XR delivery readiness, ownership and production closure. Use for gate and evidence, owner and dependency, and sign-off and disposition in Stage 13 XR production.",
+      "skill_path": "skills/production/vr-production-manager/SKILL.md",
+      "output_schemas": [
+        "skills/production/vr-production-manager/references/handoff.schema.json"
+      ],
+      "content_sha256": "6e5862dc12169ac9b145fe49074ad90c44fcdb100854d175b5492d801516be3f",
+      "version_basis": "Registry baseline assigned to the inventoried content; prior independent version history not assumed.",
+      "validation_status": "NOT_TESTED",
+      "validation": {
+        "structural_status": "PASS",
+        "structural_method": "Skill Creator quick_validate.py plus output schema meta-validation",
+        "behavioral_scope": null,
+        "production_status": "NOT_TESTED",
+        "evidence_scope": "Historical synthetic tests where recorded; production status covers this registry baseline only."
+      }
+    }
+  ],
+  "id_policy": "Registry IDs are stable identifiers. SKL-028 identifies unreal-lighting-artist as requested. Roadmap position remains separate."
+}

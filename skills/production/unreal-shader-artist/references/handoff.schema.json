@@ -1,0 +1,717 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "— Unreal Shader Artist handoff",
+  "type": "object",
+  "properties": {
+    "skill": {
+      "const": "unreal-shader-artist"
+    },
+    "stage": {
+      "const": 8
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "internal_reviewed",
+        "client_approved"
+      ]
+    },
+    "approval_evidence_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "platform": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tool_versions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "build_or_view": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "platform",
+        "tool_versions",
+        "build_or_view"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access": {
+            "enum": [
+              "reviewed",
+              "partial",
+              "unavailable"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "version",
+          "locator",
+          "access"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "environment": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "reference",
+              "inspection",
+              "render",
+              "audio",
+              "device",
+              "measurement",
+              "approval"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "source_id",
+          "locator",
+          "environment",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "deliverables": {
+      "type": "object",
+      "properties": {
+        "unreal_material_assets": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "reusable_master_materials": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "material_instances": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "material_parameter_documentation": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "texture_dependency_registry": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "shader_complexity_assessment": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "material_comparison_screenshots": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "material_compatibility_report": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "validation_and_performance_evidence": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "blocked",
+                "deferred",
+                "not_applicable"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "path",
+            "record_ids",
+            "notes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "unreal_material_assets",
+        "reusable_master_materials",
+        "material_instances",
+        "material_parameter_documentation",
+        "texture_dependency_registry",
+        "shader_complexity_assessment",
+        "material_comparison_screenshots",
+        "material_compatibility_report",
+        "validation_and_performance_evidence"
+      ],
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "upstream_ids": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "id",
+                "kind"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2"
+            ]
+          },
+          "basis": {
+            "enum": [
+              "confirmed",
+              "proposed",
+              "assumption",
+              "measured",
+              "unknown"
+            ]
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "verified",
+              "blocked",
+              "failed",
+              "not_applicable"
+            ]
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          },
+          "material_and_instance": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "texture_dependency": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stereo_and_cost": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "acceptance": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "upstream_ids",
+          "priority",
+          "basis",
+          "status",
+          "detail",
+          "material_and_instance",
+          "texture_dependency",
+          "stereo_and_cost",
+          "evidence_ids",
+          "acceptance",
+          "owner"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "basis": {
+                      "const": "measured"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "status": {
+                      "const": "verified"
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "evidence_ids": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          },
+          "impact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_check": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "detail",
+          "impact",
+          "owner",
+          "next_check"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "skill",
+    "stage",
+    "project_id",
+    "document_version",
+    "review_status",
+    "approval_evidence_id",
+    "target",
+    "sources",
+    "evidence",
+    "deliverables",
+    "records",
+    "issues"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "const": "client_approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approval_evidence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "contains": {
+              "properties": {
+                "kind": {
+                  "const": "approval"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

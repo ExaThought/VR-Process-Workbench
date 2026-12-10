@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Performance Specialist"
+  short_description: "\u2014 VR Performance Specialist for enterprise XR"
+  default_prompt: "Use $vr-performance-specialist to review my approved XR inputs and produce the specialist handoff."

@@ -1,0 +1,618 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 2 VR game design document",
+  "description": "Structural contract. Check link resolution, local ID uniqueness, scoring authority, approval scope, timing arithmetic and accessible feedback during gameplay review.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "client_approval",
+    "sources",
+    "upstream_items",
+    "input_gaps",
+    "modes",
+    "mode_rationale",
+    "pillars",
+    "loops",
+    "mechanics",
+    "onboarding",
+    "progression",
+    "reward_policy",
+    "failure_and_recovery_policy",
+    "feedback",
+    "timing_budget",
+    "timing_paths",
+    "outcomes",
+    "acceptance_criteria",
+    "assessment",
+    "traceability",
+    "validation_and_decisions",
+    "specialist_handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "title",
+        "report_version",
+        "date",
+        "review_status",
+        "baseline_status",
+        "baseline_citations",
+        "business_or_learning_objective",
+        "audience",
+        "hardware_and_input",
+        "operating_context",
+        "duration_envelope"
+      ],
+      "properties": {
+        "project_id": {"type":["string","null"],"minLength":1},
+        "title": {"type":"string","minLength":1},
+        "report_version": {"type":"string","minLength":1},
+        "date": {"type":"string","format":"date"},
+        "review_status": {"enum":["draft","self_reviewed","reviewed"]},
+        "baseline_status": {"enum":["approved","draft","unknown"]},
+        "baseline_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "business_or_learning_objective": {"type":"string","minLength":1},
+        "audience": {"type":"string","minLength":1},
+        "hardware_and_input": {"type":["string","null"],"minLength":1},
+        "operating_context": {"type":["string","null"],"minLength":1},
+        "duration_envelope": {"type":["string","null"],"minLength":1}
+      },
+      "if": {
+        "properties": {"baseline_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"baseline_citations":{"minItems":1}}
+      }
+    },
+    "client_approval": {"$ref":"#/$defs/approval"},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "upstream_items": {"type":"array","items":{"$ref":"#/$defs/upstream_item"}},
+    "input_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+    "modes": {
+      "type": "array",
+      "items": {
+        "enum": ["product_demonstration","guided_training","formal_assessment","observation","other_gameplay"]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "mode_rationale": {"type":"string","minLength":1},
+    "pillars": {"type":"array","items":{"$ref":"#/$defs/pillar"},"minItems":1},
+    "loops": {"type":"array","items":{"$ref":"#/$defs/loop"},"minItems":1},
+    "mechanics": {"type":"array","items":{"$ref":"#/$defs/mechanic"}},
+    "onboarding": {"type":"string","minLength":1},
+    "progression": {"type":"array","items":{"$ref":"#/$defs/progression"},"minItems":1},
+    "reward_policy": {"type":"string","minLength":1},
+    "failure_and_recovery_policy": {"type":"string","minLength":1},
+    "feedback": {"type":"array","items":{"$ref":"#/$defs/feedback"}},
+    "timing_budget": {"type":"array","items":{"$ref":"#/$defs/timing"},"minItems":1},
+    "timing_paths": {"type":"array","items":{"$ref":"#/$defs/timing_path"},"minItems":1},
+    "outcomes": {"type":"array","items":{"$ref":"#/$defs/outcome"},"minItems":1},
+    "acceptance_criteria": {"type":"array","items":{"$ref":"#/$defs/acceptance"},"minItems":1},
+    "assessment": {"anyOf":[{"$ref":"#/$defs/assessment"},{"type":"null"}]},
+    "traceability": {"type":"array","items":{"$ref":"#/$defs/trace"}},
+    "validation_and_decisions": {"type":"array","items":{"$ref":"#/$defs/validation"}},
+    "specialist_handoff": {"type":"string","minLength":1}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","version","original_document_id","url_or_artifact","review_status","coverage"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "original_document_id": {"type":["string","null"],"minLength":1},
+        "url_or_artifact": {"type":["string","null"],"minLength":1},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id","kind","label","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1},
+        "kind": {"enum":["requirement","objective","component","fact","constraint","concept","other"]},
+        "label": {"type":"string","minLength":1},
+        "locator": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state","approver","version","scope","citations"],
+      "properties": {
+        "state": {"enum":["not_provided","pending","approved","rejected"]},
+        "approver": {"type":["string","null"],"minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"state":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {
+          "approver": {"type":"string","minLength":1},
+          "version": {"type":"string","minLength":1},
+          "scope": {"type":"string","minLength":1},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {
+          "approver": {"type":"null"},
+          "version": {"type":"null"},
+          "scope": {"type":"null"},
+          "citations": {"maxItems":0}
+        }
+      }
+    },
+    "pillar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","name","implication","observable_quality","outcome_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PIL)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "implication": {"type":"string","minLength":1},
+        "observable_quality": {"type":"string","minLength":1},
+        "outcome_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:OUT)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "loop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "purpose",
+        "cue",
+        "activity",
+        "response",
+        "repeat_and_exit",
+        "intended_experience",
+        "mechanic_ids",
+        "outcome_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:LOOP)-[0-9]{3,}$"},
+        "kind": {"enum":["primary","secondary","observation"]},
+        "purpose": {"type":"string","minLength":1},
+        "cue": {"type":"string","minLength":1},
+        "activity": {"type":"string","minLength":1},
+        "response": {"type":"string","minLength":1},
+        "repeat_and_exit": {"type":"string","minLength":1},
+        "intended_experience": {"type":"string","minLength":1},
+        "mechanic_ids": {"type":"array","items":{"type":"string","pattern":"^(?:MEC)-[0-9]{3,}$"},"uniqueItems":true},
+        "outcome_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:OUT)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "mechanic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "design_status",
+        "approval_citations",
+        "upstream_requirement_refs",
+        "outcome_ids",
+        "player_objective",
+        "purpose",
+        "player_action",
+        "objects",
+        "component_refs",
+        "preconditions",
+        "challenge",
+        "rules",
+        "valid_completion",
+        "invalid_actions",
+        "hesitation",
+        "failure_and_retry",
+        "feedback_ids",
+        "progression_outcome",
+        "timing_ids",
+        "technical_dependencies",
+        "accessibility",
+        "acceptance_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:MEC)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "design_status": {"enum":["proposed","provisional","approved"]},
+        "approval_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "upstream_requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "outcome_ids": {"type":"array","items":{"type":"string","pattern":"^(?:OUT)-[0-9]{3,}$"},"uniqueItems":true},
+        "player_objective": {"type":"string","minLength":1},
+        "purpose": {"type":"string","minLength":1},
+        "player_action": {"type":"string","minLength":1},
+        "objects": {"type":"array","items":{"type":"string","minLength":1}},
+        "component_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "preconditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "challenge": {"type":"string","minLength":1},
+        "rules": {"type":"array","items":{"type":"string","minLength":1},"minItems":1},
+        "valid_completion": {"type":"string","minLength":1},
+        "invalid_actions": {"type":"array","items":{"type":"string","minLength":1}},
+        "hesitation": {"type":"string","minLength":1},
+        "failure_and_retry": {"type":"string","minLength":1},
+        "feedback_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:FDB)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "progression_outcome": {"type":"string","minLength":1},
+        "timing_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "technical_dependencies": {"type":"array","items":{"type":"string","minLength":1}},
+        "accessibility": {"type":"array","items":{"type":"string","minLength":1}},
+        "acceptance_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {"upstream_requirement_refs":{"minItems":1}}
+        },
+        {
+          "properties": {"outcome_ids":{"minItems":1}}
+        }
+      ],
+      "if": {
+        "properties": {"design_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"approval_citations":{"minItems":1}}
+      }
+    },
+    "progression": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "stage",
+        "purpose",
+        "entry",
+        "completion_and_progression",
+        "help_and_recovery",
+        "mechanic_ids",
+        "loop_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PRG)-[0-9]{3,}$"},
+        "stage": {"type":"string","minLength":1},
+        "purpose": {"type":"string","minLength":1},
+        "entry": {"type":"string","minLength":1},
+        "completion_and_progression": {"type":"string","minLength":1},
+        "help_and_recovery": {"type":"string","minLength":1},
+        "mechanic_ids": {"type":"array","items":{"type":"string","pattern":"^(?:MEC)-[0-9]{3,}$"},"uniqueItems":true},
+        "loop_ids": {"type":"array","items":{"type":"string","pattern":"^(?:LOOP)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "haptic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status","physical_intent","target_and_input","citations"],
+      "properties": {
+        "status": {"enum":["not_used","unverified","verified"]},
+        "physical_intent": {"type":["string","null"],"minLength":1},
+        "target_and_input": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"verified"}}
+      },
+      "then": {
+        "properties": {
+          "physical_intent": {"type":"string","minLength":1},
+          "target_and_input": {"type":"string","minLength":1},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {"physical_intent":{"type":"null"}}
+      }
+    },
+    "feedback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "event",
+        "trigger",
+        "meaning",
+        "visual_intent",
+        "animation_intent",
+        "audio_intent",
+        "haptics",
+        "timing_intent",
+        "accessibility_equivalent"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:FDB)-[0-9]{3,}$"},
+        "event": {
+          "enum": [
+            "discovery",
+            "approach",
+            "selection",
+            "grab",
+            "manipulation",
+            "alignment",
+            "completion",
+            "invalid_action",
+            "progression",
+            "reward",
+            "other"
+          ]
+        },
+        "trigger": {"type":"string","minLength":1},
+        "meaning": {"type":"string","minLength":1},
+        "visual_intent": {"type":["string","null"],"minLength":1},
+        "animation_intent": {"type":["string","null"],"minLength":1},
+        "audio_intent": {"type":["string","null"],"minLength":1},
+        "haptics": {"$ref":"#/$defs/haptic"},
+        "timing_intent": {"type":"string","minLength":1},
+        "accessibility_equivalent": {"type":"string","minLength":1}
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","phase","scope","minimum_seconds","maximum_seconds","basis","conditions","related_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},
+        "phase": {"type":"string","minLength":1},
+        "scope": {"enum":["headset","visit_overhead","turnover","other"]},
+        "minimum_seconds": {"type":["number","null"],"minimum":0},
+        "maximum_seconds": {"type":["number","null"],"minimum":0},
+        "basis": {"enum":["estimate","measured","approved_limit","unknown"]},
+        "conditions": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:MEC|LOOP|PRG)-[0-9]{3,}$"},
+          "uniqueItems": true
+        }
+      },
+      "if": {
+        "properties": {"basis":{"const":"unknown"}}
+      },
+      "then": {
+        "properties": {"minimum_seconds":{"type":"null"},"maximum_seconds":{"type":"null"}}
+      },
+      "else": {
+        "anyOf": [
+          {
+            "properties": {"minimum_seconds":{"type":"number"}}
+          },
+          {
+            "properties": {"maximum_seconds":{"type":"number"}}
+          }
+        ]
+      }
+    },
+    "timing_path": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "envelope",
+        "phase_ids",
+        "minimum_total_seconds",
+        "maximum_total_seconds",
+        "overlap_and_repeat_basis",
+        "cap_fit_and_recovery"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PAT)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "envelope": {"type":"string","minLength":1},
+        "phase_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "minimum_total_seconds": {"type":["number","null"],"minimum":0},
+        "maximum_total_seconds": {"type":["number","null"],"minimum":0},
+        "overlap_and_repeat_basis": {"type":"string","minLength":1},
+        "cap_fit_and_recovery": {"type":"string","minLength":1}
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","kind","statement","upstream_refs","verification"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:OUT)-[0-9]{3,}$"},
+        "kind": {"enum":["business","product","learning","experience"]},
+        "statement": {"type":"string","minLength":1},
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "verification": {"type":"string","minLength":1}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject_id",
+        "setup",
+        "action_or_observation",
+        "expected_result",
+        "status",
+        "evidence_and_limits"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+        "subject_id": {"type":"string","pattern":"^(?:MEC|LOOP|PRG|FDB|TIM|PAT)-[0-9]{3,}$"},
+        "setup": {"type":"string","minLength":1},
+        "action_or_observation": {"type":"string","minLength":1},
+        "expected_result": {"type":"string","minLength":1},
+        "status": {"enum":["defined","pending"]},
+        "evidence_and_limits": {"type":"string","minLength":1}
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "question_or_dependency",
+        "related_ids",
+        "owner",
+        "status",
+        "closure_evidence",
+        "citations"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:VAL)-[0-9]{3,}$"},
+        "kind": {"enum":["poc","review","decision","assumption"]},
+        "question_or_dependency": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PIL|LOOP|MEC|PRG|FDB|TIM|PAT|OUT|AC)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "owner": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["open","blocked","resolved"]},
+        "closure_evidence": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"resolved"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["upstream_refs","design_record_ids","response","coverage","verification_or_reason"],
+      "properties": {
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true,"minItems":1},
+        "design_record_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PIL|LOOP|MEC|PRG|FDB|TIM|PAT|OUT|AC|VAL)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "response": {"type":"string","minLength":1},
+        "coverage": {"enum":["addressed_in_design","conditional","conflicting","open","out_of_scope"]},
+        "verification_or_reason": {"type":"string","minLength":1}
+      }
+    },
+    "scoring": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dimension","observable_evidence","approved_rule","citations","missing_or_pending"],
+      "properties": {
+        "dimension": {"type":"string","minLength":1},
+        "observable_evidence": {"type":"string","minLength":1},
+        "approved_rule": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "missing_or_pending": {"type":["string","null"],"minLength":1}
+      },
+      "if": {
+        "properties": {"approved_rule":{"type":"string"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      },
+      "else": {
+        "properties": {"missing_or_pending":{"type":"string","minLength":1}}
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "scoring_dimensions",
+        "allowed_assistance",
+        "feedback_disclosure",
+        "invalid_behavior",
+        "technical_invalid_run_policy",
+        "attempts_and_retries",
+        "pass_logic",
+        "unresolved"
+      ],
+      "properties": {
+        "status": {"enum":["provisional","rubric_documented"]},
+        "scoring_dimensions": {"type":"array","items":{"$ref":"#/$defs/scoring"}},
+        "allowed_assistance": {"type":"string","minLength":1},
+        "feedback_disclosure": {"type":"string","minLength":1},
+        "invalid_behavior": {"type":"string","minLength":1},
+        "technical_invalid_run_policy": {"type":"string","minLength":1},
+        "attempts_and_retries": {"type":"string","minLength":1},
+        "pass_logic": {"type":["string","null"],"minLength":1},
+        "unresolved": {"type":"array","items":{"type":"string","minLength":1}}
+      },
+      "if": {
+        "properties": {"status":{"const":"rubric_documented"}}
+      },
+      "then": {
+        "properties": {
+          "pass_logic": {"type":"string","minLength":1},
+          "scoring_dimensions": {"minItems":1,"items":{"properties":{"approved_rule":{"type":"string","minLength":1}}}}
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {"modes":{"contains":{"const":"formal_assessment"}}}
+  },
+  "then": {
+    "properties": {"assessment":{"$ref":"#/$defs/assessment"}}
+  },
+  "else": {
+    "properties": {"assessment":{"type":"null"}}
+  }
+}

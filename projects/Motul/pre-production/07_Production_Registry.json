@@ -1,0 +1,3117 @@
+{
+  "metadata": {
+    "project_id": "MOTUL-VR-001",
+    "project_id_status": "working ID assigned for traceability",
+    "project_name": "Motul 8000 Perfomax 0W-20 VR Experience",
+    "document_version": "0.1",
+    "date": "2026-12-09",
+    "stage": 1,
+    "review_status": "internal_reviewed_pending_owner_approval",
+    "stage_2_status": "awaiting_explicit_human_approval",
+    "client_approval": null,
+    "source_versions": [
+      {
+        "source_id": "SRC-001",
+        "version": "Intake received 2026-12-09; no formal revision"
+      },
+      {
+        "source_id": "SRC-002",
+        "version": "Undated"
+      },
+      {
+        "source_id": "SRC-003",
+        "version": "Draft, 2 Dec 2026"
+      },
+      {
+        "source_id": "SRC-004",
+        "version": "Review draft, 2 Dec 2026"
+      },
+      {
+        "source_id": "SRC-005",
+        "version": "Review draft, 2 Dec 2026"
+      },
+      {
+        "source_id": "SRC-006",
+        "version": "FileVersion 3; association 5.3"
+      },
+      {
+        "source_id": "SRC-007",
+        "version": "Session 8 Dec 2026"
+      },
+      {
+        "source_id": "SRC-008",
+        "version": "5.8.4 CL 58902052 and 5.3.2 CL 29314046"
+      },
+      {
+        "source_id": "SRC-009",
+        "version": "Snapshot 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-010",
+        "version": "2 and 8 Dec 2026 file timestamps; formal versions unknown"
+      },
+      {
+        "source_id": "SRC-011",
+        "version": "Live listing; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-012",
+        "version": "Artwork revision unstated; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-013",
+        "version": "Unknown"
+      },
+      {
+        "source_id": "SRC-014",
+        "version": "Published model brochure; revision shown by URL path; p. 25"
+      },
+      {
+        "source_id": "SRC-015",
+        "version": "1989, SAE 890033"
+      },
+      {
+        "source_id": "SRC-016",
+        "version": "Journal abstract; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-017",
+        "version": "Apr 1989, 2320-D-122-302"
+      },
+      {
+        "source_id": "SRC-018",
+        "version": "Guide PDF, 2020"
+      },
+      {
+        "source_id": "SRC-019",
+        "version": "20 Oct 2026"
+      },
+      {
+        "source_id": "SRC-020",
+        "version": "23 Sep 2026"
+      },
+      {
+        "source_id": "SRC-021",
+        "version": "Living documentation; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-022",
+        "version": "Living documentation; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-023",
+        "version": "5.8 edition visible in indexed result"
+      },
+      {
+        "source_id": "SRC-024",
+        "version": "5.9 live edition; comparative, exact 5.8 deep link inaccessible"
+      },
+      {
+        "source_id": "SRC-025",
+        "version": "VRC living page; profiler guide 17 Apr 2026"
+      },
+      {
+        "source_id": "SRC-026",
+        "version": "17 Apr 2026"
+      },
+      {
+        "source_id": "SRC-027",
+        "version": "Update 1.29 context"
+      },
+      {
+        "source_id": "SRC-028",
+        "version": "22 May 2019"
+      },
+      {
+        "source_id": "SRC-029",
+        "version": "v1 assembled image; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-030",
+        "version": "Living product page"
+      },
+      {
+        "source_id": "SRC-031",
+        "version": "9 Sep 2025"
+      },
+      {
+        "source_id": "SRC-032",
+        "version": "Support article; accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-033",
+        "version": "1.97.0 (5.3.0 manifest); 1.207.0 (5.8.0 manifest)"
+      },
+      {
+        "source_id": "SRC-034",
+        "version": "Unknown"
+      },
+      {
+        "source_id": "SRC-035",
+        "version": "Accessed 9 Dec 2026"
+      },
+      {
+        "source_id": "SRC-036",
+        "version": "Current page; version-history 5.8 row"
+      },
+      {
+        "source_id": "SRC-037",
+        "version": "Page update 30 Oct 2025"
+      },
+      {
+        "source_id": "SRC-038",
+        "version": "2021 IAA concept"
+      }
+    ]
+  },
+  "stage_status": {
+    "input_audit": "complete_with_gaps",
+    "stage_1": "conditional_go_to_concept_after_human_approval",
+    "stage_2": "not_started",
+    "stage_3": "not_started",
+    "stage_4": "out_of_scope"
+  },
+  "skill_execution": [
+    {
+      "skill": "vr-business-analyst",
+      "stage": 1,
+      "available": true,
+      "execution_status": "executed_sequentially",
+      "output": "Step 1.1 requirements and acceptance"
+    },
+    {
+      "skill": "industrial-domain-researcher",
+      "stage": 1,
+      "available": true,
+      "execution_status": "executed_sequentially",
+      "output": "Step 1.2 domain research and component register"
+    },
+    {
+      "skill": "vr-technical-researcher",
+      "stage": 1,
+      "available": true,
+      "execution_status": "executed_sequentially",
+      "output": "Step 1.3 technology research"
+    },
+    {
+      "skill": "vr-market-experience-researcher",
+      "stage": 1,
+      "available": true,
+      "execution_status": "executed_sequentially",
+      "output": "Step 1.4 benchmark register"
+    },
+    {
+      "skill": "vr-feasibility-analyst",
+      "stage": 1,
+      "available": true,
+      "execution_status": "executed_sequentially",
+      "output": "Step 1.5 feasibility, risk and validation"
+    },
+    {
+      "skill": "vr-creative-director",
+      "stage": 2,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-game-designer",
+      "stage": 2,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-experience-designer",
+      "stage": 2,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-interaction-designer",
+      "stage": 2,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-narrative-designer",
+      "stage": 3,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-screenplay-writer",
+      "stage": 3,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-cinematic-director",
+      "stage": 3,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    },
+    {
+      "skill": "vr-storyboard-spatial-artist",
+      "stage": 3,
+      "available": true,
+      "execution_status": "deferred_at_approval_gate",
+      "output": "Pending stage approval"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-001",
+      "title": "Owner configuration and execution brief",
+      "authority": "Owner",
+      "version": "Intake received 2026-12-09; no formal revision",
+      "review_status": "reviewed",
+      "coverage": "Attachment 066c5118-bc98-44d4-be9c-a5ca12091e4d; §§1–4, Step 0, Stage 1 and downstream constraints",
+      "reference": ""
+    },
+    {
+      "id": "SRC-002",
+      "title": "Brief Concept Note",
+      "authority": "Project source",
+      "version": "Undated",
+      "review_status": "reviewed",
+      "coverage": "Overview; Story at a glance; Experience and interaction",
+      "reference": "requirements/Motul 8000 Perfomax 0W-20 VR Experience - Brief Concept Note.md"
+    },
+    {
+      "id": "SRC-003",
+      "title": "Production script PDF",
+      "authority": "Project source",
+      "version": "Draft, 2 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "pp. 1–7; rendered and text-reviewed",
+      "reference": "script/Motul_8000_Perfomax_0W-20_VR_Experience_Script.pdf"
+    },
+    {
+      "id": "SRC-004",
+      "title": "Narration PDF",
+      "authority": "Project source",
+      "version": "Review draft, 2 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "pp. 1–4; rendered; cue IDs and recording hold",
+      "reference": "narration/Motul_8000_Perfomax_0W-20_VR_Experience_Narration.pdf"
+    },
+    {
+      "id": "SRC-005",
+      "title": "Spatial storyboard PDF",
+      "authority": "Project source",
+      "version": "Review draft, 2 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "pp. 1–7; rendered; legacy visuals and chair-based reach",
+      "reference": "storyboard/Motul_8000_Perfomax_0W-20_VR_Experience_Storyboard.pdf"
+    },
+    {
+      "id": "SRC-006",
+      "title": "Motul project descriptor",
+      "authority": "Local project",
+      "version": "FileVersion 3; association 5.3",
+      "review_status": "reviewed",
+      "coverage": "Motul.uproject, EngineAssociation / Plugins / TargetPlatforms",
+      "reference": "C:/Users/Nithish/Documents/Unreal Projects/Motul/Motul.uproject"
+    },
+    {
+      "id": "SRC-007",
+      "title": "Motul project editor log",
+      "authority": "Local project",
+      "version": "Session 8 Dec 2026",
+      "review_status": "partial",
+      "coverage": "Motul.log lines 157, 233, 443–445, 1080; selected entries only",
+      "reference": "C:/Users/Nithish/Documents/Unreal Projects/Motul/Saved/Logs/Motul.log"
+    },
+    {
+      "id": "SRC-008",
+      "title": "Unreal installed build descriptors",
+      "authority": "Epic Games, local",
+      "version": "5.8.4 CL 58902052 and 5.3.2 CL 29314046",
+      "review_status": "reviewed",
+      "coverage": "UE_5.8 and UE_5.3 Engine/Build/Build.version",
+      "reference": "C:/Program Files/Epic Games/UE_5.8/Engine/Build/Build.version"
+    },
+    {
+      "id": "SRC-009",
+      "title": "Motul local config and file inventory",
+      "authority": "Local project",
+      "version": "Snapshot 9 Dec 2026",
+      "review_status": "partial",
+      "coverage": "DefaultEngine.ini lines 24–27, 76–77, 119–120, 142, 194, 216, 227–234, 393–395; Content/Motul filenames only; MotulVRFade.uplugin",
+      "reference": "C:/Users/Nithish/Documents/Unreal Projects/Motul/Config/DefaultEngine.ini"
+    },
+    {
+      "id": "SRC-010",
+      "title": "Existing narration/state data exports",
+      "authority": "Local project",
+      "version": "2 and 8 Dec 2026 file timestamps; formal versions unknown",
+      "review_status": "reviewed",
+      "coverage": "Content/Motul/motul_vr_experience.json Steps and DT_MotulVRExperience.json array; bindings unverified",
+      "reference": "C:/Users/Nithish/Documents/Unreal Projects/Motul/Content/Motul"
+    },
+    {
+      "id": "SRC-011",
+      "title": "India catalogue SKU 115304",
+      "authority": "Motul India",
+      "version": "Live listing; accessed 9 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "Heading, SKU, Quantity, expanded Description and technical sheet link",
+      "reference": "https://www.motul.com/en-IN/products/16930"
+    },
+    {
+      "id": "SRC-012",
+      "title": "India SKU 115304 front-pack image",
+      "authority": "Motul India PIM",
+      "version": "Artwork revision unstated; accessed 9 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "Rendered raw front-pack image; displayed spelling, grade and visible label markings",
+      "reference": "https://azupim01.motul.com/media/motulData/IM/bigweb/8000-Perfomax-0W20-Pack_png.png"
+    },
+    {
+      "id": "SRC-013",
+      "title": "SKU-specific TDS and approved campaign claims",
+      "authority": "Motul / client review",
+      "version": "Unknown",
+      "review_status": "unavailable",
+      "coverage": "Public technical sheet link points to a base folder; no valid SKU-specific PDF or approved campaign paratext supplied",
+      "reference": "https://azupim01.motul.com/media/motulData/DO/base/"
+    },
+    {
+      "id": "SRC-014",
+      "title": "G-Class China-market brochure",
+      "authority": "Mercedes-Benz China",
+      "version": "Published model brochure; revision shown by URL path; p. 25",
+      "review_status": "reviewed",
+      "coverage": "p. 25 vehicle parameters, cylinder arrangement and displacement; variant example only",
+      "reference": "https://www.mercedes-benz.com.cn/content/dam/mb-vehicles-data-cn/2023brochure/aug/Mercedes-Benz-G-Class.pdf#page=25"
+    },
+    {
+      "id": "SRC-015",
+      "title": "Engine Lubrication in Cold Start-Up",
+      "authority": "SAE International / Kytö",
+      "version": "1989, SAE 890033",
+      "review_status": "partial",
+      "coverage": "Abstract, two gasoline four-cylinder test engines, oil-pressure buildup and pumpability; study context",
+      "reference": "https://saemobilus.sae.org/papers/engine-lubrication-cold-start-890033"
+    },
+    {
+      "id": "SRC-016",
+      "title": "Transient lubrication of piston compression ring during cold start-up of SI engine",
+      "authority": "Academic journal via Oxford University Press; title/abstract used",
+      "version": "Journal abstract; accessed 9 Dec 2026",
+      "review_status": "partial",
+      "coverage": "Abstract, first ring model and study-specific cold-start behavior",
+      "reference": "https://academic.oup.com/ijpem-gt/article-abstract/3/1/81/8749664"
+    },
+    {
+      "id": "SRC-017",
+      "title": "Engine Oil Circulation (example wet-sump circuit)",
+      "authority": "UK MoD, Army Equipment Support Publication",
+      "version": "Apr 1989, 2320-D-122-302",
+      "review_status": "partial",
+      "coverage": "Chap. 1-1 p. 12, Fig. 9, generic teaching analogue only",
+      "reference": "https://assets.publishing.service.gov.uk/media/5cb7086240f0b649ddc1462d/00722a.pdf#page=26"
+    },
+    {
+      "id": "SRC-018",
+      "title": "API Motor Oil Guide",
+      "authority": "American Petroleum Institute",
+      "version": "Guide PDF, 2020",
+      "review_status": "partial",
+      "coverage": "p. 4, manufacturer and owner's manual guidance; p. 6 viscosity grades",
+      "reference": "https://www.api.org/-/media/files/certification/engine-oil-diesel/publications/motor%20oil%20guide%201020.pdf"
+    },
+    {
+      "id": "SRC-019",
+      "title": "Unreal 5.8.4 release announcement",
+      "authority": "Epic Games",
+      "version": "20 Oct 2026",
+      "review_status": "reviewed",
+      "coverage": "Release post, engine patch identification",
+      "reference": "https://forums.unrealengine.com/t/5-8-4-hotfix-released/2842775"
+    },
+    {
+      "id": "SRC-020",
+      "title": "UE 5 Integration SDK 207.0",
+      "authority": "Meta",
+      "version": "23 Sep 2026",
+      "review_status": "reviewed",
+      "coverage": "UE Requirements, added UE 5.8 support, Known Issues; base requirement 5.8.0",
+      "reference": "https://developers.meta.com/vr/downloads/package/unreal-engine-5-integration/207.0/?view=full_width"
+    },
+    {
+      "id": "SRC-021",
+      "title": "Setup Hand Tracking in Unreal Engine",
+      "authority": "Meta",
+      "version": "Living documentation; accessed 9 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "Hands Only / permissions / Core SDK versus Interaction SDK",
+      "reference": "https://developers.meta.com/vr/documentation/unreal/unreal-hand-tracking/"
+    },
+    {
+      "id": "SRC-022",
+      "title": "Poke interactions and sample scenes",
+      "authority": "Meta",
+      "version": "Living documentation; accessed 9 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "Near-field poke workflow; separate sample reference listed under TR-005",
+      "reference": "https://developers.meta.com/vr/documentation/unreal/unreal-isdk-poke-interactions/"
+    },
+    {
+      "id": "SRC-023",
+      "title": "Performance Guidelines for Mobile Devices",
+      "authority": "Epic Games",
+      "version": "5.8 edition visible in indexed result",
+      "review_status": "reviewed",
+      "coverage": "Performance tiers, LDR, material and static lighting considerations",
+      "reference": "https://dev.epicgames.com/documentation/unreal-engine/performance-guidelines-for-mobile-devices-in-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "SRC-024",
+      "title": "Rendering Features Reference",
+      "authority": "Epic Games",
+      "version": "5.9 live edition; comparative, exact 5.8 deep link inaccessible",
+      "review_status": "partial",
+      "coverage": "Supported Rendering Features, Mobile Forward with HDR Disabled (Head-mounted Mobile XR)",
+      "reference": "https://dev.epicgames.com/documentation/unreal-engine/rendering-features-reference"
+    },
+    {
+      "id": "SRC-025",
+      "title": "Quest Performance.1 and profiling guide",
+      "authority": "Meta",
+      "version": "VRC living page; profiler guide 17 Apr 2026",
+      "review_status": "reviewed",
+      "coverage": "VRC refresh versus rendering-rate requirements and test steps",
+      "reference": "https://developers.meta.com/vr/resources/vrc-quest-performance-1/"
+    },
+    {
+      "id": "SRC-026",
+      "title": "OVR Metrics Tool best practices",
+      "authority": "Meta",
+      "version": "17 Apr 2026",
+      "review_status": "reviewed",
+      "coverage": "Basic overlay, App T and profiling interpretation",
+      "reference": "https://developers.meta.com/vr/documentation/unreal/ts-ovr-best-practices/"
+    },
+    {
+      "id": "SRC-027",
+      "title": "Gran Turismo 7 PS VR2",
+      "authority": "Polyphony Digital / Sony",
+      "version": "Update 1.29 context",
+      "review_status": "reviewed",
+      "coverage": "VR Showroom feature, publisher screenshot 1 separately viewed",
+      "reference": "https://www.playstation.com/en-us/games/gran-turismo-7/ps-vr2/"
+    },
+    {
+      "id": "SRC-028",
+      "title": "Porsche AR Visualizer",
+      "authority": "Porsche AG",
+      "version": "22 May 2019",
+      "review_status": "reviewed",
+      "coverage": "Hero still viewed; Highlight function and configuration described by publisher",
+      "reference": "https://newsroom.porsche.com/en_AU/2019/digital/porsche-augmented-reality-visualizer-app-car-configuration-17619.html"
+    },
+    {
+      "id": "SRC-029",
+      "title": "Four-stroke petrol engine study",
+      "authority": "Cutaway Labs",
+      "version": "v1 assembled image; accessed 9 Dec 2026",
+      "review_status": "reviewed",
+      "coverage": "Watch and Explore sections, rendered assembled still; interactive widget unavailable in research fetch",
+      "reference": "https://cutawaylabs.org/things/four-stroke-petrol-engine"
+    },
+    {
+      "id": "SRC-030",
+      "title": "First Hand",
+      "authority": "Meta",
+      "version": "Living product page",
+      "review_status": "partial",
+      "coverage": "About, Meta examples and Unity sample banner inspected; no firsthand interaction test",
+      "reference": "https://www.meta.com/experiences/first-hand/5030224183773255/"
+    },
+    {
+      "id": "SRC-031",
+      "title": "BMW Quest 3 training case",
+      "authority": "BMW North America / Meta",
+      "version": "9 Sep 2025",
+      "review_status": "partial",
+      "coverage": "Publisher case study only; transfer learning structure, not outcomes or throughput",
+      "reference": "https://www.meta.com/blog/bmw-impossible-battery-vr-mixed-reality-training-automotive/"
+    },
+    {
+      "id": "SRC-032",
+      "title": "FM7 Homespaces and Forzavista",
+      "authority": "Turn 10 Studios / Forza Support",
+      "version": "Support article; accessed 9 Dec 2026",
+      "review_status": "partial",
+      "coverage": "Homespaces and car inspection/control workflow; same platform class not assumed",
+      "reference": "https://support.forza.net/hc/en-us/articles/360005362074-FM7-Homespaces-and-Forzavista"
+    },
+    {
+      "id": "SRC-033",
+      "title": "Local Meta XR plugin descriptors",
+      "authority": "Meta, local installation",
+      "version": "1.97.0 (5.3.0 manifest); 1.207.0 (5.8.0 manifest)",
+      "review_status": "reviewed",
+      "coverage": "Engine Plugins/Marketplace/MetaXR/OculusXR.uplugin in both installs, version and Android scope",
+      "reference": "C:/Program Files/Epic Games/UE_5.8/Engine/Plugins/Marketplace/MetaXR/OculusXR.uplugin"
+    },
+    {
+      "id": "SRC-034",
+      "title": "Exact client pack, product claims, trims, engineering drawings and venue plan",
+      "authority": "Motul / vendor / promoter",
+      "version": "Unknown",
+      "review_status": "unavailable",
+      "coverage": "Standalone approved brand kit, masters, variant proof, and room-light measurements not independently verified",
+      "reference": ""
+    },
+    {
+      "id": "SRC-035",
+      "title": "Basic four-stroke valve timing animation",
+      "authority": "Educational Animation",
+      "version": "Accessed 9 Dec 2026",
+      "review_status": "partial",
+      "coverage": "Generic animation page, valve timing diagram; alternate conceptual reference",
+      "reference": "https://www.educational-animation.org/en/four-stroke-engine-valve-timing/"
+    },
+    {
+      "id": "SRC-036",
+      "title": "Android Development Requirements",
+      "authority": "Epic Games",
+      "version": "Current page; version-history 5.8 row",
+      "review_status": "partial",
+      "coverage": "Version-history row; direct 5.8 route unavailable during review",
+      "reference": "https://dev.epicgames.com/documentation/unreal-engine/android-development-requirements-for-unreal-engine"
+    },
+    {
+      "id": "SRC-037",
+      "title": "Shell Helix Ultra product campaign",
+      "authority": "Shell Global",
+      "version": "Page update 30 Oct 2025",
+      "review_status": "partial",
+      "coverage": "Publisher video transcript, garage and animated pour sequence; benefit footnotes. No footage playback.",
+      "reference": "https://www.shell.com/motorist/oils-lubricants/helix-for-cars/benefits.html"
+    },
+    {
+      "id": "SRC-038",
+      "title": "IAA Mobility branded exhibition",
+      "authority": "Mercedes-Benz Media",
+      "version": "2021 IAA concept",
+      "review_status": "partial",
+      "coverage": "Press report, Open Space / Odeonsplatz and driveline exhibits; no installation visit.",
+      "reference": "https://media.mercedes-benz.com/en/article/19b3dabd-6fa7-4b2e-9dd4-7b876ddd18fc"
+    }
+  ],
+  "upstream_identifiers": [
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "01",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "02",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "03",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "03A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "04",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "05",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "06",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "06A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "07",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "08",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "08A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-002",
+      "upstream_id": "09",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "01",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "02",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "03",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "03A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "04",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "05",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "06",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "06A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "07",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "08",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "08A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-003",
+      "upstream_id": "09",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "01",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "02",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "03",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "03A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "04",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "05",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "06",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "06A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "07",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "08",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "08A",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-005",
+      "upstream_id": "09",
+      "kind": "legacy_frame",
+      "status": "reference_only"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-01",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-02a",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-02b",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-03",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-03A",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-04a",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-04b",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-05",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-06",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-06Aa",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-06Ab",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-07",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-08a",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-08b",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-08A",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-004",
+      "upstream_id": "VO-09",
+      "kind": "legacy_voice_cue",
+      "status": "review_draft"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "welcome",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "first_ignition",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "first_ignition_issue",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "open_hood",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "engine_overview",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "inspect_camshaft",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "inspect_piston",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "pour_motul_oil",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "oil_result",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "return_driver_seat",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "restart_engine",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "final_benefit",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "motul_vr_experience.json",
+      "upstream_id": "thank_you",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "welcome",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "first_ignition",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "first_ignition_issue",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "open_hood",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "engine_overview",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "inspect_camshaft",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "inspect_piston",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "pour_motul_oil",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "oil_result",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "return_driver_seat",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "restart_engine",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "final_benefit",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_member": "DT_MotulVRExperience.json",
+      "upstream_id": "thank_you",
+      "kind": "legacy_state_key",
+      "status": "draft_export_runtime_binding_unconfirmed"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "OBJ-001",
+      "outcome": "Visitors understand lubrication and the eligible-vehicle warm-up message without inferring repair or fitment.",
+      "measure": "Unprompted recall and misconception count in a short voluntary post-exit check.",
+      "baseline": null,
+      "target": null,
+      "measurement_window": "Representative pilot and sample booth sessions",
+      "owner": "PO / Tester",
+      "status": "proposed_measure"
+    },
+    {
+      "id": "OBJ-002",
+      "outcome": "First-time visitors complete the key hands-only learning path.",
+      "measure": "Completion and first-touch success by target, tracking-loss recoveries and intervention count.",
+      "baseline": null,
+      "target": null,
+      "measurement_window": "Standalone Quest 3 pilot under representative booth lighting",
+      "owner": "UI/UX / Tester",
+      "status": "proposed_measure"
+    },
+    {
+      "id": "OBJ-003",
+      "outcome": "Staff can run repeatable sessions in an offline booth.",
+      "measure": "Active session and total turnover medians and spread; clean re-entry frequency.",
+      "baseline": null,
+      "target": null,
+      "measurement_window": "Repeated dry run, including interruption and reset",
+      "owner": "Promoter lead / Tester",
+      "status": "proposed_measure"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "BR-001",
+      "category": "Business",
+      "statement": "Explain why engine lubrication matters and support Motul’s warm-up protection story for first-time booth visitors.",
+      "source_locator": "SRC-001 §1 and §3",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Stakeholder review and post-session pilot",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-003"
+      ],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-001",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-001",
+      "category": "Functional",
+      "statement": "Operate through tracked hands only on the standalone headset.",
+      "source_locator": "SRC-001 §1",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Physical device test",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-002",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-002",
+      "category": "Functional",
+      "statement": "Open the hood with a touch button.",
+      "source_locator": "SRC-001 §1; SRC-010 open_hood conflict",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Functional device test",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-001"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-003",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-003",
+      "category": "Functional",
+      "statement": "Inspect camshaft before piston; present one intended active touch target at a time during ordered actions.",
+      "source_locator": "SRC-001 §1 and §2.4; SRC-002 Experience",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Functional device test",
+      "feasibility": "Conditional",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-004",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-004",
+      "category": "Functional",
+      "statement": "Touch the Motul container to start one automatic symbolic pour.",
+      "source_locator": "SRC-001 §1",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Functional and content test",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-003"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-005",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-005",
+      "category": "Functional",
+      "statement": "Provide in-headset promoter assistance.",
+      "source_locator": "SRC-001 §1 and §2.3; SRC-002 Recovery",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Operational device test",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-006"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-006",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-006",
+      "category": "Functional",
+      "statement": "Fully reset after exit.",
+      "source_locator": "SRC-001 §1; SRC-003 p. 7",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Successive device sessions",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-007",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-007",
+      "category": "Functional",
+      "statement": "Issue one contextual inactivity hint at around 15–20 seconds of eligible inactivity unless an approved replacement exists.",
+      "source_locator": "SRC-001 §2.3; SRC-004 p. 4 (18 s reference)",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "State and time test",
+      "feasibility": "Conditional",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-008",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-008",
+      "category": "Functional",
+      "statement": "Recover from hand-tracking loss without committing input.",
+      "source_locator": "SRC-002 Recovery; SRC-003 p. 1; SRC-001 Stage 2 §2.4",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Physical device test",
+      "feasibility": "PoC",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-009",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-009",
+      "category": "Functional",
+      "statement": "Exclude quiz, scoring and competitive assessment.",
+      "source_locator": "SRC-001 §1 and §2.2",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Path inspection",
+      "feasibility": "Feasible",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-010",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "FR-010",
+      "category": "Functional",
+      "statement": "Provide visible and short audible touch confirmation without physical controller vibration.",
+      "source_locator": "SRC-001 §2.4; SRC-002 Touch feedback",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Device and accessibility review",
+      "feasibility": "Conditional",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-011",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "NFR-001",
+      "category": "Performance",
+      "statement": "Target 72 actual application FPS on Quest 3 standalone.",
+      "source_locator": "SRC-001 §1 and §1.5",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Physical Quest profiling",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-012",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "NFR-002",
+      "category": "Deployment",
+      "statement": "Run completely offline for the entire booth session and reset.",
+      "source_locator": "SRC-001 §1",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Offline cold launch and repeated sessions",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-013",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "NFR-003",
+      "category": "Comfort",
+      "statement": "Support standing throughout with stable natural head tracking and no mandatory walking.",
+      "source_locator": "SRC-001 §1 and §2.3; SRC-002 Comfort overridden as to seated posture",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Representative standing device trial",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-001"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-014",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "NFR-004",
+      "category": "Visual",
+      "statement": "Deliver premium automotive garage, cockpit, engine and branded product presentation within mobile limits.",
+      "source_locator": "SRC-001 §1 and §3",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Visual review of representative device build",
+      "feasibility": "PoC",
+      "decision_links": [
+        "DEC-007"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-015",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "CNT-001",
+      "category": "Content",
+      "statement": "Present a Mercedes-Benz G-Class and a separately illustrative four-cylinder engine unless the pairing is verified.",
+      "source_locator": "SRC-001 §1 and Step 0; SRC-014 p. 25",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Asset and copy review",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-004"
+      ],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-016",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "CNT-002",
+      "category": "Content",
+      "statement": "Use Motul 8000 Perfomax 0W-20 as brief identity until final market name and package are signed off.",
+      "source_locator": "SRC-001 §1; SRC-004 p. 4; SRC-011 heading; SRC-012 pack",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Pack and voice naming review",
+      "feasibility": "Unknown",
+      "decision_links": [
+        "DEC-003"
+      ],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-017",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "CNT-003",
+      "category": "Content",
+      "statement": "Use concise English VO only for spoken guidance and visibly support the narration with matching subtitles.",
+      "source_locator": "SRC-001 §1 and Stage 3 §3.2; SRC-002 Experience",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Content inspection and device playback",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-003"
+      ],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-018",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "CNT-004",
+      "category": "Content",
+      "statement": "Separate generic engineering, symbolic oil effects and validated product claims. Preserve vehicle-manufacturer viscosity and specification guidance.",
+      "source_locator": "SRC-001 §§1.2,3.2; SRC-003 p.7; SRC-018 pp.4,6",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "SME/brand check and visitor pilot",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-003",
+        "DEC-004"
+      ],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-019",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "CNT-005",
+      "category": "Content",
+      "statement": "Do not require a mascot or animated narrator.",
+      "source_locator": "SRC-001 §1 and §3.1",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Scope and media inventory",
+      "feasibility": "Feasible",
+      "decision_links": [],
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_id": "AC-020",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "HWD-001",
+      "category": "Hardware",
+      "statement": "Target Meta Quest 3 standalone.",
+      "source_locator": "SRC-001 §1",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Build identification and device test",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_id": "AC-021",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "HWD-002",
+      "category": "Software",
+      "statement": "Target installed Unreal Engine 5.8.4 while reusing the existing project where practical.",
+      "source_locator": "SRC-001 §1; SRC-006 association; SRC-008 build file; SRC-033",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Configuration review and validated package",
+      "feasibility": "High risk",
+      "decision_links": [
+        "DEC-002"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-022",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "OPS-001",
+      "category": "Operations",
+      "statement": "Fit a staffed BTL session with flexible active duration, reporting visitor time separately from turnover.",
+      "source_locator": "SRC-001 §1 and §2.3; SRC-002 Overview",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "Representative booth pilot",
+      "feasibility": "Conditional",
+      "decision_links": [
+        "DEC-006"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-023",
+      "acceptance_status": "planned_unrun"
+    },
+    {
+      "id": "OPS-002",
+      "category": "Delivery",
+      "statement": "Plan two weeks with one Developer, UI/UX designer, 3D designer, Tester and Product Owner; reuse suitable assets.",
+      "source_locator": "SRC-001 §1/§3",
+      "confirmation": "confirmed",
+      "moscow": "Must",
+      "priority": "P0",
+      "verification": "PO scope and dependency review",
+      "feasibility": "High risk",
+      "decision_links": [
+        "DEC-002",
+        "DEC-003",
+        "DEC-007"
+      ],
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_id": "AC-024",
+      "acceptance_status": "planned_unrun"
+    }
+  ],
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "BR-001"
+      ],
+      "method": "Stakeholder review and post-session pilot",
+      "pass_condition": "Visitor can describe lubrication of moving contact surfaces in their own words; any branded benefit line is approved before publication.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "method": "Physical device test",
+      "pass_condition": "A visitor completes the full path with controllers unused.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-003",
+      "requirement_ids": [
+        "FR-002"
+      ],
+      "method": "Functional device test",
+      "pass_condition": "Eligible touch triggers one hood opening; an off-target contact or repeated overlap does not repeat it.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-004",
+      "requirement_ids": [
+        "FR-003"
+      ],
+      "method": "Functional device test",
+      "pass_condition": "An early piston touch has no effect; completed camshaft inspection makes the piston interaction available once.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-005",
+      "requirement_ids": [
+        "FR-004"
+      ],
+      "method": "Functional and content test",
+      "pass_condition": "One eligible touch starts the sequence; no grab or tilt required; repeat cannot replay; visitor sees it is illustrative.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-006",
+      "requirement_ids": [
+        "FR-005"
+      ],
+      "method": "Operational device test",
+      "pass_condition": "Authorized promoter can recover or exit the pending step locally; visitor’s normal touches cannot enter promoter mode.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-007",
+      "requirement_ids": [
+        "FR-006"
+      ],
+      "method": "Successive device sessions",
+      "pass_condition": "A second session starts at home with original hood, components, visuals, input gates and audio/subtitles; prior timers/events cannot fire.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-008",
+      "requirement_ids": [
+        "FR-007"
+      ],
+      "method": "State and time test",
+      "pass_condition": "One eligible hint per pending target; no auto-selection; cancel stale guidance after valid input, exit or state change.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-009",
+      "requirement_ids": [
+        "FR-008"
+      ],
+      "method": "Physical device test",
+      "pass_condition": "Suspend target and eligible inactivity clock on loss; restore the pending target only on reacquisition; retain prior completed work.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-010",
+      "requirement_ids": [
+        "FR-009"
+      ],
+      "method": "Path inspection",
+      "pass_condition": "No assessment gate, score or competition anywhere in the runtime flow.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-011",
+      "requirement_ids": [
+        "FR-010"
+      ],
+      "method": "Device and accessibility review",
+      "pass_condition": "Single accepted touch produces visible response plus restrained audio; feedback does not rely solely on hue or hearing.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-012",
+      "requirement_ids": [
+        "NFR-001"
+      ],
+      "method": "Physical Quest profiling",
+      "pass_condition": "Capture app FPS, frame-time/CPU/GPU, dropped frames, thermal behavior and conditions; evaluate against 72 FPS with QA-agreed transient handling.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-013",
+      "requirement_ids": [
+        "NFR-002"
+      ],
+      "method": "Offline cold launch and repeated sessions",
+      "pass_condition": "With Wi-Fi off and no PC tether, launch the pre-provisioned build and complete content, audio, help and reset; document install/provisioning separately.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-014",
+      "requirement_ids": [
+        "NFR-003"
+      ],
+      "method": "Representative standing device trial",
+      "pass_condition": "Shorter and taller visitors can reach all required controls without stepping, neck strain or forced yaw, shake or abrupt acceleration; validate both hands.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-015",
+      "requirement_ids": [
+        "NFR-004"
+      ],
+      "method": "Visual review of representative device build",
+      "pass_condition": "Car, cockpit presentation, contact surfaces and pack are legible, staged consistently and reviewed on device; advanced effects remain conditional.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-016",
+      "requirement_ids": [
+        "CNT-001"
+      ],
+      "method": "Asset and copy review",
+      "pass_condition": "Display vehicle identity accurately, with separate illustrative engine label unless trim, engine and applicability are documented.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-017",
+      "requirement_ids": [
+        "CNT-002"
+      ],
+      "method": "Pack and voice naming review",
+      "pass_condition": "VO, UI and pack artwork match the same approved market/SKU; discrepancy is recorded until approval.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-018",
+      "requirement_ids": [
+        "CNT-003"
+      ],
+      "method": "Content inspection and device playback",
+      "pass_condition": "Approved English copy is available offline and timed to eligible actions; matching subtitles clear when playback cancels.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-019",
+      "requirement_ids": [
+        "CNT-004"
+      ],
+      "method": "SME/brand check and visitor pilot",
+      "pass_condition": "No oil-repair, dark-oil diagnostic, comparative test or implied suitability claim. The guidance is legible. All SKU-specific benefit language has explicit approval.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-020",
+      "requirement_ids": [
+        "CNT-005"
+      ],
+      "method": "Scope and media inventory",
+      "pass_condition": "Voice and environment can carry the full path without any character asset dependency.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-021",
+      "requirement_ids": [
+        "HWD-001"
+      ],
+      "method": "Build identification and device test",
+      "pass_condition": "Acceptance uses a physical Quest 3 Android build rather than tethered editor preview.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-022",
+      "requirement_ids": [
+        "HWD-002"
+      ],
+      "method": "Configuration review and validated package",
+      "pass_condition": "PO identifies approved project copy/branch; Developer records UE build, plugin tuple, packaging outcome and Quest boot.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-023",
+      "requirement_ids": [
+        "OPS-001"
+      ],
+      "method": "Representative booth pilot",
+      "pass_condition": "Report fast/normal/slow active time separately from fitting, reset and handoff; no fixed duration claimed.",
+      "status": "planned_unrun"
+    },
+    {
+      "id": "AC-024",
+      "requirement_ids": [
+        "OPS-002"
+      ],
+      "method": "PO scope and dependency review",
+      "pass_condition": "P0 path is independent of P1/P2; owners and gates exist; new production remains bounded by evidence and release approval.",
+      "status": "planned_unrun"
+    }
+  ],
+  "traceability": [
+    {
+      "requirement_id": "BR-001",
+      "source": "SRC-001 §1 and §3",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-001"
+      ],
+      "decision_ids": [
+        "DEC-003"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-002",
+        "RSK-009"
+      ],
+      "proof_of_concept_ids": [
+        "POC-005"
+      ]
+    },
+    {
+      "requirement_id": "FR-001",
+      "source": "SRC-001 §1",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-002"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-004"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "FR-002",
+      "source": "SRC-001 §1; SRC-010 open_hood conflict",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-003"
+      ],
+      "decision_ids": [
+        "DEC-001"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-004"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "FR-003",
+      "source": "SRC-001 §1 and §2.4; SRC-002 Experience",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-004"
+      ],
+      "decision_ids": [],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-004"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "FR-004",
+      "source": "SRC-001 §1",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-005"
+      ],
+      "decision_ids": [
+        "DEC-003"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-004"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "FR-005",
+      "source": "SRC-001 §1 and §2.3; SRC-002 Recovery",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-006"
+      ],
+      "decision_ids": [
+        "DEC-006"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "FR-006",
+      "source": "SRC-001 §1; SRC-003 p. 7",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-007"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "FR-007",
+      "source": "SRC-001 §2.3; SRC-004 p. 4 (18 s reference)",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-008"
+      ],
+      "decision_ids": [],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-004",
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002",
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "FR-008",
+      "source": "SRC-002 Recovery; SRC-003 p. 1; SRC-001 Stage 2 §2.4",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-009"
+      ],
+      "decision_ids": [],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-004",
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002",
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "FR-009",
+      "source": "SRC-001 §1 and §2.2",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-010"
+      ],
+      "decision_ids": [],
+      "feasibility": "Feasible",
+      "risk_ids": [],
+      "proof_of_concept_ids": []
+    },
+    {
+      "requirement_id": "FR-010",
+      "source": "SRC-001 §2.4; SRC-002 Touch feedback",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-011"
+      ],
+      "decision_ids": [],
+      "feasibility": "Conditional",
+      "risk_ids": [],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "NFR-001",
+      "source": "SRC-001 §1 and §1.5",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-012"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-001",
+        "RSK-005"
+      ],
+      "proof_of_concept_ids": [
+        "POC-003"
+      ]
+    },
+    {
+      "requirement_id": "NFR-002",
+      "source": "SRC-001 §1",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-013"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-001",
+        "RSK-008"
+      ],
+      "proof_of_concept_ids": [
+        "POC-001",
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "NFR-003",
+      "source": "SRC-001 §1 and §2.3; SRC-002 Comfort overridden as to seated posture",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-014"
+      ],
+      "decision_ids": [
+        "DEC-001"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-004"
+      ],
+      "proof_of_concept_ids": [
+        "POC-002"
+      ]
+    },
+    {
+      "requirement_id": "NFR-004",
+      "source": "SRC-001 §1 and §3",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-015"
+      ],
+      "decision_ids": [
+        "DEC-007"
+      ],
+      "feasibility": "PoC",
+      "risk_ids": [
+        "RSK-005",
+        "RSK-007"
+      ],
+      "proof_of_concept_ids": [
+        "POC-003"
+      ]
+    },
+    {
+      "requirement_id": "CNT-001",
+      "source": "SRC-001 §1 and Step 0; SRC-014 p. 25",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-016"
+      ],
+      "decision_ids": [
+        "DEC-004"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-003",
+        "RSK-007"
+      ],
+      "proof_of_concept_ids": [
+        "POC-003"
+      ]
+    },
+    {
+      "requirement_id": "CNT-002",
+      "source": "SRC-001 §1; SRC-004 p. 4; SRC-011 heading; SRC-012 pack",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-017"
+      ],
+      "decision_ids": [
+        "DEC-003"
+      ],
+      "feasibility": "Unknown",
+      "risk_ids": [
+        "RSK-002",
+        "RSK-007"
+      ],
+      "proof_of_concept_ids": [
+        "POC-003",
+        "POC-005"
+      ]
+    },
+    {
+      "requirement_id": "CNT-003",
+      "source": "SRC-001 §1 and Stage 3 §3.2; SRC-002 Experience",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-018"
+      ],
+      "decision_ids": [
+        "DEC-003"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "CNT-004",
+      "source": "SRC-001 §§1.2,3.2; SRC-003 p.7; SRC-018 pp.4,6",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-019"
+      ],
+      "decision_ids": [
+        "DEC-003",
+        "DEC-004"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-002",
+        "RSK-003",
+        "RSK-009"
+      ],
+      "proof_of_concept_ids": [
+        "POC-005"
+      ]
+    },
+    {
+      "requirement_id": "CNT-005",
+      "source": "SRC-001 §1 and §3.1",
+      "objective_ids": [
+        "OBJ-001"
+      ],
+      "acceptance_ids": [
+        "AC-020"
+      ],
+      "decision_ids": [],
+      "feasibility": "Feasible",
+      "risk_ids": [],
+      "proof_of_concept_ids": []
+    },
+    {
+      "requirement_id": "HWD-001",
+      "source": "SRC-001 §1",
+      "objective_ids": [
+        "OBJ-002"
+      ],
+      "acceptance_ids": [
+        "AC-021"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-008"
+      ],
+      "proof_of_concept_ids": [
+        "POC-001"
+      ]
+    },
+    {
+      "requirement_id": "HWD-002",
+      "source": "SRC-001 §1; SRC-006 association; SRC-008 build file; SRC-033",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-022"
+      ],
+      "decision_ids": [
+        "DEC-002"
+      ],
+      "feasibility": "High risk",
+      "risk_ids": [
+        "RSK-001"
+      ],
+      "proof_of_concept_ids": [
+        "POC-001"
+      ]
+    },
+    {
+      "requirement_id": "OPS-001",
+      "source": "SRC-001 §1 and §2.3; SRC-002 Overview",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-023"
+      ],
+      "decision_ids": [
+        "DEC-006"
+      ],
+      "feasibility": "Conditional",
+      "risk_ids": [
+        "RSK-006"
+      ],
+      "proof_of_concept_ids": [
+        "POC-004"
+      ]
+    },
+    {
+      "requirement_id": "OPS-002",
+      "source": "SRC-001 §1/§3",
+      "objective_ids": [
+        "OBJ-003"
+      ],
+      "acceptance_ids": [
+        "AC-024"
+      ],
+      "decision_ids": [
+        "DEC-002",
+        "DEC-003",
+        "DEC-007"
+      ],
+      "feasibility": "High risk",
+      "risk_ids": [
+        "RSK-007"
+      ],
+      "proof_of_concept_ids": []
+    }
+  ],
+  "product_claims": [
+    {
+      "id": "CLM-001",
+      "statement": "Motul India lists product SKU 115304 and 3.5 L; catalogue heading uses PERFORMAX.",
+      "applicability": "Exact public listing; activation market/pack revision still requires sign-off.",
+      "status": "verified_public_listing",
+      "evidence": "SRC-011 Heading/SKU/Quantity",
+      "use": "Use for sourcing only pending activation approval."
+    },
+    {
+      "id": "CLM-002",
+      "statement": "Motul’s public pack image uses Perfomax and labels 0W-20, Fully Synthetic, API SP and ACEA C5.",
+      "applicability": "Visible label wording for shown pack, not independent certification, OEM approval or formula confirmation.",
+      "status": "verified_artwork_observation",
+      "evidence": "SRC-012 front label",
+      "use": "Keep labels from the approved master; do not extrapolate to every market."
+    },
+    {
+      "id": "CLM-003",
+      "statement": "Warm-up protection, including the draft superlative “superb”, is the intended campaign message.",
+      "applicability": "Draft product-specific marketing claim. Accessible Motul listing makes broader protection/cleanliness claims; specific warm-up wording, test and approved qualifier were not found.",
+      "status": "unverified_for_publication",
+      "evidence": "SRC-001 §1; SRC-003 pp. 5,7; SRC-004 p. 4; SRC-011 Description; SRC-013 missing",
+      "use": "Withhold strong line, timings and comparisons. Neutral generic education can proceed. Confirm exact wording and evidence with Motul."
+    },
+    {
+      "id": "CLM-004",
+      "statement": "Oil pressure build-up and pumpability at cold start can vary with oil and conditions.",
+      "applicability": "General studied behavior in specified test engines; no Motul, cold-start wear percentage or timing attribution.",
+      "status": "verified_general",
+      "evidence": "SRC-015 Abstract",
+      "use": "Show that supply and film matter during start/warm-up. No zero-oil-at-start or measured-delay depiction."
+    },
+    {
+      "id": "CLM-005",
+      "statement": "Oil is drawn from a sump in a typical wet-sump example, pumped through filtration/distribution and returned; supply to individual contacts varies by design.",
+      "applicability": "Example circuit only, not installed Mercedes routing or represented CAD.",
+      "status": "verified_general_analogue",
+      "evidence": "SRC-017 Fig. 9",
+      "use": "Schematic flow without geometry, quantified rates, precise routing or specific jets."
+    },
+    {
+      "id": "CLM-006",
+      "statement": "Cam/follower motion actuates the valvetrain; cam/follower and ring/bore illustrate different loaded contact zones.",
+      "applicability": "Generic valvetrain and transient ring-film teaching. Exact followers, ring count, axes and materials unverified.",
+      "status": "verified_general",
+      "evidence": "SRC-035 valve timing animation; SRC-016 Abstract",
+      "use": "Use separate close-ups, phased movement and a clearly exaggerated film graphic."
+    },
+    {
+      "id": "CLM-007",
+      "statement": "The historic China-market G 350 brochure documents a 1,991 cc inline-four; G 500 in the same table is a V8.",
+      "applicability": "Confirms a genuine variant exists. Does not identify local car asset, engine model or oil approval.",
+      "status": "verified_other_variant",
+      "evidence": "SRC-014 p. 25; SRC-009 filename inventory",
+      "use": "Separate showcase vehicle and educational four-cylinder; remove “your engine” claim."
+    },
+    {
+      "id": "CLM-008",
+      "statement": "Follow the vehicle manufacturer’s recommended viscosity and required oil specification.",
+      "applicability": "Generally supported and present in draft. Grade alone is not a fitment or approval determination.",
+      "status": "verified_general",
+      "evidence": "SRC-018 pp. 4,6; SRC-003 p. 7",
+      "use": "Keep as clear companion copy through closing."
+    },
+    {
+      "id": "CLM-009",
+      "statement": "Pour, highlighted film, movement and sounds are authored demonstrations.",
+      "applicability": "Design metaphor; before/after footage is not a product test; colour or a rattle cannot diagnose lubrication quality, and oil is not a mechanical repair.",
+      "status": "illustrative_only",
+      "evidence": "SRC-001 §1.2; SRC-005 pp. 2–7; SRC-010 first_ignition_issue and oil_result",
+      "use": "Teach surface separation with steady mechanics; omit faulty-to-fixed comparisons by default."
+    },
+    {
+      "id": "CLM-010",
+      "statement": "Exact SKU technical standards, Mercedes approvals, viscosity measurements, temperature and quantified effects require verified evidence.",
+      "applicability": "Current exact TDS inaccessible and depicted vehicle unverified.",
+      "status": "unknown",
+      "evidence": "SRC-011 Technical Data Sheet link; SRC-013; SRC-034",
+      "use": "No approval badges or inferred API licensing claims beyond reporting visible markings; request signed label/specification."
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP-001",
+      "component": "Vehicle exterior, hood and cockpit",
+      "parent": "SYS-001 static G-Class display",
+      "location": "Vehicle and cockpit; actual generation and trim unknown",
+      "function_motion": "Visible brand context and hood reveal; review pivot, clearance and standing cockpit sightline",
+      "evidence": "SRC-009 body/interior/bonnet filename; CLM-007",
+      "confidence": "File evidence only",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-002",
+      "component": "Oil sump and pickup",
+      "parent": "SYS-002 illustrative lubrication circuit",
+      "location": "Reservoir below crankcase in the viewed example; exact layout unknown",
+      "function_motion": "Collects return oil; provides inlet via screen. Housing static.",
+      "evidence": "CLM-005",
+      "confidence": "General",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-003",
+      "component": "Oil pump",
+      "parent": "SYS-002",
+      "location": "Example circuit between pickup and supply; depicted pump geometry unknown",
+      "function_motion": "Mechanical pumping establishes supply; no model-specific pump type, rpm or pressure asserted.",
+      "evidence": "CLM-004,CLM-005",
+      "confidence": "General",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-004",
+      "component": "Filter and distribution passages",
+      "parent": "SYS-002",
+      "location": "Example circuit between pump and feeds",
+      "function_motion": "Filter removes contaminants; internal passages distribute oil; routes and bypass configuration unverified.",
+      "evidence": "CLM-005",
+      "confidence": "General",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-005",
+      "component": "Camshaft lobe and follower",
+      "parent": "SYS-003 illustrative valvetrain",
+      "location": "Above pistons in proposed educational model; exact arrangement and axis verify in model",
+      "function_motion": "Camshaft rotary motion produces follower/valve motion; inspect one local contact.",
+      "evidence": "CLM-006",
+      "confidence": "General movement; asset unverified",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-006",
+      "component": "Piston, ring pack and cylinder bore",
+      "parent": "SYS-004 illustrative reciprocating assembly",
+      "location": "Within cylinder; ring/bore sliding interface",
+      "function_motion": "Piston reciprocates; rings move with piston and contact bore across a thin oil film. Show coherent crank timing.",
+      "evidence": "CLM-006",
+      "confidence": "General movement; asset unverified",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-007",
+      "component": "Crankshaft and connecting rod",
+      "parent": "SYS-004",
+      "location": "Below piston in schematic; instance geometry unknown",
+      "function_motion": "Link linear and rotary motion; preserve stroke and phase at illustrative slow speed.",
+      "evidence": "CLM-006; SRC-029 assembled generic mechanism",
+      "confidence": "General topology",
+      "material": "Unverified for local asset"
+    },
+    {
+      "id": "CMP-008",
+      "component": "Motul container / visual oil",
+      "parent": "SYS-005 branded product display",
+      "location": "Visitor-facing pack asset on a reachable staging position",
+      "function_motion": "One touch triggers a symbolic pour. Use approved label; no volume or real fluid route implied.",
+      "evidence": "CLM-001,CLM-002,CLM-003,CLM-009",
+      "confidence": "Public image verified; in-project SKU unverified",
+      "material": "Unverified for local asset"
+    }
+  ],
+  "technical_research": [
+    {
+      "id": "TR-001",
+      "question": "What exact engine/plugin combination builds the current project for Quest?",
+      "candidate": "Approved 5.8.4 copy or isolated migration validation against the legacy map. Retain an unmodified 5.3.2 comparator.",
+      "evidence_basis": "Local 5.8.4 and Meta XR 1.207.0 descriptor exist, but project association and logs show 5.3.2 with 1.97.0 installed; config/plugin sources listed below.",
+      "risk": "A fresh migration could invalidate content or tooling. Mounting OculusXR or Android target declaration is not proof of a Quest build. Existing VAT asset warning on 5.3 is a specific check.",
+      "effort_and_tradeoff": "High initial dependency; avoid replacing XR stack or changing engine version silently.",
+      "sources": "SRC-006–009; SRC-019,020,033,036",
+      "validation": "5.8.4 exact tuple untested; POC-001"
+    },
+    {
+      "id": "TR-002",
+      "question": "Which visual baseline can plausibly carry a premium garage and cockpit?",
+      "candidate": "Reuse existing lights/build data where usable; test a stable LDR XR path with baked/static appearance, authored highlights, limited reflection captures or cheaper art-directed specular cues and baked or mesh contact grounding.",
+      "evidence_basis": "Epic documents mobile tiers; local config sets Mobile HDR off, MobileMultiView true, Vulkan mobile, ForwardShading true and static lighting allowed. Exact active renderer, map lighting and product readability require device captures.",
+      "risk": "LDR styling/feature limits differ from desktop. GI/reflections scalars in config are not proof of Lumen on-device. Dynamic mirror, SSR and shadow-heavy lighting are not P0.",
+      "effort_and_tradeoff": "Medium art / low system-change intent. Prefer stable cues to adding rendering layers. Compare capture/gobo look against premium target in headset.",
+      "sources": "SRC-009 INI lines 24–27, 76–77,119–120,229–234; SRC-023 mobile tiers; SRC-024 XR feature column (5.9 context)",
+      "validation": "Proposed / POC-003"
+    },
+    {
+      "id": "TR-003",
+      "question": "How to show interiors while avoiding expensive full transparencies?",
+      "candidate": "Opaque cutaway/single-part isolation and original front-lit silhouette; optional limited outline or single local translucent layer after profiling.",
+      "evidence_basis": "Local engine and animation candidates exist by filename. Mobile XR table provides renderer context only; test shader, depth/sorting and stereo clarity on 5.8.4.",
+      "risk": "Stacked transparency increases drawn coverage and can confuse contact surfaces; asset cut planes, rig, labels and axes need verification.",
+      "effort_and_tradeoff": "Medium art if cutaway requires edit; low dependency if show one part at a time and retain an uncluttered casing.",
+      "sources": "SRC-009; SRC-024 supported features tables; CLM-005,CLM-006",
+      "validation": "Proposed / POC-003"
+    },
+    {
+      "id": "TR-004",
+      "question": "How to animate cam/pistons and symbolic oil economically?",
+      "candidate": "Validate existing cam/piston loops or keyframed local-axis reusable motion; preset/animated ribbon or mesh and one tint/emissive material state on scoped contact surfaces. A restrained accent particle is P2.",
+      "evidence_basis": "Named BonnetMotion and BonnetOil assets and VO cues are reuse candidates, not verified physics. General component function evidence informs direction.",
+      "risk": "Full real-time fluid, high overdraw and measured-looking flow carry performance/credibility risk. Simplify the ribbon or use a local reveal if it fails. No shader or system is specified.",
+      "effort_and_tradeoff": "Low–medium with reusable clips and a simple event chain; reauthoring geometry/rigs is higher risk.",
+      "sources": "SRC-009; CLM-005,CLM-006,CLM-009; SRC-023 material guidance",
+      "validation": "Proposed / POC-003"
+    },
+    {
+      "id": "TR-005",
+      "question": "How to keep hands-only near-field touch reliable?",
+      "candidate": "Prefer existing one-target-at-a-time interaction if it passes Quest tests; compare Meta documented poke sample in isolation only if needed. Use world-space targets with simple geometry, one-shot commitment and visible plus short click feedback.",
+      "evidence_basis": "HandsOnly declared locally. Meta documents Hands Only and poke; sample requires Meta XR and Interaction SDK for its example path. Latest sample license and redistribution terms require review before copying.",
+      "risk": "Unknown current implementation/permission on packaged 5.8.4; hover cannot commit, sustained contact cannot duplicate; protected OS gestures and loss need tests.",
+      "effort_and_tradeoff": "Reuse low if passing; SDK substitution introduces build and UX time and requires sign-off.",
+      "sources": "SRC-006,009,020–022; https://developers.meta.com/vr/documentation/unreal/unreal-isdk-samples/",
+      "validation": "Documented capability, project untested / POC-002"
+    },
+    {
+      "id": "TR-006",
+      "question": "How to keep narration, subtitles and audio offline?",
+      "candidate": "Local cooked English VO, UI strings and SFX; test existing narration manager, subtitle widgets and asset references. Compare cue-relative primacy, input cancellation and brief optional audio overlaps with owner-approved behavior.",
+      "evidence_basis": "Naming evidence for VO/SFX/widgets and text exports exists; contents and approval of audio not established. No cloud voice, scripts hosted at runtime or network dependencies planned.",
+      "risk": "Stale instructions, delayed sub removal, stale timers, absent cues and mismatched language. Existing rough-idle takes may need replacement.",
+      "effort_and_tradeoff": "Reuse low if text/audio revised and binding verified; brand/recording can dominate lead time.",
+      "sources": "SRC-001 §§1,3.2; SRC-004 p. 4; SRC-009,010",
+      "validation": "Proposed / POC-004"
+    },
+    {
+      "id": "TR-007",
+      "question": "How to transition without moving the visitor or adding load spikes?",
+      "candidate": "Investigate static anchor and local reveal first; use a short fade only where needed. Existing Android compositor fade is a candidate, contingent on migration validation. Minimize independent maps and separate spectator demands.",
+      "evidence_basis": "Project plugin descriptor ties MotulVRFade to OculusXR Android. Device behavior, fade ownership and resolved view origin not verified.",
+      "risk": "Forced rotation, black stuck state, late readiness, time lag or doubled render cost from optional spectator capture.",
+      "effort_and_tradeoff": "Local reveal low–medium; add fades only for justified transitions, reserve spectator for budget/approval.",
+      "sources": "SRC-009 plugin descriptor and map; SRC-001 §2.3",
+      "validation": "Proposed / POC-001,POC-003"
+    },
+    {
+      "id": "TR-008",
+      "question": "How to support promoter rescue, physical safety and session reset?",
+      "candidate": "Local deliberate staff workflow protected from guest touch; keep in-headset help/reset reachable by authorized promoter even when guest lost tracking, using an agreed handover path. Compare soft reset and fresh-session behavior.",
+      "evidence_basis": "Runtime authorization semantics and actual promoter workflow unknown. Brief demands in-headset help and offline runtime.",
+      "risk": "Avoid visitor-visible bypass, accidental host mode and assuming external network or controller fallback. Confirm behavior after OS interruption/relaunch.",
+      "effort_and_tradeoff": "Medium cross-role effort; confirm operator policy before UI or runtime decisions.",
+      "sources": "SRC-001 §§1,2.3; SRC-002 Recovery; SRC-003 pp.1,7",
+      "validation": "Proposed / POC-004"
+    },
+    {
+      "id": "TR-009",
+      "question": "What shows the package meets 72 FPS offline?",
+      "candidate": "Signed-off candidate Android ARM64/Vulkan build on target Quest 3, airplane or Wi-Fi off through full repeat cycle; OVR Metrics basic log and runtime conditions.",
+      "evidence_basis": "Nominal frame interval 13.89 ms at 72 fps (1000/72). Meta VRC distinguishes app FPS from refresh; project target remains 72 actual app FPS.",
+      "risk": "Cold launch/readiness, worst shot and repeated sessions may differ; report App T, CPU/GPU frame metrics where available, dropped/stale frames, memory and thermal trend. No universal asset limits inferred.",
+      "effort_and_tradeoff": "Tester + Developer; a PC editor screenshot, 72 Hz display or reprojection alone does not meet project criterion.",
+      "sources": "SRC-001 §1; SRC-025,026; SRC-009 Android keys; SRC-036 5.8 version row",
+      "validation": "Unrun / POC-001,POC-003,POC-004"
+    }
+  ],
+  "research_references": [
+    {
+      "id": "REF-001",
+      "experience": "Gran Turismo 7 / Polyphony Digital",
+      "platform": "PS5 + PS VR2 tethered to console",
+      "locator": "SRC-027 gallery image 1 seen, tunnel vehicle image; VR Showroom feature described. [Image](https://gmedia.playstation.com/is/image/SIEPDC/gran-turismo-7-psvr2-hero-01-en-14feb23)",
+      "observation": "The published still separates dark car shapes with a bright architectural opening and strong side reflections. Cockpit inspection is publisher-described.",
+      "application": "Borrow silhouette, controlled highlights and cabin framing. Keep head-controlled stationary standing view. Console fidelity/input are not mobile targets.",
+      "complexity": "Medium visual transfer; high if attempting equivalent reflections",
+      "confidence": "High for image; medium for feature; no headset play"
+    },
+    {
+      "id": "REF-002",
+      "experience": "Forzavista / Turn 10",
+      "platform": "Flatscreen racing game",
+      "locator": "SRC-032 “What is Forzavista?” support text; no gameplay footage inspected.",
+      "observation": "Publisher documents an up-close mode for hood, doors and vehicle details. More inspectable controls expand complexity.",
+      "application": "Use the staged single hood reveal and context-to-detail hierarchy; avoid porting exploration menus or controls.",
+      "complexity": "Low–medium with reused hood asset",
+      "confidence": "Medium; documented behavior only"
+    },
+    {
+      "id": "REF-003",
+      "experience": "Porsche AR Visualizer / Porsche AG",
+      "platform": "Smartphone AR and Web configurator adjacent",
+      "locator": "SRC-028 hero still seen; Highlight function cited beneath image 2. [Hero still](https://newsroom.porsche.com/.imaging/mte/porsche-templating-theme/teaser_700x395/dam/pnr/2019/digital/Porsche-Visualizer-App-vehicle-configuration-17619/pictures/b-CO19T2BOX0001_layout.jpg/jcr:content/b-CO19T2BOX0001_layout.jpg)",
+      "observation": "Hero places a full vehicle at human scale in architectural daylight. Reported highlight exposes normally hidden details.",
+      "application": "Use an identifiable whole car before isolating one hidden contact system. Avoid a chooser or accurate AR anchoring workload.",
+      "complexity": "Low–medium for selective isolation",
+      "confidence": "High still / medium described function"
+    },
+    {
+      "id": "REF-004",
+      "experience": "Four-stroke petrol engine / Cutaway Labs",
+      "platform": "Browser 3D and narrated web demonstration",
+      "locator": "SRC-029 “Explore”, assembled image seen; shader animation/widget not played. [Assembled still](https://cutawaylabs.org/assets/four-stroke-petrol-engine/v1/assembled.png)",
+      "observation": "Neutral background and readable part silhouettes separate assemblies; published workflow offers assembled, full explosion and isolated inspection.",
+      "application": "Keep a shared assembly reference and one part per beat. Omit unclear routes and model-specific internals. Browser example is a generic single-cylinder reference.",
+      "complexity": "Low–medium for single-part focus; high for full decomposition",
+      "confidence": "High still / medium workflow"
+    },
+    {
+      "id": "REF-005",
+      "experience": "First Hand / Meta",
+      "platform": "Standalone Meta Quest; Unity sample is adjacent implementation",
+      "locator": "SRC-030 About, [sample banner](https://raw.githubusercontent.com/oculus-samples/Unity-FirstHand/main/Media/banner.png) seen, and [hands examples](https://developers.meta.com/vr/design/hands-examples/#first-hand). No unedited gameplay inspected.",
+      "observation": "Publisher documents switches, levers and virtual UIs; banner shows visually distinct hands, but is explicitly cover art.",
+      "application": "Use visible cause/effect and a literal touch response. Avoid multi-gesture tutorials and puzzle progression. Independently verify Unreal/Quest setup.",
+      "complexity": "Low for clear poke; high for interaction-system replacement",
+      "confidence": "Medium documentation; cover art cannot prove reliability"
+    },
+    {
+      "id": "REF-006",
+      "experience": "BMW high-voltage battery training / BMW North America and Meta",
+      "platform": "Quest 3 XR training case",
+      "locator": "SRC-031 case notes (publisher reporting, 9 Sep 2025); no session or raw metrics reviewed.",
+      "observation": "Reported application uses XR to expose a normally hard-to-access technical learning subject.",
+      "application": "Transfer structured visual grouping, not training claims, safety procedure or throughput estimates.",
+      "complexity": "Medium if modular scenes; no need for service interactions",
+      "confidence": "Medium case reporting"
+    },
+    {
+      "id": "REF-007",
+      "experience": "Motul source storyboard / project team",
+      "platform": "Cinematic concept artwork, client project reference",
+      "locator": "SRC-005 pp. 3–5; renders reviewed on all 7 pages.",
+      "observation": "A consistent viewing angle and change in focal treatment help compare cam, piston and gold illustration; seating, sedan silhouette, x-ray accuracy and blank pack are reference art.",
+      "application": "Retain review vocabulary and signed-off identity only. Avoid contrasting rough and smooth as proof and avoid borrowing seated staging.",
+      "complexity": "Low as intent reference; significant if recreating translucent machinery",
+      "confidence": "High for visible draft content; none as engineering/runtime proof"
+    },
+    {
+      "id": "REF-008",
+      "experience": "Shell Helix Ultra / Shell Global",
+      "platform": "Flatscreen product advertising",
+      "locator": "SRC-037, transcript ‘Animated sequence’ and footnotes 1–10. Transcript viewed; video play/timestamp unavailable.",
+      "observation": "The authored pour and hidden-engine visualization communicate a clear visual association. Product claims outside that animation carry separate test contexts in footnotes.",
+      "application": "Give symbolic effects and scientific evidence separate visual roles. Do not replicate the ad’s lighting, molecular motif, camera movement or performance claims.",
+      "complexity": "Low for evidence/illustration split; high for film-like FX",
+      "confidence": "Medium, publisher transcript and claim context"
+    },
+    {
+      "id": "REF-009",
+      "experience": "IAA Mobility Open Space / Mercedes-Benz",
+      "platform": "In-person branded automotive exhibition",
+      "locator": "SRC-038, Open Space section and driveline display descriptions; press account only.",
+      "observation": "Primary vehicle presentation sits beside defined technology exhibits and expert interaction, providing independent visitor entry points.",
+      "application": "Treat booth framing, the headset learning moment and the promoter handoff as distinct jobs. No multi-zone install or traffic estimates.",
+      "complexity": "Low to transfer operational structure",
+      "confidence": "Medium, publisher account"
+    }
+  ],
+  "feature_priorities": [
+    {
+      "priority": "P0",
+      "scope": "Complete education path with hands-only, standing/local start and exit; hood touch, cam then piston, product touch and succinct symbolic layer, eligibility guidance and scoped approved claim, VO+subtitles, one-time hint/recovery, authorized staff assist and clean reset. Existing garage/car/cabin/product as verified. Minimum polished light, frame and audio treatment.",
+      "boundary": "No optional feature required."
+    },
+    {
+      "priority": "P1",
+      "scope": "Improved near-field presentation, staged cockpit context and contact-surface contrast, constrained atmospheric lighting or low-cost secondary detail, richer but restrained sound and easier promoter run-of-show.",
+      "boundary": "Adopt individually after P0 reaches approval and evidence thresholds. Confirm optional scene variation does not prolong paths."
+    },
+    {
+      "priority": "P2",
+      "scope": "One additional localized effect, optional spectator wall, alternative styling accents or extra capture for marketing.",
+      "boundary": "Drop first. No dependencies from P0."
+    },
+    {
+      "priority": "Excluded",
+      "scope": "Real-time fluid solve, whole-engine layered x-ray, mandatory locomotion/camera rotation, quiz/scoring, mascot, full rendering rewrite, guaranteed 72 FPS from PC, online services or new architecture.",
+      "boundary": "Outside P0. Creative options and runtime production architecture reserved for later approvals."
+    }
+  ],
+  "constraints": [
+    {
+      "id": "CON-001",
+      "fact": "Standalone Quest 3, hand tracking only, fully offline, 72 application FPS target",
+      "source": "SRC-001 §1",
+      "trace": "FR-001,NFR-001,NFR-002,HWD-001"
+    },
+    {
+      "id": "CON-002",
+      "fact": "Standing, flexible runtime, staffed BTL context",
+      "source": "SRC-001 §1",
+      "trace": "NFR-003,OPS-001"
+    },
+    {
+      "id": "CON-003",
+      "fact": "Two-week target and five stated roles, with one developer",
+      "source": "SRC-001 §1 and §3",
+      "trace": "OPS-002"
+    },
+    {
+      "id": "CON-004",
+      "fact": "Preserve owner source precedence and explicit approval gates",
+      "source": "SRC-001 §§2,4 and Execution Control",
+      "trace": "DEC-001,DEC-005"
+    },
+    {
+      "id": "CON-005",
+      "fact": "Engine target 5.8.4; existing project reuse preferred",
+      "source": "SRC-001 §1",
+      "trace": "HWD-002"
+    }
+  ],
+  "requirement_dependencies": [
+    {
+      "id": "DEP-001",
+      "requirement_ids": [
+        "HWD-002",
+        "NFR-001",
+        "NFR-002"
+      ],
+      "prerequisite": "PO build copy, matching plugin and Android toolchain; physical Quest available",
+      "trace": "DEC-002 / POC-001",
+      "owner": "Developer",
+      "status": "blocked"
+    },
+    {
+      "id": "DEP-002",
+      "requirement_ids": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-004"
+      ],
+      "prerequisite": "Target market/SKU, official pack art, approved claim and TDS where applicable",
+      "trace": "DEC-003 / CLM-001–003",
+      "owner": "Product Owner",
+      "status": "blocked for product-specific sign-off"
+    },
+    {
+      "id": "DEP-003",
+      "requirement_ids": [
+        "CNT-001",
+        "NFR-004",
+        "FR-002",
+        "FR-003",
+        "FR-004"
+      ],
+      "prerequisite": "Mesh, pivot, rig, label rights and local import/reuse validation",
+      "trace": "DEC-004,DEC-007 / POC-003",
+      "owner": "3D designer",
+      "status": "open"
+    },
+    {
+      "id": "DEP-004",
+      "requirement_ids": [
+        "FR-001",
+        "FR-005",
+        "FR-006",
+        "FR-007",
+        "FR-008",
+        "NFR-003",
+        "OPS-001"
+      ],
+      "prerequisite": "Standing reach, target lighting, protected operator route, clean reset checklist",
+      "trace": "DEC-006 / POC-002,POC-004",
+      "owner": "UI/UX / Tester",
+      "status": "open"
+    },
+    {
+      "id": "DEP-005",
+      "requirement_ids": [
+        "NFR-002",
+        "HWD-001"
+      ],
+      "prerequisite": "Approved deployment channel and approved offline behavior",
+      "trace": "DEC-008 / POC-001",
+      "owner": "Developer",
+      "status": "open"
+    }
+  ],
+  "proof_of_concepts": [
+    {
+      "id": "POC-001",
+      "purpose": "Exact build tuple and offline smoke",
+      "requirement_ids": [
+        "HWD-001",
+        "HWD-002",
+        "NFR-002"
+      ],
+      "method": "Owner-selected branch, UE/SDK/NDK and plugins documented; package unchanged candidate copy and offline-launch on physical Quest 3. Record log, plugin availability, active map and launch condition; keep baseline comparator.",
+      "success_gate": "Boots with Wi-Fi off; opens intended map with runtime capabilities available and no required service sign-in. Migration fails -> escalate before main schedule.",
+      "owner": "Developer / Tester",
+      "status": "not_run"
+    },
+    {
+      "id": "POC-002",
+      "purpose": "Hands-only standing vertical sample",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "FR-004",
+        "FR-007",
+        "FR-008",
+        "FR-010",
+        "NFR-003"
+      ],
+      "method": "One touch proxy and small progression chain; compare either hand, different reach heights, normal venue lights, occlusion, hovering, held contact, double contact and loss/reacquire.",
+      "success_gate": "Correct one-shot progress, no false activation or implicit completion on loss, accessible without walking; record observed misses and tested conditions before setting tolerance.",
+      "owner": "UI/UX / Developer / Tester",
+      "status": "not_run"
+    },
+    {
+      "id": "POC-003",
+      "purpose": "Representative maximum-load slice",
+      "requirement_ids": [
+        "NFR-001",
+        "NFR-004",
+        "CNT-001",
+        "CNT-002"
+      ],
+      "method": "Car/cabin/material reference plus cropped engine/pour visual at intended stereo workload; compare opaque and optional overlay. Capture app FPS, dropped frames, frame timing, memory and thermal trend over repeated sessions.",
+      "success_gate": "Judge 72 app FPS at planned workload; report worst segments and transient exception acceptance separately, then cut optional layers if needed. No absolute mesh limits.",
+      "owner": "Developer / 3D designer / Tester",
+      "status": "not_run"
+    },
+    {
+      "id": "POC-004",
+      "purpose": "Assistance, interruption and reset",
+      "requirement_ids": [
+        "FR-005",
+        "FR-006",
+        "FR-007",
+        "FR-008",
+        "NFR-002",
+        "CNT-003",
+        "OPS-001"
+      ],
+      "method": "Run full local cue/reset harness on Quest with Wi-Fi off; early action, tracking loss before/after commit, unauthorized guest activation, authorized handoff, exit during effects/VO and fresh launch.",
+      "success_gate": "No stale cues/input/target/reveal state, no repeated commit and no cloud dependency; staff can recover under approved workflow; active and turnover measured separately.",
+      "owner": "Tester / Developer / promoter",
+      "status": "not_run"
+    },
+    {
+      "id": "POC-005",
+      "purpose": "Comprehension and messaging review",
+      "requirement_ids": [
+        "BR-001",
+        "CNT-002",
+        "CNT-004"
+      ],
+      "method": "Review pack and claims with Motul; test storyboard-free generic explanation in early representative session, then open-ended debrief.",
+      "success_gate": "Participants can articulate surface protection and avoid inferring repair, measured comparison or vehicle fitment; stakeholder sets thresholds before formal acceptance.",
+      "owner": "PO / Motul / Tester",
+      "status": "not_run"
+    }
+  ],
+  "risks": [
+    {
+      "id": "RSK-001",
+      "requirement_ids": [
+        "HWD-002",
+        "NFR-001",
+        "NFR-002"
+      ],
+      "description": "Conflicting engine association and an untested migration/packaging path.",
+      "likelihood": "High",
+      "impact": "Critical",
+      "severity": "Critical",
+      "mitigation": "Locate authorized 5.8.4 copy or plan isolated validation. Preserve 5.3.2 comparator and inspect VAT incompatibility only if it touches active map.",
+      "validation": "POC-001",
+      "owner": "Developer / PO"
+    },
+    {
+      "id": "RSK-002",
+      "requirement_ids": [
+        "BR-001",
+        "CNT-002",
+        "CNT-004"
+      ],
+      "description": "Exact marketing name, label and warm-up claim approval unresolved; public heading/pack spelling differ.",
+      "likelihood": "High",
+      "impact": "Critical",
+      "severity": "Critical",
+      "mitigation": "Hold final claims/copy/recording, obtain exact source and approval; generic education as conditional direction.",
+      "validation": "DEC-003 / claim review",
+      "owner": "Product Owner / Motul"
+    },
+    {
+      "id": "RSK-003",
+      "requirement_ids": [
+        "CNT-001",
+        "CNT-004"
+      ],
+      "description": "Visual narration assertion ties an illustrative engine and oil to an unverified G-Class configuration.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Use separate educational model and explicit qualification. Confirm trim, engine, physical geometry and eligible grade only if client wants linkage.",
+      "validation": "DEC-004 / engineering review",
+      "owner": "3D designer / SME"
+    },
+    {
+      "id": "RSK-004",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "FR-004",
+        "FR-007",
+        "FR-008",
+        "NFR-003"
+      ],
+      "description": "Reach differences, booth light and occlusion cause tracking loss or accidental input.",
+      "likelihood": "High",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Use standing anchor, one target at time, both-hand pilot and stop/reacquire tests. Replicate booth conditions.",
+      "validation": "POC-002",
+      "owner": "UI/UX / Tester"
+    },
+    {
+      "id": "RSK-005",
+      "requirement_ids": [
+        "NFR-001",
+        "NFR-004"
+      ],
+      "description": "Full ghosted engine, dynamic garage lighting and layered oil FX could exceed GPU/heat headroom.",
+      "likelihood": "High",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Opaque cutaways, one polished static shot and staged low-cost effect; scale optional polish first.",
+      "validation": "POC-003",
+      "owner": "Developer / 3D designer"
+    },
+    {
+      "id": "RSK-006",
+      "requirement_ids": [
+        "FR-005",
+        "FR-006",
+        "FR-007",
+        "FR-008",
+        "CNT-003",
+        "OPS-001"
+      ],
+      "description": "Host could be triggered accidentally, or state/audio from prior session could leak.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Protect entry, validate loss/exit and two or more successive sessions under offline conditions. Test early cutoffs.",
+      "validation": "POC-004",
+      "owner": "Developer / Tester / promoter"
+    },
+    {
+      "id": "RSK-007",
+      "requirement_ids": [
+        "OPS-002",
+        "NFR-004",
+        "CNT-001",
+        "CNT-002"
+      ],
+      "description": "Files may not be usable, approved or consistent. Single developer capacity and recorded VO lead time can consume the schedule.",
+      "likelihood": "High",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Prioritize fit/pack and renderer checks; constrain new art to P0; secure separate sign-off for rights and recording.",
+      "validation": "DEC-007 plus POC-003",
+      "owner": "PO / 3D designer"
+    },
+    {
+      "id": "RSK-008",
+      "requirement_ids": [
+        "NFR-002",
+        "HWD-001"
+      ],
+      "description": "Deployment or entitlement assumptions fail at booth network disconnect or headset restart.",
+      "likelihood": "Medium",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Confirm approved provisioning, cold start, offline reload and fallback staffing procedure.",
+      "validation": "DEC-008 / POC-001,POC-004",
+      "owner": "Developer / Tester"
+    },
+    {
+      "id": "RSK-009",
+      "requirement_ids": [
+        "BR-001",
+        "CNT-004"
+      ],
+      "description": "Rattle-to-smooth motion or dark-to-gold read as diagnostic and instant product fix.",
+      "likelihood": "High",
+      "impact": "High",
+      "severity": "High",
+      "mitigation": "Retain educational visualization distinct from vehicle; remove inferred pre/post behavior and pair visual with explicit teaching copy. Run open-ended recall.",
+      "validation": "POC-005",
+      "owner": "PO / Motul SME"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "finding": "The local Motul folder is the relevant legacy lineage. Deliverable branch/copy and active asset revision are unknown.",
+      "owner": "PO / Developer",
+      "validation": "DEC-002; compare authorized copy and cooked package."
+    },
+    {
+      "id": "ASM-002",
+      "finding": "The booth can provide enough usable lighting/clearance for standing hand tracking. Dimensions, reach ranges and lighting are unmeasured.",
+      "owner": "Promoter / Tester",
+      "validation": "DEC-006 / POC-002; use site values before fixing target placements."
+    },
+    {
+      "id": "ASM-003",
+      "finding": "General educational lubrication language can be reviewed while product copy remains on hold. Motul approval route and turnaround are unknown.",
+      "owner": "Product Owner",
+      "validation": "DEC-003 / POC-005."
+    },
+    {
+      "id": "ASM-004",
+      "finding": "Existing visual and input assets can be reused selectively. Filename presence gives no assurance about LODs, texture sizes, rigging quality, Android compatibility or rights.",
+      "owner": "3D designer / Developer",
+      "validation": "DEC-007 / POC-003."
+    },
+    {
+      "id": "ASM-005",
+      "finding": "Monitoring is available on a physical Quest 3 and the team has test access early. The device, runtime release and booth deployment are not yet evidenced.",
+      "owner": "Developer / Tester",
+      "validation": "DEC-008 / POC-001."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "status": "resolved_owner_baseline",
+      "topic": "Standing throughout overrides seated drafts; hood is touch-button, overriding legacy grab wording; original frames are reference only.",
+      "evidence": "SRC-001 §§1–2; SRC-002 Overview; SRC-003 pp. 1–3; SRC-010 open_hood",
+      "owner": "Product Owner",
+      "disposition": "Use stationary standing anchor. Do not copy old chair-based dimensions or binding timings."
+    },
+    {
+      "id": "DEC-002",
+      "status": "blocking_build",
+      "topic": "Which deliverable project copy/branch is authorized for 5.8.4? The inspected project opens in 5.3.2. A 5.8.4 install is verified but not the project's current runtime.",
+      "evidence": "SRC-001 §1; SRC-006; SRC-007 lines 443–445,1080; SRC-008; SRC-033",
+      "owner": "Product Owner with Developer",
+      "disposition": "Identify approved 5.8.4 copy or authorize isolated migration validation. Existing 5.3.2 only a comparator unless scope changes are approved."
+    },
+    {
+      "id": "DEC-003",
+      "status": "blocking_final_product_copy",
+      "topic": "Which pack, approved product spelling/voice pronunciation, TDS and exact warm-up line/qualifiers should be used?",
+      "evidence": "SRC-003 p. 1; SRC-004 p. 4; SRC-011–013",
+      "owner": "Motul brand / technical approver via Product Owner",
+      "disposition": "Adopt brief title as working name, hold final art/claims/recording, use neutral generic education in concept exploration if approved."
+    },
+    {
+      "id": "DEC-004",
+      "status": "resolved_working_boundary",
+      "topic": "Use a separate illustrative four-cylinder model. A G 350 variant exists, but exact vehicle asset, engine fitment and oil eligibility are unproved.",
+      "evidence": "SRC-001 Step 0; SRC-014 p. 25; SRC-009",
+      "owner": "Product Owner / engineering reviewer",
+      "disposition": "Pair only with verified model-year/market/engine, approval and asset evidence."
+    },
+    {
+      "id": "DEC-005",
+      "status": "approval_required",
+      "topic": "Stage 1 baseline and conditional findings await explicit review prior to Stage 2.",
+      "evidence": "SRC-001 Stage 1 Review and Execution Control",
+      "owner": "Product Owner",
+      "disposition": "Approve scope and stated limits before starting concept ideation; no concept selected."
+    },
+    {
+      "id": "DEC-006",
+      "status": "important_non_blocking",
+      "topic": "Identify venue lighting, safe standing reach, promoter authorization/reset procedure, supported visitor boundaries and turnover practice.",
+      "evidence": "SRC-001 §§1,2.3–2.4; SRC-003 p. 1",
+      "owner": "Promoter lead / UI/UX / Tester",
+      "disposition": "Draft proposals later; validate authorization and recovery locally in a representative booth."
+    },
+    {
+      "id": "DEC-007",
+      "status": "important_non_blocking",
+      "topic": "Confirm source asset reuse, authorized rights, packaging/cockpit fit and labor availability.",
+      "evidence": "SRC-001 §1; SRC-005 p. 2; SRC-009",
+      "owner": "Product Owner / 3D designer",
+      "disposition": "Inventory files read-only; actual mesh, material and animation quality remains open. Confirm reuse before detailed design."
+    },
+    {
+      "id": "DEC-008",
+      "status": "deferred",
+      "topic": "Determine event build distribution and any entitlement policy while retaining completely offline runtime.",
+      "evidence": "SRC-001 §1; SRC-009 Android packaging keys",
+      "owner": "Product Owner / Developer",
+      "disposition": "Test approved distribution route. Setup/provisioning may be separate from offline visitor runtime."
+    },
+    {
+      "id": "DEC-009",
+      "status": "optional",
+      "topic": "Approval and visual capacity for a spectator output, high-cost transitions, and nonessential polish.",
+      "evidence": "SRC-001 §3; SRC-005 spectator annotations",
+      "owner": "Product Owner",
+      "disposition": "Only if P0 is stable. Spectator output separate from HMD movement."
+    },
+    {
+      "id": "DEC-010",
+      "status": "resolved_owner_baseline",
+      "topic": "Flexible duration supersedes 2–3 minutes as a fixed cap; one-time inactivity remains approximately 15–20 seconds.",
+      "evidence": "SRC-001 §1 and §2.3; SRC-002 Overview; SRC-004 p.4",
+      "owner": "Product Owner",
+      "disposition": "Use 2–3 minutes as a pilot comparison only; elapsed waits and turnover measured independently."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "QST-001",
+      "severity": "blocking build baseline",
+      "decision_id": "DEC-002",
+      "question": "Which Motul 5.8.4 project copy or branch is authoritative, or should the inspected 5.3.2 legacy copy be treated as the source for a separately authorized migration?",
+      "owner": "Product Owner"
+    },
+    {
+      "id": "QST-002",
+      "severity": "blocking final product copy and artwork",
+      "decision_id": "DEC-003",
+      "question": "Can Motul provide the activation-market approved pack/SKU, naming and pronunciation, target SKU TDS or claim evidence, and exact approved warm-up wording and qualifier?",
+      "owner": "Motul approver via Product Owner"
+    },
+    {
+      "id": "QST-003",
+      "severity": "blocking next stage",
+      "decision_id": "DEC-005",
+      "question": "Approve Stage 1 as a conditional baseline for Stage 2 concept exploration with a separately illustrative engine and product-copy/build gates still open?",
+      "owner": "Product Owner"
+    }
+  ],
+  "creative_concepts": [],
+  "gameplay_mechanics": [],
+  "experience_states": [],
+  "interactions": [],
+  "events": [],
+  "narrative_beats": [],
+  "scenes": [],
+  "screenplay_beats": [],
+  "voice_over_cues": [],
+  "storyboard_panels": [],
+  "cinematic_sequences": [],
+  "production_requirements": []
+}

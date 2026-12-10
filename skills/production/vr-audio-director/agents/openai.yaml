@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Audio Director"
+  short_description: "\u2014 VR Audio Director for enterprise XR"
+  default_prompt: "Use $vr-audio-director to review my approved XR inputs and produce the specialist handoff."

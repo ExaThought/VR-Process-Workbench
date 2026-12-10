@@ -1,0 +1,696 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 2 XR interaction design specification",
+  "description": "Validate shape with this schema. During review resolve IDs, walk logical transitions, confirm support and source scope, and compare both representations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "client_approval",
+    "sources",
+    "upstream_items",
+    "input_gaps",
+    "input_mappings",
+    "objects",
+    "interactions",
+    "states",
+    "transitions",
+    "events",
+    "feedback",
+    "recovery_matrix",
+    "acceptance_criteria",
+    "traceability",
+    "validation_and_decisions",
+    "specialist_handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "title",
+        "report_version",
+        "date",
+        "review_status",
+        "baseline_status",
+        "baseline_citations",
+        "target_hardware_and_runtime",
+        "audience",
+        "scope"
+      ],
+      "properties": {
+        "project_id": {"type":["string","null"],"minLength":1},
+        "title": {"type":"string","minLength":1},
+        "report_version": {"type":"string","minLength":1},
+        "date": {"type":"string","format":"date"},
+        "review_status": {"enum":["draft","self_reviewed","reviewed"]},
+        "baseline_status": {"enum":["approved","draft","unknown"]},
+        "baseline_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "target_hardware_and_runtime": {"type":["string","null"],"minLength":1},
+        "audience": {"type":"string","minLength":1},
+        "scope": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"baseline_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"baseline_citations":{"minItems":1}}
+      }
+    },
+    "client_approval": {"$ref":"#/$defs/approval"},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "upstream_items": {"type":"array","items":{"$ref":"#/$defs/upstream_item"}},
+    "input_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+    "input_mappings": {"type":"array","items":{"$ref":"#/$defs/input"},"minItems":1},
+    "objects": {"type":"array","items":{"$ref":"#/$defs/asset"},"minItems":1},
+    "interactions": {"type":"array","items":{"$ref":"#/$defs/interaction"},"minItems":1},
+    "states": {"type":"array","items":{"$ref":"#/$defs/state"},"minItems":1},
+    "transitions": {"type":"array","items":{"$ref":"#/$defs/transition"},"minItems":1},
+    "events": {"type":"array","items":{"$ref":"#/$defs/event"}},
+    "feedback": {"type":"array","items":{"$ref":"#/$defs/feedback"},"minItems":1},
+    "recovery_matrix": {"type":"array","items":{"$ref":"#/$defs/recovery"}},
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {"$ref":"#/$defs/acceptance"},
+      "minItems": 2,
+      "allOf": [
+        {"contains":{"properties":{"kind":{"const":"positive"}},"required":["kind"]}},
+        {"contains":{"properties":{"kind":{"const":"negative"}},"required":["kind"]}}
+      ]
+    },
+    "traceability": {"type":"array","items":{"$ref":"#/$defs/trace"}},
+    "validation_and_decisions": {"type":"array","items":{"$ref":"#/$defs/validation"}},
+    "specialist_handoff": {"type":"string","minLength":1}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","version","original_document_id","url_or_artifact","review_status","coverage"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "original_document_id": {"type":["string","null"],"minLength":1},
+        "url_or_artifact": {"type":["string","null"],"minLength":1},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id","kind","label","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1},
+        "kind": {"enum":["requirement","mechanic","experience_state","component","fact","constraint","other"]},
+        "label": {"type":"string","minLength":1},
+        "locator": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state","approver","version","scope","citations"],
+      "properties": {
+        "state": {"enum":["not_provided","pending","approved","rejected"]},
+        "approver": {"type":["string","null"],"minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"state":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {
+          "approver": {"type":"string","minLength":1},
+          "version": {"type":"string","minLength":1},
+          "scope": {"type":"string","minLength":1},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {
+          "approver": {"type":"null"},
+          "version": {"type":"null"},
+          "scope": {"type":"null"},
+          "citations": {"maxItems":0}
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "modality",
+        "target_context",
+        "action_and_target",
+        "confirmation_and_cancellation",
+        "support",
+        "citations",
+        "validation_or_limit"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:INP)-[0-9]{3,}$"},
+        "modality": {"enum":["hands","controller","gaze","facilitator","other"]},
+        "target_context": {"type":"string","minLength":1},
+        "action_and_target": {"type":"string","minLength":1},
+        "confirmation_and_cancellation": {"type":"string","minLength":1},
+        "support": {"enum":["verified","proposed","unavailable"]},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "validation_or_limit": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"support":{"const":"verified"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name","value","unit_or_datum","status","citations","validation_or_limits"],
+      "properties": {
+        "name": {"type":"string","minLength":1},
+        "value": {"anyOf":[{"type":["string","number"]},{"type":"null"}]},
+        "unit_or_datum": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["verified","proposed","unknown"]},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "validation_or_limits": {"type":"string","minLength":1}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"const":"verified"}}
+          },
+          "then": {
+            "properties": {
+              "value": {"type":["string","number"]},
+              "unit_or_datum": {"type":"string","minLength":1},
+              "citations": {"minItems":1}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"unknown"}}
+          },
+          "then": {
+            "properties": {"value":{"type":"null"}}
+          }
+        }
+      ]
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "component_refs",
+        "geometry_and_reference_frame",
+        "grab_and_handle_locations",
+        "interaction_surfaces_and_contacts",
+        "pivot_and_movement_axes",
+        "rotation_or_travel_limits",
+        "collision_proxy_intent",
+        "alignment_and_snap_anchors",
+        "attachment_and_animation_dependencies",
+        "parameters"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:OBJ)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "component_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "geometry_and_reference_frame": {"type":"string","minLength":1},
+        "grab_and_handle_locations": {"type":"string","minLength":1},
+        "interaction_surfaces_and_contacts": {"type":"string","minLength":1},
+        "pivot_and_movement_axes": {"type":"string","minLength":1},
+        "rotation_or_travel_limits": {"type":"string","minLength":1},
+        "collision_proxy_intent": {"type":"string","minLength":1},
+        "alignment_and_snap_anchors": {"type":"string","minLength":1},
+        "attachment_and_animation_dependencies": {"type":"string","minLength":1},
+        "parameters": {"type":"array","items":{"$ref":"#/$defs/parameter"}}
+      }
+    },
+    "interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "design_status",
+        "approval_citations",
+        "requirement_refs",
+        "mechanic_refs",
+        "experience_state_refs",
+        "target_object_id",
+        "input_ids",
+        "user_objective",
+        "preconditions",
+        "discoverability",
+        "activation_condition",
+        "physical_action",
+        "object_response",
+        "movement_constraints",
+        "alignment_requirements",
+        "valid_completion",
+        "invalid_behavior",
+        "cancellation",
+        "release",
+        "reset",
+        "tracking_loss_and_recovery",
+        "estimated_duration",
+        "accessibility",
+        "technical_validation_ids",
+        "entry_state_id",
+        "state_ids",
+        "transition_ids",
+        "event_ids",
+        "feedback_ids",
+        "recovery_ids",
+        "positive_acceptance_ids",
+        "negative_acceptance_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "category": {
+          "enum": [
+            "touch",
+            "hover",
+            "pinch",
+            "grab",
+            "release",
+            "drag",
+            "rotate",
+            "push",
+            "pull",
+            "slide",
+            "press",
+            "twist",
+            "insert",
+            "remove",
+            "align",
+            "snap",
+            "pour",
+            "connect",
+            "disconnect",
+            "screw",
+            "unscrew",
+            "tool_use",
+            "two_handed",
+            "spatial_ui",
+            "gaze",
+            "inspection",
+            "placement",
+            "gesture",
+            "other"
+          ]
+        },
+        "design_status": {"enum":["proposed","provisional","approved"]},
+        "approval_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "mechanic_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "experience_state_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "target_object_id": {"type":"string","pattern":"^(?:OBJ)-[0-9]{3,}$"},
+        "input_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:INP)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "user_objective": {"type":"string","minLength":1},
+        "preconditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "discoverability": {"type":"string","minLength":1},
+        "activation_condition": {"type":"string","minLength":1},
+        "physical_action": {"type":"string","minLength":1},
+        "object_response": {"type":"string","minLength":1},
+        "movement_constraints": {"type":"string","minLength":1},
+        "alignment_requirements": {"type":"string","minLength":1},
+        "valid_completion": {"type":"string","minLength":1},
+        "invalid_behavior": {"type":"string","minLength":1},
+        "cancellation": {"type":"string","minLength":1},
+        "release": {"type":"string","minLength":1},
+        "reset": {"type":"string","minLength":1},
+        "tracking_loss_and_recovery": {"type":"string","minLength":1},
+        "estimated_duration": {"$ref":"#/$defs/duration"},
+        "accessibility": {"type":"array","items":{"type":"string","minLength":1}},
+        "technical_validation_ids": {"type":"array","items":{"type":"string","pattern":"^(?:VAL)-[0-9]{3,}$"},"uniqueItems":true},
+        "entry_state_id": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+        "state_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "transition_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:ITR)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "event_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVT)-[0-9]{3,}$"},"uniqueItems":true},
+        "feedback_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:FDB)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "recovery_ids": {"type":"array","items":{"type":"string","pattern":"^(?:REC)-[0-9]{3,}$"},"uniqueItems":true},
+        "positive_acceptance_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "negative_acceptance_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "if": {
+        "properties": {"design_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"approval_citations":{"minItems":1}}
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_seconds","maximum_seconds","basis","conditions","citations"],
+      "properties": {
+        "minimum_seconds": {"type":["number","null"],"minimum":0},
+        "maximum_seconds": {"type":["number","null"],"minimum":0},
+        "basis": {"enum":["estimate","measured","unknown"]},
+        "conditions": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"basis":{"const":"unknown"}}
+          },
+          "then": {
+            "properties": {"minimum_seconds":{"type":"null"},"maximum_seconds":{"type":"null"}}
+          },
+          "else": {
+            "anyOf": [
+              {
+                "properties": {"minimum_seconds":{"type":"number"}}
+              },
+              {
+                "properties": {"maximum_seconds":{"type":"number"}}
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {"basis":{"const":"measured"}}
+          },
+          "then": {
+            "properties": {"citations":{"minItems":1}}
+          }
+        }
+      ]
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_id",
+        "name",
+        "mode",
+        "entry",
+        "enabled_actions",
+        "ownership_and_pose",
+        "presentation_intent",
+        "exit_condition"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "mode": {
+          "enum": [
+            "disabled",
+            "available",
+            "highlighted",
+            "hovered",
+            "selected",
+            "grabbed",
+            "manipulating",
+            "validation_pending",
+            "completed",
+            "invalid",
+            "cancelled",
+            "paused",
+            "resetting",
+            "other"
+          ]
+        },
+        "entry": {"type":"string","minLength":1},
+        "enabled_actions": {"type":"array","items":{"type":"string","minLength":1}},
+        "ownership_and_pose": {"type":"string","minLength":1},
+        "presentation_intent": {"type":"string","minLength":1},
+        "exit_condition": {"type":"string","minLength":1}
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_id",
+        "from_state_id",
+        "to_state_id",
+        "trigger",
+        "guard",
+        "effect",
+        "precedence_and_retention",
+        "event_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:ITR)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "from_state_id": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+        "to_state_id": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+        "trigger": {"type":"string","minLength":1},
+        "guard": {"type":"string","minLength":1},
+        "effect": {"type":"string","minLength":1},
+        "precedence_and_retention": {"type":"string","minLength":1},
+        "event_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVT)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","interaction_id","meaning","kind","emission_boundary","multiplicity","payload_intent"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:EVT)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "meaning": {"type":"string","minLength":1},
+        "kind": {"enum":["commit","input","state_change","interruption","recovery","reset"]},
+        "emission_boundary": {"type":"string","minLength":1},
+        "multiplicity": {"type":"string","minLength":1},
+        "payload_intent": {"type":"string","minLength":1}
+      }
+    },
+    "haptics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status","physical_intent","input_id","citations"],
+      "properties": {
+        "status": {"enum":["not_used","unverified","verified"]},
+        "physical_intent": {"type":["string","null"],"minLength":1},
+        "input_id": {"anyOf":[{"type":"string","pattern":"^(?:INP)-[0-9]{3,}$"},{"type":"null"}]},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"verified"}}
+      },
+      "then": {
+        "properties": {
+          "physical_intent": {"type":"string","minLength":1},
+          "input_id": {"type":"string","pattern":"^(?:INP)-[0-9]{3,}$"},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {"physical_intent":{"type":"null"}}
+      }
+    },
+    "feedback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_id",
+        "trigger_refs",
+        "meaning",
+        "visual_intent",
+        "audio_intent",
+        "animation_intent",
+        "haptics",
+        "accessibility_equivalent"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:FDB)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "trigger_refs": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:IST|ITR|EVT)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "meaning": {"type":"string","minLength":1},
+        "visual_intent": {"type":["string","null"],"minLength":1},
+        "audio_intent": {"type":["string","null"],"minLength":1},
+        "animation_intent": {"type":["string","null"],"minLength":1},
+        "haptics": {"$ref":"#/$defs/haptics"},
+        "accessibility_equivalent": {"type":"string","minLength":1}
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_id",
+        "condition",
+        "affected_states",
+        "transition_ids",
+        "immediate_response",
+        "retained_state_and_events",
+        "retry_or_exit",
+        "validation_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:REC)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "condition": {"type":"string","minLength":1},
+        "affected_states": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:IST)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "transition_ids": {"type":"array","items":{"type":"string","pattern":"^(?:ITR)-[0-9]{3,}$"},"uniqueItems":true},
+        "immediate_response": {"type":"string","minLength":1},
+        "retained_state_and_events": {"type":"string","minLength":1},
+        "retry_or_exit": {"type":"string","minLength":1},
+        "validation_ids": {"type":"array","items":{"type":"string","pattern":"^(?:VAL)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "interaction_id",
+        "kind",
+        "setup",
+        "stimulus",
+        "expected_state_and_object_response",
+        "expected_feedback",
+        "event_expectation",
+        "expected_events",
+        "test_state",
+        "test_evidence",
+        "limits"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+        "interaction_id": {"type":"string","pattern":"^(?:INT)-[0-9]{3,}$"},
+        "kind": {"enum":["positive","negative"]},
+        "setup": {"type":"string","minLength":1},
+        "stimulus": {"type":"string","minLength":1},
+        "expected_state_and_object_response": {"type":"string","minLength":1},
+        "expected_feedback": {"type":"string","minLength":1},
+        "event_expectation": {"type":"string","minLength":1},
+        "expected_events": {"type":"array","items":{"type":"string","pattern":"^(?:EVT)-[0-9]{3,}$"},"uniqueItems":true},
+        "test_state": {"enum":["planned","passed","failed","blocked"]},
+        "test_evidence": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "limits": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"test_state":{"enum":["passed","failed"]}}
+      },
+      "then": {
+        "properties": {"test_evidence":{"minItems":1}}
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["upstream_refs","design_ids","response","coverage","verification"],
+      "properties": {
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true,"minItems":1},
+        "design_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:OBJ|INP|INT|IST|ITR|EVT|FDB|REC|AC|VAL)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "response": {"type":"string","minLength":1},
+        "coverage": {"enum":["addressed_in_design","conditional","conflicting","open","out_of_scope"]},
+        "verification": {"type":"string","minLength":1}
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","kind","question","related_ids","owner","status","closure_evidence","citations"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:VAL)-[0-9]{3,}$"},
+        "kind": {"enum":["poc","review","decision"]},
+        "question": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:OBJ|INP|INT|IST|ITR|EVT|FDB|REC|AC)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "owner": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["open","blocked","resolved"]},
+        "closure_evidence": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"resolved"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    }
+  }
+}

@@ -1,0 +1,853 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VR discovery feasibility assessment",
+  "description": "Structural contract. Verify source-qualified identifier integrity, applicable evidence, matching report-approval version and scope, and decision-gate consistency.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "client_approval",
+    "executive_summary",
+    "sources",
+    "upstream_items",
+    "upstream_traceability",
+    "supporting_items",
+    "targets",
+    "evidence",
+    "assumptions",
+    "unresolved_questions",
+    "requirement_matrix",
+    "assessment_findings",
+    "team_and_tool_capabilities",
+    "dependencies",
+    "risks",
+    "alternatives",
+    "proof_of_concept_backlog",
+    "scope_recommendations",
+    "gates",
+    "decision"
+  ],
+  "properties": {
+    "schema_version": {"const":"2.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "project_id",
+        "revision",
+        "assessment_date",
+        "review_status",
+        "objective",
+        "decision_requested",
+        "budget_context",
+        "schedule_context"
+      ],
+      "properties": {
+        "title": {"type":"string","minLength":1},
+        "project_id": {"type":["string","null"],"minLength":1},
+        "revision": {"type":"string","minLength":1},
+        "assessment_date": {"type":"string","format":"date"},
+        "review_status": {"enum":["draft","self_reviewed","reviewed"]},
+        "objective": {"type":"string","minLength":1},
+        "decision_requested": {"type":"string","minLength":1},
+        "budget_context": {"type":["string","null"],"minLength":1},
+        "schedule_context": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "client_approval": {"$ref":"#/$defs/client_approval"},
+    "executive_summary": {"type":"string","minLength":1},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "upstream_items": {"type":"array","items":{"$ref":"#/$defs/upstream_item"}},
+    "upstream_traceability": {"type":"array","items":{"$ref":"#/$defs/upstream_trace"}},
+    "supporting_items": {"type":"array","items":{"$ref":"#/$defs/supporting_item"}},
+    "targets": {"type":"array","items":{"$ref":"#/$defs/target"}},
+    "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}},
+    "assumptions": {"type":"array","items":{"$ref":"#/$defs/assumption"}},
+    "unresolved_questions": {"type":"array","items":{"$ref":"#/$defs/question"}},
+    "requirement_matrix": {"type":"array","items":{"$ref":"#/$defs/requirement"}},
+    "assessment_findings": {"type":"array","items":{"$ref":"#/$defs/assessment"}},
+    "team_and_tool_capabilities": {"type":"array","items":{"$ref":"#/$defs/capability"}},
+    "dependencies": {"type":"array","items":{"$ref":"#/$defs/dependency"}},
+    "risks": {"type":"array","items":{"$ref":"#/$defs/risk"}},
+    "alternatives": {"type":"array","items":{"$ref":"#/$defs/alternative"}},
+    "proof_of_concept_backlog": {"type":"array","items":{"$ref":"#/$defs/poc"}},
+    "scope_recommendations": {"type":"array","items":{"$ref":"#/$defs/scope"}},
+    "gates": {"type":"array","items":{"$ref":"#/$defs/gate"}},
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recommendation",
+        "scope",
+        "basis",
+        "decision_authority",
+        "approval_state",
+        "approval_evidence_ids",
+        "can_proceed",
+        "gated_work",
+        "gate_ids"
+      ],
+      "properties": {
+        "recommendation": {"enum":["go","conditional_go","no_go"]},
+        "scope": {"type":"string","minLength":1},
+        "basis": {"type":"string","minLength":1},
+        "decision_authority": {"type":"string","minLength":1},
+        "approval_state": {"enum":["pending","approved","rejected","not_requested"]},
+        "approval_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "can_proceed": {"type":"array","items":{"type":"string","minLength":1}},
+        "gated_work": {"type":"array","items":{"type":"string","minLength":1}},
+        "gate_ids": {"type":"array","items":{"type":"string","pattern":"^(?:GAT)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"recommendation":{"const":"conditional_go"}}
+          },
+          "then": {
+            "properties": {"gate_ids":{"minItems":1},"can_proceed":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"approval_state":{"enum":["approved","rejected"]}}
+          },
+          "then": {
+            "properties": {"approval_evidence_ids":{"minItems":1}}
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "upstream_document_id",
+        "kind",
+        "authority",
+        "document_version",
+        "document_date",
+        "url",
+        "reference",
+        "accessed_on",
+        "review_status",
+        "coverage"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "upstream_document_id": {"type":["string","null"],"minLength":1},
+        "kind": {"type":"string","minLength":1},
+        "authority": {"type":["string","null"],"minLength":1},
+        "document_version": {"type":["string","null"],"minLength":1},
+        "document_date": {"type":["string","null"],"minLength":1},
+        "url": {"anyOf":[{"type":"string","format":"uri"},{"type":"null"}]},
+        "reference": {"type":["string","null"],"minLength":1},
+        "accessed_on": {"anyOf":[{"type":"string","format":"date"},{"type":"null"}]},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1},
+        "page": {"type":"string","minLength":1},
+        "section": {"type":"string","minLength":1},
+        "timestamp": {"type":"string","minLength":1},
+        "url": {"type":"string","format":"uri"}
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement","citations"],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"},"minItems":1}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "finding",
+        "status",
+        "origin",
+        "basis_type",
+        "target_ids",
+        "conditions_and_limits",
+        "citations",
+        "positions"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+        "finding": {"type":"string","minLength":1},
+        "status": {"enum":["confirmed_fact","assumption","inference","recommendation","conflicting","unknown"]},
+        "origin": {"enum":["project_input","external_research","analyst_judgment"]},
+        "basis_type": {"enum":["documented","measured","reported","analyst_reasoning","none"]},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "conditions_and_limits": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "positions": {"type":"array","items":{"$ref":"#/$defs/position"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"enum":["confirmed_fact","inference"]}}
+          },
+          "then": {
+            "properties": {"citations":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"confirmed_fact"}}
+          },
+          "then": {
+            "properties": {"basis_type":{"enum":["documented","measured","reported"]}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"origin":{"const":"external_research"}}
+          },
+          "then": {
+            "properties": {"citations":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"conflicting"}}
+          },
+          "then": {
+            "properties": {"positions":{"minItems":2}}
+          }
+        }
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "device",
+        "os_and_runtime",
+        "engine_and_version",
+        "render_path_and_api",
+        "deployment",
+        "operating_context",
+        "target_refresh_hz",
+        "constraints"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},
+        "device": {"type":["string","null"],"minLength":1},
+        "os_and_runtime": {"type":["string","null"],"minLength":1},
+        "engine_and_version": {"type":["string","null"],"minLength":1},
+        "render_path_and_api": {"type":["string","null"],"minLength":1},
+        "deployment": {"type":["string","null"],"minLength":1},
+        "operating_context": {"type":["string","null"],"minLength":1},
+        "target_refresh_hz": {"type":["number","null"],"exclusiveMinimum":0},
+        "constraints": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "upstream_requirement_refs",
+        "statement",
+        "criticality",
+        "baseline_status",
+        "requirement_sources",
+        "target_ids",
+        "classification",
+        "basis",
+        "evidence_ids",
+        "conditions_or_gaps",
+        "risk_ids",
+        "dependency_ids",
+        "poc_ids",
+        "alternative_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},
+        "upstream_requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "statement": {"type":"string","minLength":1},
+        "criticality": {"type":["string","null"],"minLength":1},
+        "baseline_status": {"enum":["approved","requested","proposed","inferred","unknown"]},
+        "requirement_sources": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "classification": {
+          "enum": [
+            "feasible",
+            "feasible_with_conditions",
+            "requires_proof_of_concept",
+            "high_risk",
+            "not_feasible_under_current_constraints",
+            "unknown"
+          ]
+        },
+        "basis": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "conditions_or_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+        "risk_ids": {"type":"array","items":{"type":"string","pattern":"^(?:RSK)-[0-9]{3,}$"},"uniqueItems":true},
+        "dependency_ids": {"type":"array","items":{"type":"string","pattern":"^(?:DEP)-[0-9]{3,}$"},"uniqueItems":true},
+        "poc_ids": {"type":"array","items":{"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},"uniqueItems":true},
+        "alternative_ids": {"type":"array","items":{"type":"string","pattern":"^(?:ALT)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "classification": {"enum":["feasible","feasible_with_conditions","not_feasible_under_current_constraints"]}
+            }
+          },
+          "then": {
+            "properties": {"evidence_ids":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "classification": {"enum":["unknown","feasible_with_conditions","not_feasible_under_current_constraints"]}
+            }
+          },
+          "then": {
+            "properties": {"conditions_or_gaps":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"classification":{"const":"requires_proof_of_concept"}}
+          },
+          "then": {
+            "properties": {"poc_ids":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"classification":{"const":"high_risk"}}
+          },
+          "then": {
+            "properties": {"risk_ids":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"baseline_status":{"enum":["approved","requested","proposed"]}}
+          },
+          "then": {
+            "properties": {"requirement_sources":{"minItems":1}}
+          }
+        }
+      ]
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","area","finding","assessment_ids","evidence_ids","next_step"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:ASM)-[0-9]{3,}$"},
+        "area": {
+          "enum": [
+            "hardware",
+            "engine_and_software",
+            "visual_quality",
+            "interaction",
+            "assets",
+            "performance",
+            "team_capability",
+            "production_complexity",
+            "commercial_and_schedule"
+          ]
+        },
+        "finding": {"type":"string","minLength":1},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "next_step": {"type":"string","minLength":1}
+      }
+    },
+    "capability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "workstream",
+        "assessment_ids",
+        "needed_capability_and_availability",
+        "status",
+        "current_evidence",
+        "evidence_ids",
+        "gap_and_schedule_impact",
+        "mitigation",
+        "responsible_role"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CAP)-[0-9]{3,}$"},
+        "workstream": {"type":"string","minLength":1},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "needed_capability_and_availability": {"type":"string","minLength":1},
+        "status": {"enum":["covered","partial","gap","unknown"]},
+        "current_evidence": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "gap_and_schedule_impact": {"type":"string","minLength":1},
+        "mitigation": {"type":"string","minLength":1},
+        "responsible_role": {"type":"string","minLength":1}
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","description","status","assessment_ids","affected_work","owner","closure","evidence_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DEP)-[0-9]{3,}$"},
+        "description": {"type":"string","minLength":1},
+        "status": {"enum":["open","satisfied","blocked"]},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "affected_work": {"type":"string","minLength":1},
+        "owner": {"type":"string","minLength":1},
+        "closure": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "risk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "upstream_requirement_refs",
+        "assessment_ids",
+        "project_constraint_if_unlinked",
+        "description",
+        "root_cause_and_basis",
+        "likelihood",
+        "impact",
+        "severity",
+        "mitigation",
+        "validation_method",
+        "responsible_role",
+        "ownership_status",
+        "evidence_ids",
+        "poc_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:RSK)-[0-9]{3,}$"},
+        "upstream_requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "project_constraint_if_unlinked": {"type":["string","null"],"minLength":1},
+        "description": {"type":"string","minLength":1},
+        "root_cause_and_basis": {"type":"string","minLength":1},
+        "likelihood": {"enum":["low","medium","high","unknown"]},
+        "impact": {"enum":["low","medium","high","unknown"]},
+        "severity": {"enum":["low","medium","high","critical","pending"]},
+        "mitigation": {"type":"string","minLength":1},
+        "validation_method": {"type":"string","minLength":1},
+        "responsible_role": {"type":"string","minLength":1},
+        "ownership_status": {"enum":["confirmed","provisional"]},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "poc_ids": {"type":"array","items":{"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "anyOf": [
+        {
+          "properties": {"upstream_requirement_refs":{"minItems":1}}
+        },
+        {
+          "properties": {"assessment_ids":{"minItems":1}}
+        },
+        {
+          "properties": {"project_constraint_if_unlinked":{"type":"string","minLength":1}}
+        }
+      ],
+      "if": {
+        "anyOf": [
+          {
+            "properties": {"likelihood":{"const":"unknown"}}
+          },
+          {
+            "properties": {"impact":{"const":"unknown"}}
+          }
+        ]
+      },
+      "then": {
+        "properties": {"severity":{"const":"pending"}}
+      },
+      "else": {
+        "properties": {"severity":{"not":{"const":"pending"}}}
+      }
+    },
+    "alternative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "option",
+        "preserved_assessment_ids",
+        "changed_assessment_ids",
+        "scope_change",
+        "tradeoffs",
+        "approval_status",
+        "approval_owner",
+        "approval_evidence_ids",
+        "evidence_ids",
+        "next_validation"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:ALT)-[0-9]{3,}$"},
+        "option": {"type":"string","minLength":1},
+        "preserved_assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "changed_assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "scope_change": {"type":["string","null"],"minLength":1},
+        "tradeoffs": {"type":"string","minLength":1},
+        "approval_status": {"enum":["proposed","approved","rejected"]},
+        "approval_owner": {"type":["string","null"],"minLength":1},
+        "approval_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "next_validation": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"approval_status":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {"approval_owner":{"type":"string","minLength":1},"approval_evidence_ids":{"minItems":1}}
+      }
+    },
+    "poc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "question",
+        "assessment_ids",
+        "risk_ids",
+        "target_ids",
+        "fixture_and_baseline",
+        "procedure",
+        "observations_and_artifacts",
+        "acceptance_status",
+        "acceptance_criteria",
+        "pending_criteria",
+        "decision_rule",
+        "responsible_role",
+        "dependency_ids",
+        "status",
+        "blocker",
+        "results",
+        "result_evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},
+        "order": {"type":"integer","minimum":1},
+        "question": {"type":"string","minLength":1},
+        "assessment_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "risk_ids": {"type":"array","items":{"type":"string","pattern":"^(?:RSK)-[0-9]{3,}$"},"uniqueItems":true},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "fixture_and_baseline": {"type":"string","minLength":1},
+        "procedure": {"type":"array","items":{"type":"string","minLength":1},"minItems":1},
+        "observations_and_artifacts": {"type":"array","items":{"type":"string","minLength":1},"minItems":1},
+        "acceptance_status": {"enum":["defined","partial","pending"]},
+        "acceptance_criteria": {"type":"array","items":{"type":"string","minLength":1}},
+        "pending_criteria": {"type":"array","items":{"type":"string","minLength":1}},
+        "decision_rule": {"type":"string","minLength":1},
+        "responsible_role": {"type":"string","minLength":1},
+        "dependency_ids": {"type":"array","items":{"type":"string","pattern":"^(?:DEP)-[0-9]{3,}$"},"uniqueItems":true},
+        "status": {"enum":["proposed","running","blocked","completed"]},
+        "blocker": {"type":["string","null"],"minLength":1},
+        "results": {"type":["string","null"],"minLength":1},
+        "result_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"const":"completed"}}
+          },
+          "then": {
+            "properties": {"results":{"type":"string","minLength":1},"result_evidence_ids":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"blocked"}}
+          },
+          "then": {
+            "properties": {"blocker":{"type":"string","minLength":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"proposed"}}
+          },
+          "then": {
+            "properties": {"results":{"type":"null"},"result_evidence_ids":{"maxItems":0}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"acceptance_status":{"const":"pending"}}
+          },
+          "then": {
+            "properties": {"acceptance_criteria":{"maxItems":0},"pending_criteria":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"acceptance_status":{"const":"partial"}}
+          },
+          "then": {
+            "properties": {"acceptance_criteria":{"minItems":1},"pending_criteria":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"acceptance_status":{"const":"defined"}}
+          },
+          "then": {
+            "properties": {"acceptance_criteria":{"minItems":1},"pending_criteria":{"maxItems":0}}
+          }
+        }
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "action",
+        "recommendation",
+        "assessment_ids",
+        "basis",
+        "approval_owner",
+        "approval_status",
+        "approval_evidence_ids",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SCP)-[0-9]{3,}$"},
+        "action": {"enum":["retain","stage","substitute","defer","investigate"]},
+        "recommendation": {"type":"string","minLength":1},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "basis": {"type":"string","minLength":1},
+        "approval_owner": {"type":["string","null"],"minLength":1},
+        "approval_status": {"enum":["proposed","approved","rejected"]},
+        "approval_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"approval_status":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {"approval_owner":{"type":"string","minLength":1},"approval_evidence_ids":{"minItems":1}}
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "condition",
+        "assessment_ids",
+        "dependency_ids",
+        "poc_ids",
+        "gated_work",
+        "closure_criterion",
+        "owner",
+        "status",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:GAT)-[0-9]{3,}$"},
+        "condition": {"type":"string","minLength":1},
+        "assessment_ids": {"type":"array","items":{"type":"string","pattern":"^(?:FEA)-[0-9]{3,}$"},"uniqueItems":true},
+        "dependency_ids": {"type":"array","items":{"type":"string","pattern":"^(?:DEP)-[0-9]{3,}$"},"uniqueItems":true},
+        "poc_ids": {"type":"array","items":{"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},"uniqueItems":true},
+        "gated_work": {"type":"string","minLength":1},
+        "closure_criterion": {"type":"string","minLength":1},
+        "owner": {"type":"string","minLength":1},
+        "status": {"enum":["open","satisfied","blocked"]},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"status":{"const":"satisfied"}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "upstream_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id","kind","label","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1},
+        "kind": {
+          "enum": [
+            "requirement",
+            "component",
+            "reference",
+            "research_finding",
+            "assumption",
+            "risk",
+            "unresolved_question",
+            "other"
+          ]
+        },
+        "label": {"type":"string","minLength":1},
+        "locator": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "upstream_trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local_id","upstream_refs"],
+      "properties": {
+        "local_id": {
+          "type": "string",
+          "pattern": "^(?:TGT|FEA|EVD|CMP|REF|ASN|QST|ASM|CAP|DEP|RSK|ALT|POC|SCP|GAT)-[0-9]{3,}$"
+        },
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"minItems":1,"uniqueItems":true}
+      }
+    },
+    "supporting_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","kind","label","citations","evidence_ids","limits"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CMP|REF)-[0-9]{3,}$"},
+        "kind": {"enum":["component","reference"]},
+        "label": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "limits": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"kind":{"const":"component"}}
+      },
+      "then": {
+        "properties": {"id":{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"}}
+      },
+      "else": {
+        "properties": {"id":{"type":"string","pattern":"^(?:REF)-[0-9]{3,}$"}}
+      }
+    },
+    "assumption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","statement","status","impact","validation_needed","owner","evidence_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:ASN)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "status": {"enum":["unverified","verified","invalidated"]},
+        "impact": {"type":"string","minLength":1},
+        "validation_needed": {"type":"string","minLength":1},
+        "owner": {"type":["string","null"],"minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"status":{"enum":["verified","invalidated"]}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "question",
+        "status",
+        "decision_impact",
+        "next_evidence_or_action",
+        "owner",
+        "related_ids",
+        "resolution",
+        "resolution_evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:QST)-[0-9]{3,}$"},
+        "question": {"type":"string","minLength":1},
+        "status": {"enum":["open","blocked","resolved"]},
+        "decision_impact": {"type":"string","minLength":1},
+        "next_evidence_or_action": {"type":"string","minLength":1},
+        "owner": {"type":["string","null"],"minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:SRC|TGT|FEA|EVD|CMP|REF|ASN|QST|ASM|CAP|DEP|RSK|ALT|POC|SCP|GAT)-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "resolution": {"type":["string","null"],"minLength":1},
+        "resolution_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"status":{"const":"resolved"}}
+      },
+      "then": {
+        "properties": {"resolution":{"type":"string","minLength":1},"resolution_evidence_ids":{"minItems":1}}
+      },
+      "else": {
+        "properties": {"resolution":{"type":"null"},"resolution_evidence_ids":{"maxItems":0}}
+      }
+    },
+    "client_approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status","approved_or_rejected_by","report_version","scope","evidence"],
+      "properties": {
+        "status": {"enum":["not_provided","pending","approved","rejected"]},
+        "approved_or_rejected_by": {"type":["string","null"],"minLength":1},
+        "report_version": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {
+          "approved_or_rejected_by": {"type":"string","minLength":1},
+          "report_version": {"type":"string","minLength":1},
+          "scope": {"type":"string","minLength":1},
+          "evidence": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {
+          "approved_or_rejected_by": {"type":"null"},
+          "report_version": {"type":"null"},
+          "scope": {"type":"null"},
+          "evidence": {"maxItems":0}
+        }
+      }
+    }
+  }
+}

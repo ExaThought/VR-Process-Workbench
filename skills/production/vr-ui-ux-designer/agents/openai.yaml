@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR UI/UX Designer"
+  short_description: "VR UI/UX Designer for enterprise XR"
+  default_prompt: "Use $vr-ui-ux-designer to design production-ready spatial XR interfaces for my approved XR project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Gameplay Developer"
+  short_description: "Unreal Gameplay Developer for enterprise XR"
+  default_prompt: "Use $unreal-gameplay-developer to implement Unreal interactions and approved progression for my approved XR project."

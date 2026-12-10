@@ -1,0 +1,559 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 2 VR experience design specification",
+  "description": "Validate shape with this schema, run check_journey.py for graph integrity, and walk the guards and exceptional flows with representative inputs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "client_approval",
+    "sources",
+    "upstream_items",
+    "input_gaps",
+    "starting_conditions",
+    "success_and_early_exit",
+    "entry_state_id",
+    "phases",
+    "states",
+    "transitions",
+    "journey_paths",
+    "onboarding",
+    "offboarding",
+    "session_reset",
+    "facilitator_assistance",
+    "exception_and_recovery",
+    "accessibility_and_comfort",
+    "timing_budget",
+    "timing_paths",
+    "acceptance_criteria",
+    "traceability",
+    "validation_and_decisions",
+    "specialist_handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "title",
+        "report_version",
+        "date",
+        "review_status",
+        "baseline_status",
+        "baseline_citations",
+        "user_outcome",
+        "audience",
+        "hardware_and_input",
+        "operating_context",
+        "session_constraints"
+      ],
+      "properties": {
+        "project_id": {"type":["string","null"],"minLength":1},
+        "title": {"type":"string","minLength":1},
+        "report_version": {"type":"string","minLength":1},
+        "date": {"type":"string","format":"date"},
+        "review_status": {"enum":["draft","self_reviewed","reviewed"]},
+        "baseline_status": {"enum":["approved","draft","unknown"]},
+        "baseline_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "user_outcome": {"type":"string","minLength":1},
+        "audience": {"type":"string","minLength":1},
+        "hardware_and_input": {"type":["string","null"],"minLength":1},
+        "operating_context": {"type":["string","null"],"minLength":1},
+        "session_constraints": {"type":["string","null"],"minLength":1}
+      },
+      "if": {
+        "properties": {"baseline_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"baseline_citations":{"minItems":1}}
+      }
+    },
+    "client_approval": {"$ref":"#/$defs/approval"},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "upstream_items": {"type":"array","items":{"$ref":"#/$defs/upstream_item"}},
+    "input_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+    "starting_conditions": {"type":"string","minLength":1},
+    "success_and_early_exit": {"type":"string","minLength":1},
+    "entry_state_id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+    "phases": {"type":"array","items":{"$ref":"#/$defs/phase"},"minItems":1},
+    "states": {"type":"array","items":{"$ref":"#/$defs/state"},"minItems":1},
+    "transitions": {"type":"array","items":{"$ref":"#/$defs/transition"},"minItems":1},
+    "journey_paths": {"type":"array","items":{"$ref":"#/$defs/journey"},"minItems":1},
+    "onboarding": {"type":"string","minLength":1},
+    "offboarding": {"type":"string","minLength":1},
+    "session_reset": {"type":"string","minLength":1},
+    "facilitator_assistance": {"type":["string","null"],"minLength":1},
+    "exception_and_recovery": {"type":"array","items":{"$ref":"#/$defs/recovery"}},
+    "accessibility_and_comfort": {"type":"array","items":{"$ref":"#/$defs/accessibility"},"minItems":1},
+    "timing_budget": {"type":"array","items":{"$ref":"#/$defs/timing"},"minItems":1},
+    "timing_paths": {
+      "type": "array",
+      "items": {"$ref":"#/$defs/timing_path"},
+      "minItems": 3,
+      "allOf": [
+        {"contains":{"properties":{"kind":{"const":"fast"}},"required":["kind"]}},
+        {"contains":{"properties":{"kind":{"const":"normal"}},"required":["kind"]}},
+        {"contains":{"properties":{"kind":{"const":"slow"}},"required":["kind"]}}
+      ]
+    },
+    "acceptance_criteria": {"type":"array","items":{"$ref":"#/$defs/acceptance"},"minItems":1},
+    "traceability": {"type":"array","items":{"$ref":"#/$defs/trace"}},
+    "validation_and_decisions": {"type":"array","items":{"$ref":"#/$defs/validation"}},
+    "specialist_handoff": {"type":"string","minLength":1}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","version","original_document_id","url_or_artifact","review_status","coverage"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "original_document_id": {"type":["string","null"],"minLength":1},
+        "url_or_artifact": {"type":["string","null"],"minLength":1},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id","kind","label","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1},
+        "kind": {
+          "enum": ["requirement","objective","concept","pillar","mechanic","phase","fact","constraint","other"]
+        },
+        "label": {"type":"string","minLength":1},
+        "locator": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state","approver","version","scope","citations"],
+      "properties": {
+        "state": {"enum":["not_provided","pending","approved","rejected"]},
+        "approver": {"type":["string","null"],"minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"state":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {
+          "approver": {"type":"string","minLength":1},
+          "version": {"type":"string","minLength":1},
+          "scope": {"type":"string","minLength":1},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {
+          "approver": {"type":"null"},
+          "version": {"type":"null"},
+          "scope": {"type":"null"},
+          "citations": {"maxItems":0}
+        }
+      }
+    },
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "purpose",
+        "requirement_refs",
+        "pillar_refs",
+        "environment",
+        "emotional_intent",
+        "user_objective",
+        "entry_conditions",
+        "available_actions",
+        "mechanic_refs",
+        "information_communicated",
+        "required_observations",
+        "completion_condition",
+        "automatic_progression",
+        "branch_conditions",
+        "recovery_conditions",
+        "transition_behavior",
+        "estimated_duration_and_basis",
+        "acceptance_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PHS)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "purpose": {"type":"string","minLength":1},
+        "requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "pillar_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "environment": {"type":"string","minLength":1},
+        "emotional_intent": {"type":"string","minLength":1},
+        "user_objective": {"type":"string","minLength":1},
+        "entry_conditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "available_actions": {"type":"array","items":{"type":"string","minLength":1}},
+        "mechanic_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "information_communicated": {"type":"array","items":{"type":"string","minLength":1}},
+        "required_observations": {"type":"array","items":{"type":"string","minLength":1}},
+        "completion_condition": {"type":"string","minLength":1},
+        "automatic_progression": {"type":["string","null"],"minLength":1},
+        "branch_conditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "recovery_conditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "transition_behavior": {"type":"string","minLength":1},
+        "estimated_duration_and_basis": {"type":"string","minLength":1},
+        "acceptance_ids": {"type":"array","items":{"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},"uniqueItems":true,"minItems":1}
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "phase_id",
+        "mode",
+        "entry_event",
+        "mechanic_refs",
+        "enabled_actions",
+        "restricted_actions",
+        "content_intent",
+        "completion_condition",
+        "timeout_behavior",
+        "tracking_loss_behavior",
+        "exit_event",
+        "outgoing_transition_ids",
+        "valid_next_state_ids",
+        "recovery_state_id",
+        "terminal_disposition"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "phase_id": {"type":"string","pattern":"^(?:PHS)-[0-9]{3,}$"},
+        "mode": {
+          "enum": [
+            "onboarding",
+            "active",
+            "guided",
+            "observation",
+            "transition",
+            "recovery",
+            "offboarding",
+            "reset",
+            "terminal"
+          ]
+        },
+        "entry_event": {"type":"string","minLength":1},
+        "mechanic_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "enabled_actions": {"type":"array","items":{"type":"string","minLength":1}},
+        "restricted_actions": {"type":"array","items":{"type":"string","minLength":1}},
+        "content_intent": {"type":"string","minLength":1},
+        "completion_condition": {"type":"string","minLength":1},
+        "timeout_behavior": {"type":"string","minLength":1},
+        "tracking_loss_behavior": {"type":"string","minLength":1},
+        "exit_event": {"type":["string","null"],"minLength":1},
+        "outgoing_transition_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TRANS)-[0-9]{3,}$"},"uniqueItems":true},
+        "valid_next_state_ids": {"type":"array","items":{"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},"uniqueItems":true},
+        "recovery_state_id": {"anyOf":[{"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},{"type":"null"}]},
+        "terminal_disposition": {
+          "anyOf": [
+            {"enum":["completed","incomplete","early_exit","ready_for_next_session"]},
+            {"type":"null"}
+          ]
+        }
+      },
+      "if": {
+        "properties": {"mode":{"const":"terminal"}}
+      },
+      "then": {
+        "properties": {
+          "terminal_disposition": {"enum":["completed","incomplete","early_exit","ready_for_next_session"]},
+          "outgoing_transition_ids": {"maxItems":0},
+          "valid_next_state_ids": {"maxItems":0},
+          "recovery_state_id": {"type":"null"},
+          "exit_event": {"type":"null"}
+        }
+      },
+      "else": {
+        "properties": {
+          "terminal_disposition": {"type":"null"},
+          "outgoing_transition_ids": {"minItems":1},
+          "valid_next_state_ids": {"minItems":1},
+          "exit_event": {"type":"string","minLength":1}
+        }
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "from_state_id",
+        "to_state_id",
+        "trigger",
+        "trigger_detail",
+        "guard",
+        "precedence_and_cancellation",
+        "retained_state",
+        "experience_intent",
+        "test_required"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TRANS)-[0-9]{3,}$"},
+        "from_state_id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+        "to_state_id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+        "trigger": {"enum":["user","time","event","narration","facilitator"]},
+        "trigger_detail": {"type":"string","minLength":1},
+        "guard": {"type":"string","minLength":1},
+        "precedence_and_cancellation": {"type":"string","minLength":1},
+        "retained_state": {"type":"string","minLength":1},
+        "experience_intent": {"type":"string","minLength":1},
+        "test_required": {"type":"boolean"}
+      }
+    },
+    "journey": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "goal_and_context",
+        "start_state_id",
+        "start_conditions",
+        "visitor_and_staff_focus",
+        "transition_ids",
+        "expected_terminal_state_id",
+        "expected_disposition",
+        "expected_task_result"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:JRN)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "kind": {"enum":["normal","branch","recovery","early_exit","reset"]},
+        "goal_and_context": {"type":"string","minLength":1},
+        "start_state_id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+        "start_conditions": {"type":"string","minLength":1},
+        "visitor_and_staff_focus": {"type":"string","minLength":1},
+        "transition_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TRANS)-[0-9]{3,}$"}},
+        "expected_terminal_state_id": {"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},
+        "expected_disposition": {"enum":["completed","incomplete","early_exit","ready_for_next_session"]},
+        "expected_task_result": {"type":"string","minLength":1}
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "activity",
+        "scope",
+        "related_ids",
+        "minimum_seconds",
+        "maximum_seconds",
+        "basis",
+        "conditions",
+        "citations"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},
+        "activity": {"type":"string","minLength":1},
+        "scope": {"enum":["headset","staffed_overhead","turnover_only"]},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|STATE|TRANS)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "minimum_seconds": {"type":["number","null"],"minimum":0},
+        "maximum_seconds": {"type":["number","null"],"minimum":0},
+        "basis": {"enum":["estimate","measured","approved_limit","unknown"]},
+        "conditions": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"basis":{"const":"unknown"}}
+          },
+          "then": {
+            "properties": {"minimum_seconds":{"type":"null"},"maximum_seconds":{"type":"null"}}
+          },
+          "else": {
+            "anyOf": [
+              {
+                "properties": {"minimum_seconds":{"type":"number"}}
+              },
+              {
+                "properties": {"maximum_seconds":{"type":"number"}}
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {"basis":{"enum":["measured","approved_limit"]}}
+          },
+          "then": {
+            "properties": {"citations":{"minItems":1}}
+          }
+        }
+      ]
+    },
+    "timing_path": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "journey_ids",
+        "timing_ids",
+        "headset_seconds",
+        "staffed_visit_seconds",
+        "station_turnover_seconds",
+        "math_and_overlap_basis",
+        "cap_fit_and_overflow"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PAT)-[0-9]{3,}$"},
+        "kind": {"enum":["fast","normal","slow","alternate"]},
+        "journey_ids": {"type":"array","items":{"type":"string","pattern":"^(?:JRN)-[0-9]{3,}$"},"uniqueItems":true},
+        "timing_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},"minItems":1},
+        "headset_seconds": {"type":["number","null"],"minimum":0},
+        "staffed_visit_seconds": {"type":["number","null"],"minimum":0},
+        "station_turnover_seconds": {"type":["number","null"],"minimum":0},
+        "math_and_overlap_basis": {"type":"string","minLength":1},
+        "cap_fit_and_overflow": {"type":"string","minLength":1}
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["area","design_requirement","linked_ids","validation_needed"],
+      "properties": {
+        "area": {"type":"string","minLength":1},
+        "design_requirement": {"type":"string","minLength":1},
+        "linked_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|STATE|TRANS)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "validation_needed": {"type":"string","minLength":1}
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event",
+        "affected_state_ids",
+        "transition_ids",
+        "precedence",
+        "retained_state",
+        "resume_or_exit_policy",
+        "owner"
+      ],
+      "properties": {
+        "event": {"type":"string","minLength":1},
+        "affected_state_ids": {"type":"array","items":{"type":"string","pattern":"^(?:STATE)-[0-9]{3,}$"},"uniqueItems":true},
+        "transition_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TRANS)-[0-9]{3,}$"},"uniqueItems":true},
+        "precedence": {"type":"string","minLength":1},
+        "retained_state": {"type":"string","minLength":1},
+        "resume_or_exit_policy": {"type":"string","minLength":1},
+        "owner": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject_ids",
+        "setup",
+        "action_or_observation",
+        "expected_result",
+        "status",
+        "evidence_and_limits"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+        "subject_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|STATE|TRANS|JRN|PAT)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "setup": {"type":"string","minLength":1},
+        "action_or_observation": {"type":"string","minLength":1},
+        "expected_result": {"type":"string","minLength":1},
+        "status": {"enum":["defined","pending"]},
+        "evidence_and_limits": {"type":"string","minLength":1}
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["upstream_refs","design_ids","response","coverage","verification_or_reason"],
+      "properties": {
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true,"minItems":1},
+        "design_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|STATE|TRANS|JRN|TIM|PAT|AC|VAL)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "response": {"type":"string","minLength":1},
+        "coverage": {"enum":["addressed_in_design","conditional","conflicting","open","out_of_scope"]},
+        "verification_or_reason": {"type":"string","minLength":1}
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","question_or_dependency","related_ids","owner","status","closure_evidence","citations"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:VAL)-[0-9]{3,}$"},
+        "question_or_dependency": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|STATE|TRANS|JRN|TIM|PAT|AC)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "owner": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["open","blocked","resolved"]},
+        "closure_evidence": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"resolved"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 CAD Conversion Specialist"
+  short_description: "\u2014 CAD Conversion Specialist for enterprise XR"
+  default_prompt: "Use $cad-conversion-specialist to review my approved XR inputs and produce the specialist handoff."

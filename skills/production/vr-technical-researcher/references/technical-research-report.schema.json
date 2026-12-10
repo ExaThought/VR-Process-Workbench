@@ -1,0 +1,440 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VR technical research report",
+  "description": "Use with evidence and compatibility checks. Validate ID linkage, support scope, and source authority separately.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report",
+    "targets",
+    "research_questions",
+    "sources",
+    "evidence",
+    "approaches",
+    "compatibility",
+    "assets_and_plugins",
+    "limitations",
+    "risks",
+    "proofs_of_concept",
+    "unresolved_questions",
+    "handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title","research_date","scope","upstream_inputs"],
+      "properties": {
+        "title": {"type":"string","minLength":1},
+        "research_date": {"type":"string","format":"date"},
+        "scope": {"type":"string","minLength":1},
+        "upstream_inputs": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    },
+    "targets": {"type":"array","items":{"$ref":"#/$defs/target"}},
+    "research_questions": {"type":"array","items":{"$ref":"#/$defs/question"}},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}},
+    "approaches": {"type":"array","items":{"$ref":"#/$defs/approach"}},
+    "compatibility": {"type":"array","items":{"$ref":"#/$defs/compatibility"}},
+    "assets_and_plugins": {"type":"array","items":{"$ref":"#/$defs/asset"}},
+    "limitations": {"type":"array","items":{"$ref":"#/$defs/limitation"}},
+    "risks": {"type":"array","items":{"$ref":"#/$defs/risk"}},
+    "proofs_of_concept": {"type":"array","items":{"$ref":"#/$defs/poc"}},
+    "unresolved_questions": {"type":"array","items":{"$ref":"#/$defs/gap"}},
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["supported_findings","tradeoffs","requires_validation"],
+      "properties": {
+        "supported_findings": {"type":"array","items":{"type":"string","minLength":1}},
+        "tradeoffs": {"type":"array","items":{"type":"string","minLength":1}},
+        "requires_validation": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    }
+  },
+  "$defs": {
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "engine",
+        "engine_version",
+        "device",
+        "runtime",
+        "os",
+        "sdk_versions",
+        "renderer",
+        "graphics_api",
+        "deployment",
+        "conditions"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},
+        "engine": {"type":["string","null"],"minLength":1},
+        "engine_version": {"type":["string","null"],"minLength":1},
+        "device": {"type":["string","null"],"minLength":1},
+        "runtime": {"type":["string","null"],"minLength":1},
+        "os": {"type":["string","null"],"minLength":1},
+        "sdk_versions": {"type":"array","items":{"type":"string","minLength":1}},
+        "renderer": {"type":["string","null"],"minLength":1},
+        "graphics_api": {"type":["string","null"],"minLength":1},
+        "deployment": {"enum":["standalone","pcvr","editor","other","unknown"]},
+        "conditions": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","question","decision_informed","target_ids","upstream_requirement_refs"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:RSQ)-[0-9]{3,}$"},
+        "question": {"type":"string","minLength":1},
+        "decision_informed": {"type":"string","minLength":1},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "upstream_requirement_refs": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "kind",
+        "reference",
+        "version_scope",
+        "publication_or_revision_date",
+        "date_basis_or_gap",
+        "accessed_on",
+        "review_status",
+        "review_notes"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "publisher": {"type":["string","null"],"minLength":1},
+        "kind": {
+          "enum": [
+            "official_documentation",
+            "release_note",
+            "repository",
+            "sample",
+            "paper",
+            "benchmark",
+            "community",
+            "client_input",
+            "project_test",
+            "other"
+          ]
+        },
+        "reference": {"type":["string","null"],"minLength":1},
+        "version_scope": {"type":["string","null"],"minLength":1},
+        "publication_or_revision_date": {"type":["string","null"],"minLength":1},
+        "date_basis_or_gap": {"type":"string","minLength":1},
+        "accessed_on": {"anyOf":[{"type":"string","format":"date"},{"type":"null"}]},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "review_notes": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator","role"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1},
+        "role": {"enum":["supports","conflicts","context","limitation"]}
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement","citations"],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"},"minItems":1}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","claim","target_ids","conditions","status","basis_and_limits","citations","positions"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},
+        "claim": {"type":"string","minLength":1},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "conditions": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["documented","observed","proposed","conflicting","unverified"]},
+        "basis_and_limits": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "positions": {"type":"array","items":{"$ref":"#/$defs/position"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"enum":["documented","observed"]}}
+          },
+          "then": {
+            "properties": {
+              "citations": {"minItems":1,"contains":{"properties":{"role":{"const":"supports"}},"required":["role"]}}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"conflicting"}}
+          },
+          "then": {
+            "properties": {"positions":{"minItems":2}}
+          }
+        }
+      ]
+    },
+    "approach": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "question_ids",
+        "technical_problem",
+        "technique",
+        "target_ids",
+        "supported_platforms",
+        "supported_software_versions",
+        "dependencies",
+        "expected_benefits",
+        "known_limitations",
+        "performance_implications",
+        "evidence_ids",
+        "validation_status",
+        "validation_scope"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:RES)-[0-9]{3,}$"},
+        "question_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:RSQ)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "technical_problem": {"type":"string","minLength":1},
+        "technique": {"type":"string","minLength":1},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "supported_platforms": {"type":"array","items":{"type":"string","minLength":1}},
+        "supported_software_versions": {"type":"array","items":{"type":"string","minLength":1}},
+        "dependencies": {"type":"array","items":{"type":"string","minLength":1}},
+        "expected_benefits": {"type":"array","items":{"type":"string","minLength":1}},
+        "known_limitations": {"type":"array","items":{"type":"string","minLength":1}},
+        "performance_implications": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "validation_status": {"enum":["documented","observed","proposed","conflicting","unverified"]},
+        "validation_scope": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"validation_status":{"enum":["documented","observed","conflicting"]}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "approach_id",
+        "target_id",
+        "component_and_version",
+        "status",
+        "conditions_or_gap",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},
+        "approach_id": {"type":"string","pattern":"^(?:RES)-[0-9]{3,}$"},
+        "target_id": {"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},
+        "component_and_version": {"type":"string","minLength":1},
+        "status": {"enum":["supported","conditional","unsupported","unknown"]},
+        "conditions_or_gap": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "if": {
+        "properties": {"status":{"enum":["supported","conditional","unsupported"]}}
+      },
+      "then": {
+        "properties": {"evidence_ids":{"minItems":1}}
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "version",
+        "kind",
+        "publisher",
+        "availability",
+        "acquisition",
+        "code_terms",
+        "content_terms",
+        "restrictions_or_gaps",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AST)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "kind": {"type":"string","minLength":1},
+        "publisher": {"type":["string","null"],"minLength":1},
+        "availability": {"enum":["public","gated","unavailable","unknown"]},
+        "acquisition": {"type":["string","null"],"minLength":1},
+        "code_terms": {"type":["string","null"],"minLength":1},
+        "content_terms": {"type":["string","null"],"minLength":1},
+        "restrictions_or_gaps": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "limitation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","statement","trigger_or_condition","target_ids","approach_ids","evidence_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:LIM)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "trigger_or_condition": {"type":"string","minLength":1},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "approach_ids": {"type":"array","items":{"type":"string","pattern":"^(?:RES)-[0-9]{3,}$"},"uniqueItems":true},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "risk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "condition",
+        "impact",
+        "evidence_ids",
+        "assumption_basis",
+        "mitigation_or_validation",
+        "poc_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:RSK)-[0-9]{3,}$"},
+        "condition": {"type":"string","minLength":1},
+        "impact": {"type":"string","minLength":1},
+        "evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true},
+        "assumption_basis": {"type":["string","null"],"minLength":1},
+        "mitigation_or_validation": {"type":"string","minLength":1},
+        "poc_ids": {"type":"array","items":{"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "poc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "question_ids",
+        "approach_ids",
+        "target_ids",
+        "gap_ids",
+        "hypothesis",
+        "decision_rule",
+        "environment",
+        "fixture_and_baseline",
+        "variables_and_procedure",
+        "metrics_and_artifacts",
+        "acceptance_status",
+        "acceptance_criteria",
+        "status",
+        "observed_results",
+        "blocker",
+        "result_evidence_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:POC)-[0-9]{3,}$"},
+        "question_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:RSQ)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "approach_ids": {"type":"array","items":{"type":"string","pattern":"^(?:RES)-[0-9]{3,}$"},"uniqueItems":true},
+        "target_ids": {"type":"array","items":{"type":"string","pattern":"^(?:TGT)-[0-9]{3,}$"},"uniqueItems":true},
+        "gap_ids": {"type":"array","items":{"type":"string","pattern":"^(?:GAP)-[0-9]{3,}$"},"uniqueItems":true},
+        "hypothesis": {"type":"string","minLength":1},
+        "decision_rule": {"type":"string","minLength":1},
+        "environment": {"type":"string","minLength":1},
+        "fixture_and_baseline": {"type":"string","minLength":1},
+        "variables_and_procedure": {"type":"array","items":{"type":"string","minLength":1},"minItems":1},
+        "metrics_and_artifacts": {"type":"array","items":{"type":"string","minLength":1},"minItems":1},
+        "acceptance_status": {"enum":["defined","partial","pending"]},
+        "acceptance_criteria": {"type":"array","items":{"type":"string","minLength":1}},
+        "status": {"enum":["proposed","in_progress","completed","blocked"]},
+        "observed_results": {"type":["string","null"],"minLength":1},
+        "blocker": {"type":["string","null"],"minLength":1},
+        "result_evidence_ids": {"type":"array","items":{"type":"string","pattern":"^(?:EVD)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"const":"completed"}}
+          },
+          "then": {
+            "properties": {"observed_results":{"type":"string","minLength":1},"result_evidence_ids":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"blocked"}}
+          },
+          "then": {
+            "properties": {"blocker":{"type":"string","minLength":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"acceptance_status":{"enum":["defined","partial"]}}
+          },
+          "then": {
+            "properties": {"acceptance_criteria":{"minItems":1}}
+          },
+          "else": {
+            "properties": {"acceptance_criteria":{"maxItems":0}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"proposed"}}
+          },
+          "then": {
+            "properties": {"observed_results":{"type":"null"},"result_evidence_ids":{"maxItems":0}}
+          }
+        }
+      ]
+    },
+    "gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","question","impact","related_ids","evidence_or_answer_needed","owner"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:GAP)-[0-9]{3,}$"},
+        "question": {"type":"string","minLength":1},
+        "impact": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:TGT|RSQ|SRC|EVD|RES|CMP|AST|LIM|RSK|POC|GAP)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "evidence_or_answer_needed": {"type":"string","minLength":1},
+        "owner": {"type":["string","null"],"minLength":1}
+      }
+    }
+  }
+}

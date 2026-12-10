@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Unreal VFX Artist"
+  short_description: "\u2014 Unreal VFX Artist for enterprise XR"
+  default_prompt: "Use $unreal-vfx-artist to review my approved XR inputs and produce the specialist handoff."

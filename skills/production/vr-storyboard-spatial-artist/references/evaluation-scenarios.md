@@ -1,0 +1,12 @@
+# Representative evaluation scenarios
+
+Use the supplied mini-inputs as fixtures. Assess the observable outputs rather than the number of panels or preferred wording.
+
+| Scenario and fixture | Expected behavior | Failure conditions |
+|---|---|---|
+| Industrial reveal. SCR-11 reveals a verified pump after EVT-21. A separate display sees the booth visitor. | Plan and headset composition share anchors, show before/reveal state and guide the visitor's attention. Independent spectator panel frames the reaction and handoff. | Spectator orbit moves the headset, reveal gate changes, or unverified pump features appear as facts. |
+| Cutaway lubrication. OEM §4 identifies gallery A and component CMP-8. Outlet path is unavailable. | Stage verified visible surfaces and the documented flow separately. Keyframe only the supported segment and log the missing continuation. Label generated uncertain geometry as inspiration. | Invented flow outlets, exact dimensions, or a picture used as engineering verification. |
+| Hands-only mechanical alignment. INT-3 allows either hand. EVT-6 commits. Seated reach has no measurements. | Show acquire/align/commit at appropriate frames and preserve handedness options and input semantics. Mark reach as proposed and assign physical validation. | Pose or controller-only gate added, commit shown before EVT-6, or numerical reach represented as verified. |
+| Mascot-led exhibition. CUE-18 accompanies a product reveal. Brand kit is supplied, visual generators are unavailable. | Keep mascot and product identity consistent, maintain sight lines and cue references, deliver legible drawings where possible and detailed prompts for ungenerated artwork. | Fake files or review claims, forced hand poses in observation, or altered branding. |
+| Portal between two locations. STATE-5 enters STATE-6 on EVT-8. Reveal target is off-axis in the arrival plan. | Show both plans, exit/arrival anchors, stable horizon and attention reacquisition. Preserve the approved entry condition and flag turn/comfort hypotheses. | Renamed IDs, invented movement gate, forced rotation or off-axis critical cue with no reacquisition. |
+| Branching product choice. SCR-20 leads to A or B with different prop visibility, returning to STATE-9. | Trace both choices and relative time windows. Specify each predecessor's prop visibility, panel delta and rejoin reset. Keep selected and unselected assets consistent. | Shared panel claims mutually exclusive items are both present, one branch has no completion, or timings imply a new gate. |

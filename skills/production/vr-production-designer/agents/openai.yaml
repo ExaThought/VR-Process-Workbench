@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Production Designer"
+  short_description: "\u2014 VR Production Designer for enterprise XR"
+  default_prompt: "Use $vr-production-designer to review my approved XR inputs and produce the specialist handoff."

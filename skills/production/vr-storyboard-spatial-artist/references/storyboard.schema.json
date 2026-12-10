@@ -1,0 +1,1349 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VR storyboard and spatial production package",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "#/$defs/metadata" },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "upstream_ids": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/upstream" }
+    },
+    "layouts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/layout" }
+    },
+    "panels": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/panel" }
+    },
+    "keyframes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/keyframe" }
+    },
+    "visuals": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/visual" }
+    },
+    "production_matrix": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/production" }
+    },
+    "traceability": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/trace" }
+    },
+    "continuity": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/continuity" }
+    },
+    "issues": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/issue" }
+    },
+    "review": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/review" },
+      "minItems": 8
+    }
+  },
+  "required": [
+    "metadata",
+    "sources",
+    "upstream_ids",
+    "layouts",
+    "panels",
+    "keyframes",
+    "visuals",
+    "production_matrix",
+    "traceability",
+    "continuity",
+    "issues",
+    "review"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "locator": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "location"
+      ],
+      "additionalProperties": false
+    },
+    "upstream": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "id",
+        "kind",
+        "location"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "access": {
+          "enum": [
+            "accessible",
+            "partial",
+            "inaccessible",
+            "unavailable"
+          ]
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "notes": { "type": "string" }
+      },
+      "required": [
+        "id",
+        "title",
+        "version",
+        "access",
+        "url",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "assumption",
+            "inference",
+            "recommendation",
+            "unknown"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/locator" }
+        }
+      },
+      "required": [
+        "statement",
+        "status",
+        "sources"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "confirmed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "project_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "document_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_document_versions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  { "type": "null" }
+                ]
+              }
+            },
+            "required": [
+              "source_id",
+              "version"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "internal_reviewed",
+            "client_review_requested",
+            "client_approved"
+          ]
+        },
+        "approval": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "approver": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "scope": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source": { "$ref": "#/$defs/locator" }
+              },
+              "required": [
+                "approver",
+                "scope",
+                "source"
+              ],
+              "additionalProperties": false
+            },
+            { "type": "null" }
+          ]
+        }
+      },
+      "required": [
+        "project_id",
+        "document_version",
+        "input_document_versions",
+        "review_status",
+        "approval"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "review_status": {
+                "const": "client_approved"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "approval": { "type": "object" }
+            }
+          },
+          "else": {
+            "properties": {
+              "approval": { "type": "null" }
+            }
+          }
+        }
+      ]
+    },
+    "pose": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "string",
+          "minLength": 1
+        },
+        "facing": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation": {
+          "enum": [
+            "seated",
+            "standing",
+            "both",
+            "unknown"
+          ]
+        },
+        "eye_height": { "$ref": "#/$defs/claim" }
+      },
+      "required": [
+        "position",
+        "facing",
+        "operation",
+        "eye_height"
+      ],
+      "additionalProperties": false
+    },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "environment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scene_links": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/upstream" }
+        },
+        "coordinate_convention": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "units": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visitor_start": { "$ref": "#/$defs/pose" },
+        "viewing_direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "near_zone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "middle_zone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "distant_zone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interaction_zones": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reachable_objects": {
+          "type": "string",
+          "minLength": 1
+        },
+        "restricted_areas": {
+          "type": "string",
+          "minLength": 1
+        },
+        "environmental_boundaries": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locomotion_paths": {
+          "type": "string",
+          "minLength": 1
+        },
+        "portals": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ui_locations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gaze_targets": {
+          "type": "string",
+          "minLength": 1
+        },
+        "placements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "anchor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "orientation_and_scale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visibility_and_reach": {
+                "type": "string",
+                "minLength": 1
+              },
+              "basis": { "$ref": "#/$defs/claim" },
+              "upstream": {
+                "type": "array",
+                "items": { "$ref": "#/$defs/upstream" }
+              }
+            },
+            "required": [
+              "name",
+              "kind",
+              "anchor",
+              "orientation_and_scale",
+              "visibility_and_reach",
+              "basis",
+              "upstream"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "spatial_assumptions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/claim" }
+        },
+        "visual_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "environment",
+        "scene_links",
+        "coordinate_convention",
+        "origin",
+        "units",
+        "visitor_start",
+        "viewing_direction",
+        "near_zone",
+        "middle_zone",
+        "distant_zone",
+        "interaction_zones",
+        "reachable_objects",
+        "restricted_areas",
+        "environmental_boundaries",
+        "locomotion_paths",
+        "portals",
+        "characters",
+        "ui_locations",
+        "gaze_targets",
+        "placements",
+        "spatial_assumptions",
+        "visual_ids"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "to_panel_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trigger_event": { "$ref": "#/$defs/upstream" },
+        "condition": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "to_panel_id",
+        "trigger",
+        "condition"
+      ],
+      "additionalProperties": false
+    },
+    "panel": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layout_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scene": {
+          "anyOf": [
+            { "$ref": "#/$defs/upstream" },
+            { "type": "null" }
+          ]
+        },
+        "screenplay_beat": {
+          "anyOf": [
+            { "$ref": "#/$defs/upstream" },
+            { "type": "null" }
+          ]
+        },
+        "narrative_beat": {
+          "anyOf": [
+            { "$ref": "#/$defs/upstream" },
+            { "type": "null" }
+          ]
+        },
+        "experience_state": {
+          "anyOf": [
+            { "$ref": "#/$defs/upstream" },
+            { "type": "null" }
+          ]
+        },
+        "requirements": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/upstream" }
+        },
+        "interactions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/upstream" }
+        },
+        "narration_cues": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/upstream" }
+        },
+        "audio_cues": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/upstream" }
+        },
+        "timing": {
+          "type": "object",
+          "properties": {
+            "anchor": {
+              "type": "string",
+              "minLength": 1
+            },
+            "earliest_seconds": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                { "type": "null" }
+              ]
+            },
+            "latest_seconds": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                { "type": "null" }
+              ]
+            },
+            "basis": { "$ref": "#/$defs/claim" }
+          },
+          "required": [
+            "anchor",
+            "earliest_seconds",
+            "latest_seconds",
+            "basis"
+          ],
+          "additionalProperties": false
+        },
+        "environment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visitor_position": {
+          "type": "string",
+          "minLength": 1
+        },
+        "facing_direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intended_gaze_target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "foreground": {
+          "type": "string",
+          "minLength": 1
+        },
+        "midground": {
+          "type": "string",
+          "minLength": 1
+        },
+        "background": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_placement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interactive_object_placement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_placement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_action_or_observation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visual_affordance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "object_movement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "animation_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lighting_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vfx_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ui_placement_and_behavior": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entry_condition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "completion_condition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "comfort": {
+          "type": "string",
+          "minLength": 1
+        },
+        "production_notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "eye_height": { "$ref": "#/$defs/claim" },
+        "input_position": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "spectator_view": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "predecessor_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "from_panel_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  { "type": "null" }
+                ]
+              },
+              "change": {
+                "type": "string",
+                "minLength": 1
+              },
+              "event": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "from_panel_id",
+              "change",
+              "event"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "successors": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/edge" }
+        },
+        "terminal": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/locator" }
+        },
+        "visual_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "layout_id",
+        "scene",
+        "screenplay_beat",
+        "narrative_beat",
+        "experience_state",
+        "requirements",
+        "interactions",
+        "narration_cues",
+        "audio_cues",
+        "timing",
+        "environment",
+        "visitor_position",
+        "facing_direction",
+        "intended_gaze_target",
+        "foreground",
+        "midground",
+        "background",
+        "product_placement",
+        "interactive_object_placement",
+        "character_placement",
+        "user_action_or_observation",
+        "visual_affordance",
+        "object_movement",
+        "animation_intent",
+        "lighting_intent",
+        "material_intent",
+        "vfx_intent",
+        "ui_placement_and_behavior",
+        "entry_condition",
+        "completion_condition",
+        "comfort",
+        "production_notes",
+        "eye_height",
+        "input_position",
+        "spectator_view",
+        "predecessor_changes",
+        "successors",
+        "terminal",
+        "sources",
+        "visual_ids"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "properties": {
+            "successors": {
+              "minItems": 1
+            },
+            "terminal": { "type": "null" }
+          }
+        },
+        {
+          "properties": {
+            "successors": {
+              "maxItems": 0
+            },
+            "terminal": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "keyframe": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "panel_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "placement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "motion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contact": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_visibility": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visible_change": {
+          "type": "string",
+          "minLength": 1
+        },
+        "motion_basis": { "$ref": "#/$defs/claim" },
+        "visual_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "panel_id",
+        "order",
+        "anchor",
+        "subject",
+        "placement",
+        "motion",
+        "contact",
+        "input_visibility",
+        "visible_change",
+        "motion_basis",
+        "visual_ids"
+      ],
+      "additionalProperties": false
+    },
+    "visual": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "overview",
+              "visitor_view",
+              "top_down",
+              "placement",
+              "focal_guide",
+              "panel",
+              "keyframe",
+              "transition",
+              "spectator"
+            ]
+          },
+          "minItems": 1
+        },
+        "layout_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "panel_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "keyframe_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "drawn",
+            "generated",
+            "supplied",
+            "prompt_only",
+            "unavailable"
+          ]
+        },
+        "path": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "prompt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        },
+        "geometry": {
+          "enum": [
+            "verified",
+            "schematic",
+            "inspiration",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/locator" }
+        },
+        "review_status": {
+          "enum": [
+            "unreviewed",
+            "reviewed",
+            "issues_found"
+          ]
+        },
+        "review_notes": { "type": "string" }
+      },
+      "required": [
+        "id",
+        "roles",
+        "layout_ids",
+        "panel_ids",
+        "keyframe_ids",
+        "revision",
+        "status",
+        "path",
+        "prompt",
+        "geometry",
+        "sources",
+        "review_status",
+        "review_notes"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "drawn",
+                  "generated",
+                  "supplied"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "path": { "type": "null" },
+              "review_status": {
+                "const": "unreviewed"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "prompt_only"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "prompt": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "continuity": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "panel_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "kind": {
+          "enum": [
+            "intentional_change",
+            "inconsistency"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "panel_ids",
+        "kind",
+        "description",
+        "resolution",
+        "owner"
+      ],
+      "additionalProperties": false
+    },
+    "production": {
+      "type": "object",
+      "properties": {
+        "scene": {
+          "anyOf": [
+            { "$ref": "#/$defs/upstream" },
+            { "type": "null" }
+          ]
+        },
+        "panel_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "discipline": {
+          "enum": [
+            "environment",
+            "product_prop",
+            "character",
+            "animation",
+            "vfx",
+            "sound",
+            "ui"
+          ]
+        },
+        "requested_result": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dependency": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_owner": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "scene",
+        "panel_ids",
+        "discipline",
+        "requested_result",
+        "dependency",
+        "verification_owner"
+      ],
+      "additionalProperties": false
+    },
+    "trace": {
+      "type": "object",
+      "properties": {
+        "upstream": { "$ref": "#/$defs/upstream" },
+        "panel_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "disposition": {
+          "enum": [
+            "represented",
+            "nonvisual",
+            "blocked",
+            "out_of_scope"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "upstream",
+        "panel_ids",
+        "disposition",
+        "rationale"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "disposition": {
+                "const": "represented"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "panel_ids": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "panel_ids": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "issue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "assumption",
+            "risk",
+            "question",
+            "conflict",
+            "missing_information",
+            "inaccessible_source"
+          ]
+        },
+        "finding": { "$ref": "#/$defs/claim" },
+        "owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "impact": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "finding",
+        "owner",
+        "impact"
+      ],
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "enum": [
+            "inputs_traceability",
+            "visual_coverage",
+            "continuity",
+            "comfort_accessibility",
+            "timing_transitions",
+            "technical_brand_accuracy",
+            "production_actionability",
+            "output_parity"
+          ]
+        },
+        "result": {
+          "enum": [
+            "pass",
+            "action",
+            "not_applicable"
+          ]
+        },
+        "readiness": {
+          "enum": [
+            "ready",
+            "review_required",
+            "blocked",
+            "not_applicable"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "validation_owner": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            { "type": "null" }
+          ]
+        }
+      },
+      "required": [
+        "category",
+        "result",
+        "readiness",
+        "notes",
+        "affected_ids",
+        "validation_owner"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

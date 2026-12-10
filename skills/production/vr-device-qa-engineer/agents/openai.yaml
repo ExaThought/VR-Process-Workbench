@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Device QA Engineer"
+  short_description: "VR Device QA Engineer for enterprise XR"
+  default_prompt: "Use $vr-device-qa-engineer to test packaged XR applications on physical devices for my approved XR project."

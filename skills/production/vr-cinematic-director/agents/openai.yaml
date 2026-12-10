@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Cinematic Director"
+  short_description: "Direct VR cinematic cues and sensory sequences"
+  default_prompt: "Use $vr-cinematic-director to turn approved Stage 3 inputs into a synchronized cinematic direction package."

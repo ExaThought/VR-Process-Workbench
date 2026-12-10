@@ -1,0 +1,537 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Industrial technical knowledge package",
+  "description": "Validates structure. Also check edge endpoints, unique IDs, reference integrity, source applicability, and claim coverage.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package",
+    "product",
+    "sources",
+    "claims",
+    "working_principle",
+    "systems",
+    "components",
+    "component_function_matrix",
+    "sequences",
+    "process_diagrams",
+    "cause_and_effect",
+    "failure_modes",
+    "safety_considerations",
+    "glossary",
+    "visualization_opportunities",
+    "technical_gaps",
+    "handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "package": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title","revision","scope"],
+      "properties": {
+        "title": {"type":"string","minLength":1},
+        "revision": {"type":"string","minLength":1},
+        "scope": {"type":"string","minLength":1}
+      }
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "oem",
+        "model",
+        "variant",
+        "revision",
+        "serial_applicability",
+        "operating_context",
+        "purpose",
+        "claim_ids"
+      ],
+      "properties": {
+        "name": {"type":"string","minLength":1},
+        "oem": {"type":["string","null"],"minLength":1},
+        "model": {"type":["string","null"],"minLength":1},
+        "variant": {"type":["string","null"],"minLength":1},
+        "revision": {"type":["string","null"],"minLength":1},
+        "serial_applicability": {"type":["string","null"],"minLength":1},
+        "operating_context": {"type":["string","null"],"minLength":1},
+        "purpose": {"type":["string","null"],"minLength":1},
+        "claim_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "claims": {"type":"array","items":{"$ref":"#/$defs/claim"}},
+    "working_principle": {"type":"array","items":{"$ref":"#/$defs/finding"}},
+    "systems": {"type":"array","items":{"$ref":"#/$defs/system"}},
+    "components": {"type":"array","items":{"$ref":"#/$defs/component"}},
+    "component_function_matrix": {"type":"array","items":{"$ref":"#/$defs/component_relation"}},
+    "sequences": {"type":"array","items":{"$ref":"#/$defs/sequence"}},
+    "process_diagrams": {"type":"array","items":{"$ref":"#/$defs/diagram"}},
+    "cause_and_effect": {"type":"array","items":{"$ref":"#/$defs/cause"}},
+    "failure_modes": {"type":"array","items":{"$ref":"#/$defs/failure"}},
+    "safety_considerations": {"type":"array","items":{"$ref":"#/$defs/safety"}},
+    "glossary": {"type":"array","items":{"$ref":"#/$defs/term"}},
+    "visualization_opportunities": {"type":"array","items":{"$ref":"#/$defs/visualization"}},
+    "technical_gaps": {"type":"array","items":{"$ref":"#/$defs/gap"}},
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["usable","requires_review","blocked"],
+      "properties": {
+        "usable": {"type":"array","items":{"type":"string","minLength":1}},
+        "requires_review": {"type":"array","items":{"type":"string","minLength":1}},
+        "blocked": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "type",
+        "issuer",
+        "revision",
+        "applicability",
+        "review_status",
+        "coverage",
+        "reference"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "type": {"type":"string","minLength":1},
+        "issuer": {"type":["string","null"],"minLength":1},
+        "revision": {"type":["string","null"],"minLength":1},
+        "applicability": {"type":["string","null"],"minLength":1},
+        "review_status": {"enum":["reviewed","partial","unreviewed"]},
+        "coverage": {"type":"string","minLength":1},
+        "reference": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator","role"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1},
+        "role": {"enum":["supports","contradicts","context","limitation"]}
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement","evidence"],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"},"minItems":1}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement",
+        "applicability",
+        "conditions",
+        "status",
+        "confidence",
+        "basis",
+        "evidence",
+        "positions"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "applicability": {"enum":["target","general","other_model","unresolved"]},
+        "conditions": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["verified","inferred","disputed","unknown"]},
+        "confidence": {"enum":["high","medium","low","unassessed"]},
+        "basis": {"type":"string","minLength":1},
+        "evidence": {"type":"array","items":{"$ref":"#/$defs/evidence"}},
+        "positions": {"type":"array","items":{"$ref":"#/$defs/position"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"status":{"const":"verified"}}
+          },
+          "then": {
+            "properties": {
+              "evidence": {
+                "minItems": 1,
+                "contains": {
+                  "type": "object",
+                  "properties": {"role":{"const":"supports"}},
+                  "required": ["role"]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"inferred"}}
+          },
+          "then": {
+            "properties": {"evidence":{"minItems":1}}
+          }
+        },
+        {
+          "if": {
+            "properties": {"status":{"const":"disputed"}}
+          },
+          "then": {
+            "properties": {"positions":{"minItems":2}}
+          }
+        }
+      ]
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description","claim_ids"],
+      "properties": {
+        "description": {"type":"string","minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "attribute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value","claim_ids"],
+      "properties": {
+        "value": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","parent_id","name","purpose","interfaces","claim_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SYS)-[0-9]{3,}$"},
+        "parent_id": {"anyOf":[{"type":"string","pattern":"^(?:SYS)-[0-9]{3,}$"},{"type":"null"}]},
+        "name": {"type":"string","minLength":1},
+        "purpose": {"type":["string","null"],"minLength":1},
+        "interfaces": {"type":"array","items":{"type":"string","minLength":1}},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "parent_system_id",
+        "location",
+        "related_component_ids",
+        "function",
+        "behavior",
+        "movement_and_states",
+        "material",
+        "identity_claim_ids",
+        "confidence",
+        "confidence_basis"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "parent_system_id": {"type":"string","pattern":"^(?:SYS)-[0-9]{3,}$"},
+        "location": {"$ref":"#/$defs/attribute"},
+        "related_component_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},"uniqueItems":true},
+        "function": {"$ref":"#/$defs/attribute"},
+        "behavior": {"$ref":"#/$defs/attribute"},
+        "movement_and_states": {"$ref":"#/$defs/attribute"},
+        "material": {"$ref":"#/$defs/attribute"},
+        "identity_claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "confidence": {"enum":["high","medium","low","unassessed"]},
+        "confidence_basis": {"type":"string","minLength":1}
+      }
+    },
+    "component_relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from_component_id",
+        "to_component_id",
+        "external_interface",
+        "relationship",
+        "condition",
+        "result",
+        "claim_ids"
+      ],
+      "properties": {
+        "from_component_id": {"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},
+        "to_component_id": {"anyOf":[{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},{"type":"null"}]},
+        "external_interface": {"type":["string","null"],"minLength":1},
+        "relationship": {"type":"string","minLength":1},
+        "condition": {"type":["string","null"],"minLength":1},
+        "result": {"type":"string","minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "to_component_id": {"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},
+            "external_interface": {"type":"null"}
+          }
+        },
+        {
+          "properties": {"to_component_id":{"type":"null"},"external_interface":{"type":"string","minLength":1}}
+        }
+      ]
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "action",
+        "preconditions",
+        "inputs",
+        "transformation",
+        "outputs",
+        "next",
+        "visibility",
+        "viewpoint",
+        "claim_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:STP)-[0-9]{3,}$"},
+        "action": {"type":"string","minLength":1},
+        "preconditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "inputs": {"type":"array","items":{"type":"string","minLength":1}},
+        "transformation": {"type":["string","null"],"minLength":1},
+        "outputs": {"type":"array","items":{"type":"string","minLength":1}},
+        "next": {"type":"array","items":{"type":"string","minLength":1}},
+        "visibility": {"enum":["external","internal","mixed","unknown"]},
+        "viewpoint": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "sequence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","type","name","trigger","entry_state","exit_state","steps"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SEQ)-[0-9]{3,}$"},
+        "type": {"enum":["operating","inspection","maintenance","assembly","disassembly"]},
+        "name": {"type":"string","minLength":1},
+        "trigger": {"type":["string","null"],"minLength":1},
+        "entry_state": {"type":["string","null"],"minLength":1},
+        "exit_state": {"type":["string","null"],"minLength":1},
+        "steps": {"type":"array","items":{"$ref":"#/$defs/step"},"minItems":1}
+      }
+    },
+    "graph_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","label","step_id","claim_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:NOD)-[0-9]{3,}$"},
+        "label": {"type":"string","minLength":1},
+        "step_id": {"anyOf":[{"type":"string","pattern":"^(?:STP)-[0-9]{3,}$"},{"type":"null"}]},
+        "claim_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},"uniqueItems":true}
+      },
+      "anyOf": [
+        {
+          "properties": {"step_id":{"type":"string","pattern":"^(?:STP)-[0-9]{3,}$"}}
+        },
+        {
+          "properties": {"claim_ids":{"minItems":1}}
+        }
+      ]
+    },
+    "graph_edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from_node_id","to_node_id","transition","condition","claim_ids"],
+      "properties": {
+        "from_node_id": {"type":"string","pattern":"^(?:NOD)-[0-9]{3,}$"},
+        "to_node_id": {"type":"string","pattern":"^(?:NOD)-[0-9]{3,}$"},
+        "transition": {"type":"string","minLength":1},
+        "condition": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "diagram": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","type","nodes","edges","coverage_notes"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DIA)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "type": {"enum":["sequence","physical_flow","state_transition"]},
+        "nodes": {"type":"array","items":{"$ref":"#/$defs/graph_node"},"minItems":1},
+        "edges": {"type":"array","items":{"$ref":"#/$defs/graph_edge"}},
+        "coverage_notes": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "cause": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "trigger",
+        "context",
+        "affected_component_ids",
+        "mechanism",
+        "local_effect",
+        "system_effect",
+        "claim_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CAU)-[0-9]{3,}$"},
+        "trigger": {"type":"string","minLength":1},
+        "context": {"type":["string","null"],"minLength":1},
+        "affected_component_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},"uniqueItems":true},
+        "mechanism": {"type":["string","null"],"minLength":1},
+        "local_effect": {"type":["string","null"],"minLength":1},
+        "system_effect": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "failure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "mode",
+        "context",
+        "indicator",
+        "consequence",
+        "documented_response",
+        "affected_component_ids",
+        "claim_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:FLR)-[0-9]{3,}$"},
+        "mode": {"type":"string","minLength":1},
+        "context": {"type":["string","null"],"minLength":1},
+        "indicator": {"type":["string","null"],"minLength":1},
+        "consequence": {"type":["string","null"],"minLength":1},
+        "documented_response": {"type":["string","null"],"minLength":1},
+        "affected_component_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CMP)-[0-9]{3,}$"},"uniqueItems":true},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","hazard_or_condition","documented_control","scope","claim_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SAF)-[0-9]{3,}$"},
+        "hazard_or_condition": {"type":"string","minLength":1},
+        "documented_control": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","term","definition","claim_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TRM)-[0-9]{3,}$"},
+        "term": {"type":"string","minLength":1},
+        "definition": {"type":"string","minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "visualization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","subject","representation","visibility_or_fidelity_limit","review_needed","claim_ids"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:VIS)-[0-9]{3,}$"},
+        "subject": {"type":"string","minLength":1},
+        "representation": {"type":"string","minLength":1},
+        "visibility_or_fidelity_limit": {"type":"string","minLength":1},
+        "review_needed": {"type":["string","null"],"minLength":1},
+        "claim_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","issue","claim_ids","impact","evidence_needed","owner"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:GAP)-[0-9]{3,}$"},
+        "issue": {"type":"string","minLength":1},
+        "claim_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},"uniqueItems":true},
+        "impact": {"type":"string","minLength":1},
+        "evidence_needed": {"type":"string","minLength":1},
+        "owner": {"type":["string","null"],"minLength":1}
+      }
+    }
+  }
+}

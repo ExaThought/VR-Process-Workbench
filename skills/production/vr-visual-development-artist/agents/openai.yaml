@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Visual Development Artist"
+  short_description: "\u2014 VR Visual Development Artist for enterprise XR"
+  default_prompt: "Use $vr-visual-development-artist to review my approved XR inputs and produce the specialist handoff."

@@ -1,0 +1,1324 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared project knowledge registries",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "project_id": {
+      "$ref": "#/$defs/nullable_string"
+    },
+    "review_status": {
+      "enum": [
+        "template",
+        "pending_review",
+        "active",
+        "archived"
+      ]
+    },
+    "configuration": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/nullable_string"
+        },
+        "client": {
+          "$ref": "#/$defs/nullable_string"
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "platform": {
+                "$ref": "#/$defs/nonempty_string"
+              },
+              "engine": {
+                "$ref": "#/$defs/nullable_string"
+              },
+              "requested_engine_version": {
+                "$ref": "#/$defs/nullable_string"
+              },
+              "observed_project_engine_version": {
+                "$ref": "#/$defs/nullable_string"
+              },
+              "version_status": {
+                "enum": [
+                  "confirmed",
+                  "conflict",
+                  "unknown"
+                ]
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence_list"
+              }
+            },
+            "required": [
+              "platform",
+              "engine",
+              "requested_engine_version",
+              "observed_project_engine_version",
+              "version_status",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "input_mode": {
+          "$ref": "#/$defs/nullable_string"
+        },
+        "offline_required": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visitor_posture": {
+          "$ref": "#/$defs/nullable_string"
+        },
+        "delivery_window": {
+          "$ref": "#/$defs/nullable_string"
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonempty_string"
+          },
+          "minItems": 0
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence_list"
+        }
+      },
+      "required": [
+        "title",
+        "client",
+        "targets",
+        "input_mode",
+        "offline_required",
+        "visitor_posture",
+        "delivery_window",
+        "constraints",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "resources": {
+      "type": "object",
+      "properties": {
+        "requirements": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "proposed",
+                          "confirmed",
+                          "rejected",
+                          "superseded"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "statement": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "priority": {
+                        "enum": [
+                          "P0",
+                          "P1",
+                          "P2",
+                          "unprioritized"
+                        ]
+                      },
+                      "acceptance": {
+                        "$ref": "#/$defs/nonempty_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "statement",
+                      "priority",
+                      "acceptance"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "confirmed"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "decisions": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "proposed",
+                          "approved",
+                          "rejected",
+                          "superseded",
+                          "blocked"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "decision": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "rationale": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "approval_id": {
+                        "$ref": "#/$defs/nullable_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "decision",
+                      "rationale",
+                      "approval_id"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            },
+                            "approval_id": {
+                              "$ref": "#/$defs/nonempty_string"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "assets": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "candidate",
+                          "legacy_reference",
+                          "approved",
+                          "in_production",
+                          "verified",
+                          "deprecated"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "asset_type": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "artifact": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "revision": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "rights": {
+                        "enum": [
+                          "unverified",
+                          "approved_for_project",
+                          "restricted"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "asset_type",
+                      "artifact",
+                      "revision",
+                      "rights"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved",
+                                "verified"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "scenes": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "proposed",
+                          "approved",
+                          "implemented",
+                          "verified",
+                          "retired"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "state_ids": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/nonempty_string"
+                        },
+                        "minItems": 0
+                      },
+                      "sequence_order": {
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "entry_condition": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "exit_condition": {
+                        "$ref": "#/$defs/nullable_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "state_ids",
+                      "sequence_order",
+                      "entry_condition",
+                      "exit_condition"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved",
+                                "verified"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "events": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "proposed",
+                          "approved",
+                          "implemented",
+                          "verified",
+                          "retired"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "publisher": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "subscribers": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/nonempty_string"
+                        },
+                        "minItems": 0
+                      },
+                      "trigger": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "payload_schema": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "dedupe_and_reset": {
+                        "$ref": "#/$defs/nonempty_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "publisher",
+                      "subscribers",
+                      "trigger",
+                      "payload_schema",
+                      "dedupe_and_reset"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved",
+                                "verified"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "visual_references": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "candidate",
+                          "legacy_reference",
+                          "approved",
+                          "rejected"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "purpose": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "artifact": {
+                        "$ref": "#/$defs/nonempty_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "purpose",
+                      "artifact"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "performance_budgets": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "proposed",
+                          "target",
+                          "derived",
+                          "measured"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "metric": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "value": {
+                        "type": "number"
+                      },
+                      "unit": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "comparison": {
+                        "enum": [
+                          "minimum",
+                          "maximum",
+                          "reference"
+                        ]
+                      },
+                      "condition": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "scene_id": {
+                        "$ref": "#/$defs/nullable_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "metric",
+                      "value",
+                      "unit",
+                      "comparison",
+                      "condition",
+                      "scene_id"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "target",
+                                "derived",
+                                "measured"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "defects": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "open",
+                          "in_review",
+                          "fixed",
+                          "verified",
+                          "closed",
+                          "deferred"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "severity": {
+                        "enum": [
+                          "critical",
+                          "high",
+                          "medium",
+                          "low"
+                        ]
+                      },
+                      "candidate_id": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "reproduction": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "expected": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "actual": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "retest": {
+                        "$ref": "#/$defs/nullable_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "severity",
+                      "candidate_id",
+                      "reproduction",
+                      "expected",
+                      "actual",
+                      "retest"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "verified",
+                                "closed"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "approvals": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "title": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "pending",
+                          "approved",
+                          "rejected",
+                          "withdrawn"
+                        ]
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      },
+                      "scope": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "authority": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "approver": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "approved_at": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "candidate_id": {
+                        "$ref": "#/$defs/nullable_string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "title",
+                      "owner",
+                      "status",
+                      "links",
+                      "evidence",
+                      "scope",
+                      "authority",
+                      "approver",
+                      "approved_at",
+                      "candidate_id"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "approved"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            },
+                            "approver": {
+                              "$ref": "#/$defs/nonempty_string"
+                            },
+                            "approved_at": {
+                              "type": "string",
+                              "format": "date"
+                            },
+                            "candidate_id": {
+                              "$ref": "#/$defs/nonempty_string"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        },
+        "tool_capabilities": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "const": "inline"
+                },
+                "records": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "tool": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "status": {
+                        "enum": [
+                          "unverified",
+                          "verified_available",
+                          "blocked",
+                          "unavailable"
+                        ]
+                      },
+                      "scope": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "candidate_id": {
+                        "$ref": "#/$defs/nullable_string"
+                      },
+                      "owner": {
+                        "$ref": "#/$defs/nonempty_string"
+                      },
+                      "links": {
+                        "$ref": "#/$defs/record_links"
+                      },
+                      "evidence": {
+                        "$ref": "#/$defs/evidence_list"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "tool",
+                      "status",
+                      "scope",
+                      "candidate_id",
+                      "owner",
+                      "links",
+                      "evidence"
+                    ],
+                    "additionalProperties": false,
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "status": {
+                              "enum": [
+                                "verified_available"
+                              ]
+                            }
+                          }
+                        },
+                        "then": {
+                          "properties": {
+                            "evidence": {
+                              "minItems": 1
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "mode",
+                "records"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "$ref": "#/$defs/linked_resource"
+            }
+          ]
+        }
+      },
+      "required": [
+        "requirements",
+        "decisions",
+        "assets",
+        "scenes",
+        "events",
+        "visual_references",
+        "performance_budgets",
+        "defects",
+        "approvals",
+        "tool_capabilities"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "revision",
+    "project_id",
+    "review_status",
+    "configuration",
+    "resources"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "enum": [
+              "pending_review",
+              "active",
+              "archived"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "project_id": {
+            "$ref": "#/$defs/nonempty_string"
+          },
+          "configuration": {
+            "properties": {
+              "title": {
+                "$ref": "#/$defs/nonempty_string"
+              },
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "linked_resource": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "const": "linked"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "$ref": "#/$defs/nonempty_string"
+            },
+            "pointer": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "id_field": {
+              "$ref": "#/$defs/nonempty_string"
+            },
+            "revision_pointer": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "revision": {
+              "$ref": "#/$defs/nonempty_string"
+            }
+          },
+          "required": [
+            "path",
+            "pointer",
+            "id_field",
+            "revision_pointer",
+            "revision"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mode",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "$ref": "#/$defs/nonempty_string"
+          },
+          "locator": {
+            "$ref": "#/$defs/nonempty_string"
+          }
+        },
+        "required": [
+          "path",
+          "locator"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "record_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "collection": {
+            "enum": [
+              "requirements",
+              "decisions",
+              "assets",
+              "scenes",
+              "events",
+              "visual_references",
+              "performance_budgets",
+              "defects",
+              "approvals",
+              "tool_capabilities"
+            ]
+          },
+          "id": {
+            "$ref": "#/$defs/nonempty_string"
+          }
+        },
+        "required": [
+          "collection",
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "nonempty_string": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nullable_string": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/nonempty_string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  }
+}

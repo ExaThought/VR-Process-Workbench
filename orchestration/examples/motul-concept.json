@@ -1,0 +1,12 @@
+{
+  "project_id": "MOTUL-VR-001",
+  "objective": "Prepare concept alternatives for owner review using the Stage 1 discovery baseline.",
+  "targets": ["Creative alternatives"],
+  "requirement_ids": ["BR-001", "FR-001"],
+  "decision_ids": ["DEC-001", "DEC-003"],
+  "inputs": ["projects/Motul/pre-production/01_Discovery_and_Research.md"],
+  "acceptance_criteria": [
+    "Each concept preserves standing, hands-only operation.",
+    "Each product claim traces to reviewed evidence or is identified as pending client confirmation."
+  ]
+}

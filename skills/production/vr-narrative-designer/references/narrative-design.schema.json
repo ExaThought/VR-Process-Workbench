@@ -1,0 +1,562 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 3 VR narrative design document",
+  "description": "Validate shape with this schema, then review cross-record identities, claims, authorized assistance, timing and continuity on every relevant route.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "client_approval",
+    "sources",
+    "upstream_items",
+    "input_gaps",
+    "modes",
+    "premise",
+    "phases",
+    "beats",
+    "characters",
+    "information_matrix",
+    "branches",
+    "environmental_storytelling_plan",
+    "contextual_guidance_policy",
+    "continuity_register",
+    "timing_budget",
+    "claims",
+    "traceability",
+    "acceptance_criteria",
+    "unresolved_decisions",
+    "specialist_handoff"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "title",
+        "report_version",
+        "date",
+        "review_status",
+        "baseline_status",
+        "baseline_citations",
+        "business_or_learning_objective",
+        "audience",
+        "operating_context",
+        "session_constraints"
+      ],
+      "properties": {
+        "project_id": {"type":["string","null"],"minLength":1},
+        "title": {"type":"string","minLength":1},
+        "report_version": {"type":"string","minLength":1},
+        "date": {"type":"string","format":"date"},
+        "review_status": {"enum":["draft","self_reviewed","reviewed"]},
+        "baseline_status": {"enum":["approved","draft","unknown"]},
+        "baseline_citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "business_or_learning_objective": {"type":"string","minLength":1},
+        "audience": {"type":"string","minLength":1},
+        "operating_context": {"type":["string","null"],"minLength":1},
+        "session_constraints": {"type":["string","null"],"minLength":1}
+      },
+      "if": {
+        "properties": {"baseline_status":{"const":"approved"}}
+      },
+      "then": {
+        "properties": {"baseline_citations":{"minItems":1}}
+      }
+    },
+    "client_approval": {"$ref":"#/$defs/approval"},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"}},
+    "upstream_items": {"type":"array","items":{"$ref":"#/$defs/upstream_item"}},
+    "input_gaps": {"type":"array","items":{"type":"string","minLength":1}},
+    "modes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "industrial_training",
+          "product_demonstration",
+          "scientific_visualization",
+          "entertainment",
+          "assessment",
+          "other"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "premise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statement",
+        "core_message",
+        "perspective",
+        "visitor_role",
+        "visitor_motivation",
+        "tone",
+        "emotional_arc",
+        "signature_moment",
+        "closing_and_real_world_handoff"
+      ],
+      "properties": {
+        "statement": {"type":"string","minLength":1},
+        "core_message": {"type":"string","minLength":1},
+        "perspective": {"type":"string","minLength":1},
+        "visitor_role": {"type":["string","null"],"minLength":1},
+        "visitor_motivation": {"type":"string","minLength":1},
+        "tone": {"type":"string","minLength":1},
+        "emotional_arc": {"type":"string","minLength":1},
+        "signature_moment": {"type":["string","null"],"minLength":1},
+        "closing_and_real_world_handoff": {"type":"string","minLength":1}
+      }
+    },
+    "phases": {"type":"array","items":{"$ref":"#/$defs/phase"},"minItems":1},
+    "beats": {"type":"array","items":{"$ref":"#/$defs/beat"},"minItems":1},
+    "characters": {"type":"array","items":{"$ref":"#/$defs/character"}},
+    "information_matrix": {"type":"array","items":{"$ref":"#/$defs/information"},"minItems":1},
+    "branches": {"type":"array","items":{"$ref":"#/$defs/branch"}},
+    "environmental_storytelling_plan": {"type":"string","minLength":1},
+    "contextual_guidance_policy": {"type":"string","minLength":1},
+    "continuity_register": {"type":"array","items":{"$ref":"#/$defs/continuity"},"minItems":1},
+    "timing_budget": {"type":"array","items":{"$ref":"#/$defs/timing"},"minItems":1},
+    "claims": {"type":"array","items":{"$ref":"#/$defs/claim"}},
+    "traceability": {"type":"array","items":{"$ref":"#/$defs/trace"}},
+    "acceptance_criteria": {"type":"array","items":{"$ref":"#/$defs/acceptance"},"minItems":1},
+    "unresolved_decisions": {"type":"array","items":{"$ref":"#/$defs/decision"}},
+    "specialist_handoff": {"type":"string","minLength":1}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","version","original_document_id","url_or_artifact","review_status","coverage"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "title": {"type":"string","minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "original_document_id": {"type":["string","null"],"minLength":1},
+        "url_or_artifact": {"type":["string","null"],"minLength":1},
+        "review_status": {"enum":["reviewed","partial","unavailable"]},
+        "coverage": {"type":"string","minLength":1}
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "locator": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1}
+      }
+    },
+    "upstream_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id","upstream_id","kind","label","locator"],
+      "properties": {
+        "source_id": {"type":"string","pattern":"^(?:SRC)-[0-9]{3,}$"},
+        "upstream_id": {"type":"string","minLength":1},
+        "kind": {
+          "enum": [
+            "requirement",
+            "concept",
+            "pillar",
+            "mechanic",
+            "experience_state",
+            "interaction",
+            "component",
+            "claim",
+            "constraint",
+            "other"
+          ]
+        },
+        "label": {"type":"string","minLength":1},
+        "locator": {"type":["string","null"],"minLength":1}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state","approver","version","scope","citations"],
+      "properties": {
+        "state": {"enum":["not_provided","pending","approved","rejected"]},
+        "approver": {"type":["string","null"],"minLength":1},
+        "version": {"type":["string","null"],"minLength":1},
+        "scope": {"type":["string","null"],"minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"state":{"enum":["approved","rejected"]}}
+      },
+      "then": {
+        "properties": {
+          "approver": {"type":"string","minLength":1},
+          "version": {"type":"string","minLength":1},
+          "scope": {"type":"string","minLength":1},
+          "citations": {"minItems":1}
+        }
+      },
+      "else": {
+        "properties": {
+          "approver": {"type":"null"},
+          "version": {"type":"null"},
+          "scope": {"type":"null"},
+          "citations": {"maxItems":0}
+        }
+      }
+    },
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "purpose",
+        "entry_knowledge_and_attention",
+        "intended_emotional_shift",
+        "pivotal_beat_ids",
+        "handoff_to_next_phase"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:PHS)-[0-9]{3,}$"},
+        "name": {"type":"string","minLength":1},
+        "purpose": {"type":"string","minLength":1},
+        "entry_knowledge_and_attention": {"type":"string","minLength":1},
+        "intended_emotional_shift": {"type":"string","minLength":1},
+        "pivotal_beat_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "handoff_to_next_phase": {"type":"string","minLength":1}
+      }
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "identity",
+        "function",
+        "personality_and_tone",
+        "visitor_relationship",
+        "knowledge_limits",
+        "emotional_behavior",
+        "appear_when",
+        "remain_silent_when",
+        "guidance_responsibilities",
+        "interaction_dependencies",
+        "consistency_rules"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CHAR)-[0-9]{3,}$"},
+        "identity": {"type":"string","minLength":1},
+        "function": {"type":"string","minLength":1},
+        "personality_and_tone": {"type":"string","minLength":1},
+        "visitor_relationship": {"type":"string","minLength":1},
+        "knowledge_limits": {"type":"string","minLength":1},
+        "emotional_behavior": {"type":"string","minLength":1},
+        "appear_when": {"type":"string","minLength":1},
+        "remain_silent_when": {"type":"string","minLength":1},
+        "guidance_responsibilities": {"type":"string","minLength":1},
+        "interaction_dependencies": {"type":"array","items":{"type":"string","minLength":1}},
+        "consistency_rules": {"type":"array","items":{"type":"string","minLength":1}}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","statement","status","upstream_refs","citations","applicability_and_limits"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},
+        "statement": {"type":"string","minLength":1},
+        "status": {"enum":["verified","illustrative","proposed","unknown"]},
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "applicability_and_limits": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"status":{"const":"verified"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    },
+    "information": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "meaning",
+        "required_by",
+        "delivery_beat_ids",
+        "channel_and_accessible_equivalent",
+        "claim_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:INF)-[0-9]{3,}$"},
+        "meaning": {"type":"string","minLength":1},
+        "required_by": {"type":"string","minLength":1},
+        "delivery_beat_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "channel_and_accessible_equivalent": {"type":"string","minLength":1},
+        "claim_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},"uniqueItems":true}
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_seconds","maximum_seconds","basis","conditions","citations"],
+      "properties": {
+        "minimum_seconds": {"type":["number","null"],"minimum":0},
+        "maximum_seconds": {"type":["number","null"],"minimum":0},
+        "basis": {"enum":["estimate","approved_limit","measured","unknown"]},
+        "conditions": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"basis":{"const":"unknown"}}
+          },
+          "then": {
+            "properties": {"minimum_seconds":{"type":"null"},"maximum_seconds":{"type":"null"}}
+          },
+          "else": {
+            "anyOf": [
+              {
+                "properties": {"minimum_seconds":{"type":"number"}}
+              },
+              {
+                "properties": {"maximum_seconds":{"type":"number"}}
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {"basis":{"enum":["measured","approved_limit"]}}
+          },
+          "then": {
+            "properties": {"citations":{"minItems":1}}
+          }
+        }
+      ]
+    },
+    "beat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "phase_id",
+        "scene_or_beat_name",
+        "requirement_refs",
+        "state_refs",
+        "mechanic_refs",
+        "interaction_refs",
+        "purpose",
+        "information_ids",
+        "fact_claim_ids",
+        "visitor_motivation",
+        "perspective",
+        "intended_emotion",
+        "character_ids",
+        "mode",
+        "action_or_observation",
+        "environmental_intent",
+        "trigger_and_readiness",
+        "response_intent",
+        "branch_conditions",
+        "recovery_and_stale_cue_policy",
+        "estimated_duration",
+        "transition_or_close",
+        "citations",
+        "acceptance_ids"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+        "phase_id": {"type":"string","pattern":"^(?:PHS)-[0-9]{3,}$"},
+        "scene_or_beat_name": {"type":"string","minLength":1},
+        "requirement_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "state_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "mechanic_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "interaction_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true},
+        "purpose": {"type":"string","minLength":1},
+        "information_ids": {"type":"array","items":{"type":"string","pattern":"^(?:INF)-[0-9]{3,}$"},"uniqueItems":true},
+        "fact_claim_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CLM)-[0-9]{3,}$"},"uniqueItems":true},
+        "visitor_motivation": {"type":"string","minLength":1},
+        "perspective": {"type":"string","minLength":1},
+        "intended_emotion": {"type":"string","minLength":1},
+        "character_ids": {"type":"array","items":{"type":"string","pattern":"^(?:CHAR)-[0-9]{3,}$"},"uniqueItems":true},
+        "mode": {"enum":["action","observation","automatic","facilitated","mixed"]},
+        "action_or_observation": {"type":"string","minLength":1},
+        "environmental_intent": {"type":"string","minLength":1},
+        "trigger_and_readiness": {"type":"string","minLength":1},
+        "response_intent": {"type":"string","minLength":1},
+        "branch_conditions": {"type":"array","items":{"type":"string","minLength":1}},
+        "recovery_and_stale_cue_policy": {"type":"string","minLength":1},
+        "estimated_duration": {"$ref":"#/$defs/duration"},
+        "transition_or_close": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "acceptance_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "branch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "from_beat_id",
+        "to_beat_id",
+        "trigger",
+        "guard_and_precedence",
+        "required_information_effect",
+        "rejoin_or_closure"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:BRN)-[0-9]{3,}$"},
+        "from_beat_id": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+        "to_beat_id": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+        "trigger": {"type":"string","minLength":1},
+        "guard_and_precedence": {"type":"string","minLength":1},
+        "required_information_effect": {"type":"string","minLength":1},
+        "rejoin_or_closure": {"type":"string","minLength":1}
+      }
+    },
+    "continuity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "route_and_entry_knowledge",
+        "branch_ids",
+        "beat_ids",
+        "invariant",
+        "recovery_and_closure",
+        "evidence_or_validation"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:CNT)-[0-9]{3,}$"},
+        "route_and_entry_knowledge": {"type":"string","minLength":1},
+        "branch_ids": {"type":"array","items":{"type":"string","pattern":"^(?:BRN)-[0-9]{3,}$"},"uniqueItems":true},
+        "beat_ids": {"type":"array","items":{"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},"uniqueItems":true},
+        "invariant": {"type":"string","minLength":1},
+        "recovery_and_closure": {"type":"string","minLength":1},
+        "evidence_or_validation": {"type":"string","minLength":1}
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","path_and_envelope","beat_ids","activity_or_role","duration","overlap_and_overflow"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:TIM)-[0-9]{3,}$"},
+        "path_and_envelope": {"type":"string","minLength":1},
+        "beat_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:NAR)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "activity_or_role": {"type":"string","minLength":1},
+        "duration": {"$ref":"#/$defs/duration"},
+        "overlap_and_overflow": {"type":"string","minLength":1}
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject_ids",
+        "setup",
+        "action_or_observation",
+        "expected_narrative_behavior",
+        "test_status",
+        "test_evidence",
+        "limits"
+      ],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:AC)-[0-9]{3,}$"},
+        "subject_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:NAR|INF|BRN|CNT|TIM)-[0-9]{3,}$"},
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "setup": {"type":"string","minLength":1},
+        "action_or_observation": {"type":"string","minLength":1},
+        "expected_narrative_behavior": {"type":"string","minLength":1},
+        "test_status": {"enum":["planned","passed","failed","blocked"]},
+        "test_evidence": {"type":"array","items":{"$ref":"#/$defs/citation"}},
+        "limits": {"type":"string","minLength":1}
+      },
+      "if": {
+        "properties": {"test_status":{"enum":["passed","failed"]}}
+      },
+      "then": {
+        "properties": {"test_evidence":{"minItems":1}}
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["upstream_refs","design_ids","response","coverage","verification_or_reason"],
+      "properties": {
+        "upstream_refs": {"type":"array","items":{"$ref":"#/$defs/upstream_ref"},"uniqueItems":true,"minItems":1},
+        "design_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|NAR|CHAR|INF|BRN|CLM|CNT|TIM|AC|DEC)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "response": {"type":"string","minLength":1},
+        "coverage": {"enum":["addressed_in_design","conditional","conflicting","open","out_of_scope"]},
+        "verification_or_reason": {"type":"string","minLength":1}
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","question_or_conflict","related_ids","owner","status","closure_evidence","citations"],
+      "properties": {
+        "id": {"type":"string","pattern":"^(?:DEC)-[0-9]{3,}$"},
+        "question_or_conflict": {"type":"string","minLength":1},
+        "related_ids": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^(?:PHS|NAR|CHAR|INF|BRN|CLM|CNT|TIM|AC)-[0-9]{3,}$"},
+          "uniqueItems": true
+        },
+        "owner": {"type":["string","null"],"minLength":1},
+        "status": {"enum":["open","blocked","resolved"]},
+        "closure_evidence": {"type":"string","minLength":1},
+        "citations": {"type":"array","items":{"$ref":"#/$defs/citation"}}
+      },
+      "if": {
+        "properties": {"status":{"const":"resolved"}}
+      },
+      "then": {
+        "properties": {"citations":{"minItems":1}}
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 Unreal Cinematic Artist"
+  short_description: "\u2014 Unreal Cinematic Artist for enterprise XR"
+  default_prompt: "Use $unreal-cinematic-artist to review my approved XR inputs and produce the specialist handoff."

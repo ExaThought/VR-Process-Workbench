@@ -1,0 +1,929 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VR GPU Performance Engineer handoff",
+  "type": "object",
+  "properties": {
+    "skill": {
+      "const": "vr-gpu-performance-engineer"
+    },
+    "stage": {
+      "const": 11
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "internal_reviewed",
+        "human_approved"
+      ]
+    },
+    "approval": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "authority": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "candidate_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "authority",
+            "scope",
+            "evidence_id",
+            "candidate_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "candidate_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "platform": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hardware": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tool_versions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "runtime_version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "candidate_id",
+        "platform",
+        "hardware",
+        "tool_versions",
+        "runtime_version"
+      ],
+      "additionalProperties": false
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "reviewed",
+              "partial",
+              "unavailable"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "version",
+          "locator",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "input_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind": {
+            "enum": [
+              "source",
+              "log",
+              "test",
+              "capture",
+              "profile",
+              "artifact",
+              "approval"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "source_inspection",
+              "editor",
+              "packaged_app",
+              "physical_device",
+              "operational",
+              "human_review"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "input_id",
+          "candidate_id",
+          "kind",
+          "scope",
+          "locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "deliverables": {
+      "type": "object",
+      "properties": {
+        "gpu_profiling_report": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "rendering_bottleneck_analysis": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "prioritized_optimization_backlog": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "before_and_after_gpu_frame_timings": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "rendering_configuration_changes": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "visual_regression_evidence": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "target_device_performance_assessment": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "included",
+                "planned",
+                "blocked",
+                "not_applicable"
+              ]
+            },
+            "artifact_path": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "record_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "artifact_path",
+            "record_ids",
+            "rationale"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "gpu_profiling_report",
+        "rendering_bottleneck_analysis",
+        "prioritized_optimization_backlog",
+        "before_and_after_gpu_frame_timings",
+        "rendering_configuration_changes",
+        "visual_regression_evidence",
+        "target_device_performance_assessment"
+      ],
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "upstream_ids": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "input_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "input_id",
+                "id",
+                "kind"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2"
+            ]
+          },
+          "classification": {
+            "enum": [
+              "confirmed",
+              "proposed",
+              "assumption",
+              "observed",
+              "unknown"
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "planned",
+              "blocked",
+              "passed",
+              "failed",
+              "not_applicable"
+            ]
+          },
+          "acceptance": {
+            "type": "object",
+            "properties": {
+              "setup": {
+                "type": "string",
+                "minLength": 1
+              },
+              "action": {
+                "type": "string",
+                "minLength": 1
+              },
+              "expected": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "enum": [
+                  "source_inspection",
+                  "editor",
+                  "packaged_app",
+                  "physical_device",
+                  "operational",
+                  "human_review"
+                ]
+              },
+              "evidence_kind": {
+                "enum": [
+                  "source",
+                  "log",
+                  "test",
+                  "capture",
+                  "profile",
+                  "artifact",
+                  "approval"
+                ]
+              }
+            },
+            "required": [
+              "setup",
+              "action",
+              "expected",
+              "scope",
+              "evidence_kind"
+            ],
+            "additionalProperties": false
+          },
+          "actual": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "role_details": {
+            "type": "object",
+            "properties": {
+              "gpu_workload_and_pass": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "comparison_controls": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "frame_timing_and_visual_tradeoff": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "gpu_workload_and_pass",
+              "comparison_controls",
+              "frame_timing_and_visual_tradeoff"
+            ],
+            "additionalProperties": false
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "candidate_id",
+          "upstream_ids",
+          "priority",
+          "classification",
+          "outcome",
+          "acceptance",
+          "actual",
+          "role_details",
+          "evidence_ids",
+          "owner"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "passed",
+                    "failed"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "candidate_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "actual": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_ids": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "created",
+              "modified",
+              "removed"
+            ]
+          },
+          "baseline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rollback": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "path",
+          "kind",
+          "baseline",
+          "rollback"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "assumption",
+              "limitation",
+              "defect",
+              "decision"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "impact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_check": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "description",
+          "impact",
+          "owner",
+          "next_check",
+          "severity"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "skill",
+    "stage",
+    "project_id",
+    "document_version",
+    "review_status",
+    "approval",
+    "target",
+    "inputs",
+    "evidence",
+    "deliverables",
+    "records",
+    "changes",
+    "issues"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "const": "human_approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approval": {
+            "type": "object",
+            "properties": {
+              "authority": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "candidate_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "authority",
+              "scope",
+              "evidence_id",
+              "candidate_id"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "contains": {
+              "properties": {
+                "kind": {
+                  "const": "approval"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

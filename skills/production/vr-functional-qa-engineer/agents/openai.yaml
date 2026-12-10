@@ -1,0 +1,4 @@
+interface:
+  display_name: "VR Functional QA Engineer"
+  short_description: "VR Functional QA Engineer for enterprise XR"
+  default_prompt: "Use $vr-functional-qa-engineer to verify VR requirements through functional QA for my approved XR project."

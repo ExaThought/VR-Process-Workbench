@@ -1,0 +1,4 @@
+interface:
+  display_name: "\u2014 VR Technical Architect"
+  short_description: "\u2014 VR Technical Architect for enterprise XR"
+  default_prompt: "Use $vr-technical-architect to review my approved XR inputs and produce the specialist handoff."
